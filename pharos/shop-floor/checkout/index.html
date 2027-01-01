@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Testing a checkout queue rule | Pharos</title>
+  <meta name="description" content="Try three rules on the same checkout line. Inspect the number waiting at each check and see how long a team would wait to get a prompt.">
+  <meta name="theme-color" content="#071524">
+  <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@60,400;60,450&amp;family=Source+Sans+3:wght@400;500;600;650;700&amp;display=swap">
+  <link rel="stylesheet" href="../../assets/site.css">
+  <script defer src="../../assets/site.js"></script>
+  <link rel="canonical" href="https://markovchainsgroup.com/pharos/shop-floor/checkout/">
+</head>
+<body class="checkout">
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast" id="top">
+  <div class="wrap top">
+    <a class="brand" href="../../" aria-label="Pharos home"><img src="../../assets/pharos.svg" width="169" height="44" alt="Pharos"></a>
+    <button type="button" class="menu" aria-expanded="false" aria-controls="primary" hidden>Menu<span></span></button>
+    <nav id="primary" aria-label="Primary">
+      <a href="../../">Overview</a>
+      <a href="../../trusted-eyes/">Trusted Eyes</a>
+      <a href="../../shop-floor/" aria-current="true">Shop floor</a>
+      <a href="../../privacy/">Privacy</a>
+      <a href="../../about/">About Pharos</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<nav class="trail wrap" aria-label="Breadcrumb"><a href="../../">Pharos</a><a href="../../shop-floor/">Shop floor</a><span aria-current="page">Checkout</span></nav>
+<div class="opening wrap"><h1>When to open another till</h1><p>The line reaches four people, then drops to two. Try requiring more than one busy check before calling for help.</p></div>
+<section class="wrap queue-demo" data-area="checkout" data-count="4" data-mode="two" aria-label="Checkout rule example">
+  <div class="deck-head"><div class="example"><span>Example</span> People waiting at each check</div>
+    <div class="switch" role="group" aria-label="Required consecutive checks" hidden><button type="button" data-rule="one" aria-pressed="false">One check</button><button type="button" data-rule="two" aria-pressed="true">Two in a row</button><button type="button" data-rule="three" aria-pressed="false">Three in a row</button></div>
+  </div>
+  <div class="queue-grid">
+    <div class="monitor"><div class="scene"><div class="world" aria-hidden="true">
+      <img class="room" src="../../assets/shop.svg" alt="" width="1600" height="700">
+      <img class="bright" src="../../assets/shop.svg" alt="" width="1600" height="700">
+      <div class="footprint"></div>
+      <i class="carton"></i>
+      <i class="person look0 in-one" style="left:13.375%;top:81.2857%"></i>
+      <i class="person look3 in-two" style="left:17.0625%;top:76.1429%"></i>
+      <i class="person look2 in-three" style="left:21.6875%;top:71.5714%"></i>
+      <i class="person look1 other" style="left:24.375%;top:55.2857%"></i>
+      <i class="person look1 reach flip" style="left:39.0625%;top:65.5714%"></i>
+      <i class="person look0 other flip" style="left:53.375%;top:79.2857%"></i>
+      <i class="person look3 cashier" style="left:70.125%;top:63.7143%"></i>
+      <i class="person look1 cashier" style="left:84.6875%;top:76.4286%"></i>
+      <i class="person look2 queue q1" style="left:73.4375%;top:78.8571%"></i>
+      <i class="person look3 queue q2" style="left:69.9375%;top:82.0571%"></i>
+      <i class="person look0 queue q3" style="left:66.4375%;top:85.2571%"></i>
+      <i class="person look1 queue q4" style="left:62.9375%;top:88.4571%"></i>
+      <i class="person look2 queue q5" style="left:59.4375%;top:91.6571%"></i>
+      
+    </div></div><span class="frame-stamp">Check 5 · 4 waiting</span><div class="corners"></div></div>
+    <div class="graph">
+      <ol class="bars" aria-label="Queue length"><li style="--count:1"><button type="button" aria-pressed="false" disabled aria-label="Check 1, 1 waiting"><span class="bar"><b>1</b></span><span class="number">1</span></button></li><li style="--count:4"><button type="button" aria-pressed="false" disabled aria-label="Check 2, 4 waiting"><span class="bar"><b>4</b></span><span class="number">2</span></button></li><li style="--count:2"><button type="button" aria-pressed="false" disabled aria-label="Check 3, 2 waiting"><span class="bar"><b>2</b></span><span class="number">3</span></button></li><li style="--count:4"><button type="button" aria-pressed="false" disabled aria-label="Check 4, 4 waiting"><span class="bar"><b>4</b></span><span class="number">4</span></button></li><li style="--count:4"><button type="button" aria-pressed="true" disabled aria-label="Check 5, 4 waiting"><span class="bar"><b>4</b></span><span class="number">5</span></button></li><li style="--count:5"><button type="button" aria-pressed="false" disabled aria-label="Check 6, 5 waiting"><span class="bar"><b>5</b></span><span class="number">6</span></button></li><li style="--count:2"><button type="button" aria-pressed="false" disabled aria-label="Check 7, 2 waiting"><span class="bar"><b>2</b></span><span class="number">7</span></button></li><li style="--count:1"><button type="button" aria-pressed="false" disabled aria-label="Check 8, 1 waiting"><span class="bar"><b>1</b></span><span class="number">8</span></button></li></ol>
+      <p>Check number</p>
+    </div>
+  </div>
+  <div class="outcomes" aria-live="polite">
+    <h2>First prompt at check 5</h2>
+    <p>Four people are waiting at both checks 4 and 5. The first brief rush passes without a prompt.</p>
+  </div>
+</section>
+<section class="band">
+  <div class="wrap takeaway space">
+    <div><h2>A reason to look</h2><figure><figcaption>Example staff note</figcaption><blockquote>“Four people waiting at checkout. Check whether another till would help.”</blockquote></figure></div>
+    <div><p>A count can tell a team where to look. Four small baskets may move faster than a single complicated return. Staff can check whether a second till is already opening.</p><p>A nearby display can draw people into the counting area. Check the boundary and the gap between checks before changing the rule.</p><a class="inline" href="../../trusted-eyes/?area=checkout">Adjust the queue threshold in Trusted Eyes</a></div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="directory">
+      <div class="foot-brand"><a class="brand" href="../../" aria-label="Pharos home"><img src="../../assets/pharos.svg" width="169" height="44" alt="Pharos"></a>
+        <p>Privacy-first video analytics <br>for shops</p>
+      </div>
+      <nav aria-label="Pharos pages">
+        <a href="../../">Overview</a>
+        <a href="../../trusted-eyes/">Trusted Eyes</a>
+        <a href="../../privacy/">Privacy</a>
+        <a href="../../about/">About Pharos</a>
+      </nav>
+      <nav aria-label="Shop floor examples">
+        <a href="../../shop-floor/" aria-current="true">Shop floor</a>
+        <a href="../../shop-floor/entrance/">Entrance</a>
+        <a href="../../shop-floor/aisles/">Aisles</a>
+        <a href="../../shop-floor/checkout/" aria-current="page">Checkout</a>
+      </nav>
+    </div>
+    <div class="credit">
+      <a href="https://markovchainsgroup.com/">A Markov Chains company</a>
+      <a href="#top">Back to top <svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 15V2M2 8l6-6 6 6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<?xml version="1.0"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 565" fill="none" stroke="#161614" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <pattern id="mesh" width="10" height="10" patternUnits="userSpaceOnUse">
+      <path d="M0 1h10M1 0v10" stroke-width=".6"/>
+    </pattern>
+  </defs>
+  <path d="M46 121v320" stroke="#777770" stroke-dasharray="4 5"/>
+  <path d="M260 18v320" stroke="#777770" stroke-dasharray="4 5"/>
+  <path d="M474 121v320" stroke="#777770" stroke-dasharray="4 5"/>
+  <path d="M260 224v320" stroke="#777770" stroke-dasharray="4 5"/>
+  <g transform="translate(0 415)">
+    <path d="M46 0v26l214 103 214-103V0Z" fill="#d73309" stroke="none"/>
+    <path d="M260 103v26l214-103V0Z" fill="#a32306" stroke="none"/>
+  </g>
+  <path d="M46 415l214 -103 214 103-214 103Z" fill="#ff4b1a" stroke="none"/>
+  <path d="M46 416l214 103 214-103" stroke="#781806" stroke-width=".7"/>
+  <path d="M46 421l214 103 214-103" stroke="#781806" stroke-width=".7"/>
+  <path d="M46 426l214 103 214-103" stroke="#781806" stroke-width=".7"/>
+  <path d="M46 431l214 103 214-103" stroke="#781806" stroke-width=".7"/>
+  <path d="M46 436l214 103 214-103" stroke="#781806" stroke-width=".7"/>
+  <path d="M46 415l214 103 214-103" stroke="#ff9266" stroke-width="2"/>
+  <g transform="translate(0 316)">
+    <path d="M46 0v26l214 103 214-103V0Z" fill="#d73309" stroke="none"/>
+    <path d="M260 103v26l214-103V0Z" fill="#a32306" stroke="none"/>
+  </g>
+  <path d="M46 316l214 -103 214 103-214 103Z" fill="#ff4b1a" stroke="none"/>
+  <path d="M46 317l214 103 214-103" stroke="#781806" stroke-width=".7"/>
+  <path d="M46 322l214 103 214-103" stroke="#781806" stroke-width=".7"/>
+  <path d="M46 327l214 103 214-103" stroke="#781806" stroke-width=".7"/>
+  <path d="M46 332l214 103 214-103" stroke="#781806" stroke-width=".7"/>
+  <path d="M46 337l214 103 214-103" stroke="#781806" stroke-width=".7"/>
+  <path d="M46 316l214 103 214-103" stroke="#ff9266" stroke-width="2"/>
+  <g transform="translate(0 217)">
+    <path d="M46 0v26l214 103 214-103V0Z" fill="#d73309" stroke="none"/>
+    <path d="M260 103v26l214-103V0Z" fill="#a32306" stroke="none"/>
+  </g>
+  <path d="M46 217l214 -103 214 103-214 103Z" fill="#ff4b1a" stroke="none"/>
+  <path d="M46 218l214 103 214-103" stroke="#781806" stroke-width=".7"/>
+  <path d="M46 223l214 103 214-103" stroke="#781806" stroke-width=".7"/>
+  <path d="M46 228l214 103 214-103" stroke="#781806" stroke-width=".7"/>
+  <path d="M46 233l214 103 214-103" stroke="#781806" stroke-width=".7"/>
+  <path d="M46 238l214 103 214-103" stroke="#781806" stroke-width=".7"/>
+  <path d="M46 217l214 103 214-103" stroke="#ff9266" stroke-width="2"/>
+  <path d="M46 118l214 -103 214 103-214 103Z" stroke="#161614" stroke-width="1.7" fill="#ebebe8"/>
+  <g transform="matrix(1 .481 -1 .481 260 15)">
+    <rect width="214" height="214" fill="url(#mesh)"/>
+  </g>
+  <path d="M46 118v325m214-222v325m214-428v325" stroke-dasharray="4 5" stroke="#161614"/>
+  <path d="M38 118h16m-8 -8v16M466 118h16m-8 -8v16M252 15h16m-8 -8v16M252 221h16m-8 -8v16" stroke-width="2.3"/>
+</svg>

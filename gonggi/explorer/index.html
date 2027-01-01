@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fund explorer | Gonggi</title>
+  <meta name="description" content="Compare two fictional real estate funds. Change vacancy in individual buildings and test the effect of interest rates on annual income.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;450;500;550;600;650;700&amp;family=Newsreader:ital,opsz,wght@0,60,400;0,60,450;0,60,500;1,60,400;1,60,450&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/style.css">
+  <script defer src="../assets/site.js"></script>
+  <script defer src="../assets/portfolio.js"></script>
+  <link rel="canonical" href="https://markovchainsgroup.com/gonggi/explorer/">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast">
+  <div class="wrap mast-inner">
+    <a class="brand" href="../" aria-label="Gonggi home">
+      <svg viewBox="0 0 194 52" width="155" height="42" fill="currentColor" aria-hidden="true">
+        <g transform="translate(1 4)">
+  <path d="M20 8C19 3 23 0 28 0C34 0 36 4 35 8C34 12 30 14 26 13C23 13 21 11 20 8Z" fill="#ff8748"/>
+  <path d="M4 19C4 15 9 10 14 11C19 11 21 16 20 20C19 24 15 26 10 25C6 24 4 22 4 19Z"/>
+  <path d="M25 23C25 19 29 16 34 16C40 16 43 21 42 25C41 29 37 31 32 30C27 30 25 27 25 23Z" transform="translate(1 -1)"/>
+  <path d="M0 34C1 30 5 27 10 28C15 28 18 33 16 38C14 42 9 43 5 41C1 40 0 37 0 34Z"/>
+  <path d="M19 36C20 31 24 29 29 31C34 33 36 37 33 41C31 45 25 44 22 42C20 41 19 39 19 36Z"/>
+</g>
+        <g transform="translate(61 15)"><g fill="none" stroke="currentColor" stroke-width="5.6">
+<path id="letter-head" d="M17 1v18.7c0 7.2-4.2 10-9 10-3.3 0-6-1.2-8-3.2M17 10A8.5 8.5 0 1 1 0 10a8.5 8.5 0 1 1 17 0Z"/>
+<circle cx="35" cy="10" r="8.7"/>
+<path d="M52 21V.2M52 11C52-1 67-2 67 8V21M127 0V21"/>
+<use href="#letter-head" x="75"/><use href="#letter-head" x="101"/>
+</g><circle cx="127" cy="-6.6" r="3.3"/></g>
+      </svg></a>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="primary"><span>Menu</span><i></i></button>
+    <nav id="primary" aria-label="Main">
+      <a href="../">Overview</a>
+      <a href="../explorer/" aria-current="page">Fund explorer</a>
+      <a href="../guides/">Fund checks</a>
+      <a href="../about/">About Gonggi</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="explorer" data-model>
+  <div class="wrap">
+    <header class="tool-heading">
+      <div><h1>Fund explorer</h1><span class="example">Illustrative data</span></div>
+      <p>Select a building to change its vacancy. Adjust the floating rate to compare borrowing costs.</p>
+    </header>
+    <div id="summary" class="visually-hidden" role="status"></div>
+    <div class="portfolios">
+      <div class="portfolio" data-fund="0">
+        <div class="fund-heading">
+          <div>
+            <select aria-label="First fund" disabled><option value="0" selected>Harbour Fund</option><option value="1">Junction Fund</option><option value="2">Orchard Fund</option></select>
+            <p class="change">Base case</p>
+          </div>
+          <div class="fund-total">
+            <span>Annual income</span>
+            <strong>$3.18m</strong>
+          </div>
+        </div>
+        <div class="gauge" aria-hidden="true" style="--start:63.6%;--end:63.6%"><i></i></div>
+        <div class="holdings" role="group" aria-label="Harbour Fund annual rent by building">
+          <button type="button" class="holding" aria-pressed="false" disabled>
+            <img src="../assets/retail.svg" alt="" width="416" height="270">
+            <span>Market Arcade</span><b>$1.23m</b>
+          </button><button type="button" class="holding" aria-pressed="false" disabled>
+            <img src="../assets/logistics.svg" alt="" width="416" height="270">
+            <span>East Depot</span><b>$1.88m</b>
+          </button><button type="button" class="holding" aria-pressed="true" disabled>
+            <img src="../assets/office.svg" alt="" width="416" height="270">
+            <span>Union Tower</span><b>$2.70m</b>
+          </button>
+        </div>
+      </div>
+      <div class="portfolio" data-fund="1">
+        <div class="fund-heading">
+          <div>
+            <select aria-label="Second fund" disabled><option value="0">Harbour Fund</option><option value="1" selected>Junction Fund</option><option value="2">Orchard Fund</option></select>
+            <p class="change">Base case</p>
+          </div>
+          <div class="fund-total">
+            <span>Annual income</span>
+            <strong>$3.24m</strong>
+          </div>
+        </div>
+        <div class="gauge" aria-hidden="true" style="--start:64.8%;--end:64.8%"><i></i></div>
+        <div class="holdings" role="group" aria-label="Junction Fund annual rent by building">
+          <button type="button" class="holding" aria-pressed="false" disabled>
+            <img src="../assets/retail.svg" alt="" width="416" height="270">
+            <span>West Square</span><b>$960k</b>
+          </button><button type="button" class="holding" aria-pressed="false" disabled>
+            <img src="../assets/logistics.svg" alt="" width="416" height="270">
+            <span>Freight Hall</span><b>$3.88m</b>
+          </button><button type="button" class="holding" aria-pressed="false" disabled>
+            <img src="../assets/office.svg" alt="" width="416" height="270">
+            <span>River Plaza</span><b>$920k</b>
+          </button>
+        </div>
+      </div>
+    </div>
+    <div class="plot-key"><span>Annual rent by building</span><span>Base income</span></div>
+  </div>
+  <div class="instrument">
+    <div class="wrap">
+      <div class="focus-asset">
+        <h2 id="active-name">Union Tower</h2>
+        <p id="active-info">Office · 8 tenants at outset · 15,000 m²</p>
+        <p id="active-debt">$12m floating debt</p>
+      </div>
+      <div class="knob">
+        <label for="vacancy">Building vacancy <strong id="vac-value">10%</strong></label>
+        <input type="range" id="vacancy" min="0" max="100" step="1" value="10" disabled>
+        <p id="rent-output">$2,700,000 annual rent</p>
+      </div>
+      <div class="knob">
+        <label for="rate">Floating rate <strong id="rate-value">5.00%</strong></label>
+        <input type="range" id="rate" min="0" max="12" step="0.25" value="5" disabled>
+        <p>Fixed loans stay at 5%</p>
+      </div>
+      <button type="button" id="restore" hidden>Reset changes</button>
+    </div>
+  </div>
+  <div class="wrap workings">
+    <div>
+      <h2>Where the rent goes</h2>
+      <p id="impact" role="status">Harbour has $18m in floating debt. Junction has $4m. A one-point rate increase adds $180,000 and $40,000 to their annual interest bills.</p>
+      <p id="asset-impact">Union Tower contributes $1,500,000 to Harbour’s annual income.</p>
+    </div>
+    <table class="account">
+      <caption><span class="example">Illustrative data</span> <span>Annual figures in USD</span></caption>
+      <thead><tr data-row="names"><th scope="col">Fund</th><th scope="col">Harbour</th><th scope="col">Junction</th></tr></thead>
+      <tbody>
+        <tr data-row="potential"><th scope="row">Full rent</th><td>$6,500,000</td><td>$6,000,000</td></tr>
+        <tr data-row="loss"><th scope="row">Vacancy</th><td>−$690,000</td><td>−$240,000</td></tr>
+        <tr data-row="expenses"><th scope="row">Operating costs</th><td>−$1,230,000</td><td>−$1,270,000</td></tr>
+        <tr data-row="interest"><th scope="row">Interest</th><td>−$1,400,000</td><td>−$1,250,000</td></tr>
+        <tr data-row="net"><th scope="row">Income</th><td>$3,180,000</td><td>$3,240,000</td></tr>
+        <tr data-row="delta"><th scope="row">Change</th><td>$0</td><td>$0</td></tr>
+      </tbody>
+    </table>
+    <details class="disclose" id="breakdown">
+      <summary>Income by building</summary>
+      <table id="schedule" class="account">
+        <caption>Illustrative data · Annual figures in USD</caption>
+        <thead><tr><th scope="col">Property</th><th scope="col">Vacancy</th><th scope="col">Rent</th><th scope="col">Costs</th><th scope="col">Interest</th><th scope="col">Income</th></tr></thead>
+        <tbody><tr><th colspan="6" scope="rowgroup">Harbour Fund</th></tr>
+        <tr><th scope="row">Market Arcade</th><td data-heading="Vacancy">18%</td><td data-heading="Rent">$1,230,000</td><td data-heading="Costs">$250,000</td><td data-heading="Interest">$300,000</td><td data-heading="Income">$680,000</td></tr>
+        <tr><th scope="row">East Depot</th><td data-heading="Vacancy">6%</td><td data-heading="Rent">$1,880,000</td><td data-heading="Costs">$380,000</td><td data-heading="Interest">$500,000</td><td data-heading="Income">$1,000,000</td></tr>
+        <tr><th scope="row">Union Tower</th><td data-heading="Vacancy">10%</td><td data-heading="Rent">$2,700,000</td><td data-heading="Costs">$600,000</td><td data-heading="Interest">$600,000</td><td data-heading="Income">$1,500,000</td></tr>
+      </tbody>
+        <tbody><tr><th colspan="6" scope="rowgroup">Junction Fund</th></tr>
+        <tr><th scope="row">West Square</th><td data-heading="Vacancy">4%</td><td data-heading="Rent">$960,000</td><td data-heading="Costs">$220,000</td><td data-heading="Interest">$200,000</td><td data-heading="Income">$540,000</td></tr>
+        <tr><th scope="row">Freight Hall</th><td data-heading="Vacancy">3%</td><td data-heading="Rent">$3,880,000</td><td data-heading="Costs">$820,000</td><td data-heading="Interest">$800,000</td><td data-heading="Income">$2,260,000</td></tr>
+        <tr><th scope="row">River Plaza</th><td data-heading="Vacancy">8%</td><td data-heading="Rent">$920,000</td><td data-heading="Costs">$230,000</td><td data-heading="Interest">$250,000</td><td data-heading="Income">$440,000</td></tr>
+      </tbody>
+      </table>
+    </details>
+    <details class="disclose">
+      <summary>Assumptions and limits</summary>
+      <p>Each fund owns three buildings. The model holds rents per square metre, loan balances and operating costs constant for a year. Each vacant square metre loses the same rent as any other in its building. Tenant counts describe the starting leases.</p>
+      <p>Vacancy changes stay with each property. The floating rate applies to all variable loans for the full year. Fixed loans keep their starting rate. Use Reset changes to restore the initial leases and rate.</p>
+      <p>Income equals rent after vacancy, less operating costs and interest. The model omits fund fees, taxes, loan principal payments and capital spending. A fund can pay out a different amount. The quarterly examples below stay fixed when you change the model.</p>
+    </details>
+  </div>
+  <noscript><p class="wrap basics">The figures above show the base case. The quarterly tables below cover all three funds.</p></noscript>
+</section>
+<section class="trend" data-switch>
+    <div class="wrap">
+      <div class="trend-top">
+        <div class="with-label"><h2>Eight quarters</h2><span class="example">Illustrative data · Base case</span></div>
+        <div class="switch" role="group" aria-label="Compare a metric"><button type="button" aria-pressed="true" data-select="0">Yield</button><button type="button" aria-pressed="false" data-select="1">Price to NAV</button><button type="button" aria-pressed="false" data-select="2">Vacancy</button></div>
+      </div>
+      <div data-panel="0" class="series">
+        <h3 class="fallback">Distribution yield · Illustrative data</h3>
+        <p>Sum of distributions per unit over the preceding 12 months, divided by the price at each quarter end.</p>
+        <div class="legend" aria-live="polite" aria-atomic="true"><strong data-quarter>Q8</strong><span><i class="pen-0"></i>Harbour <b data-readout>7.20%</b></span><span><i class="pen-1"></i>Junction <b data-readout>6.40%</b></span><span><i class="pen-2"></i>Orchard <b data-readout>7.60%</b></span></div>
+        <div class="chart">
+          <div class="ordinate" aria-hidden="true"><span style="bottom:0.0000%">5.5%</span><span style="bottom:16.6667%">6.0%</span><span style="bottom:33.3333%">6.5%</span><span style="bottom:50.0000%">7.0%</span><span style="bottom:66.6667%">7.5%</span><span style="bottom:83.3333%">8.0%</span><span style="bottom:100.0000%">8.5%</span></div>
+          <svg class="graph" viewBox="0 0 960 240" preserveAspectRatio="none" role="img" aria-label="Illustrative distribution yield over eight quarters. Values in the table below."><polyline class="pen-0" points="60,176.0 180,152.0 300,160.0 420,136.0 540,144.0 660,112.0 780,128.0 900,104.0" vector-effect="non-scaling-stroke"/><polyline class="pen-1" points="60,184.0 180,192.0 300,208.0 420,184.0 540,160.0 660,176.0 780,152.0 900,168.0" vector-effect="non-scaling-stroke"/><polyline class="pen-2" points="60,40.0 180,48.0 300,88.0 420,56.0 540,40.0 660,64.0 780,80.0 900,72.0" vector-effect="non-scaling-stroke"/></svg>
+          <div class="quarters" role="group" aria-label="Select a quarter"><button type="button" aria-pressed="false" aria-label="Quarter 1" disabled data-values="6.30% 6.20% 8.00%">Q1</button><button type="button" aria-pressed="false" aria-label="Quarter 2" disabled data-values="6.60% 6.10% 7.90%">Q2</button><button type="button" aria-pressed="false" aria-label="Quarter 3" disabled data-values="6.50% 5.90% 7.40%">Q3</button><button type="button" aria-pressed="false" aria-label="Quarter 4" disabled data-values="6.80% 6.20% 7.80%">Q4</button><button type="button" aria-pressed="false" aria-label="Quarter 5" disabled data-values="6.70% 6.50% 8.00%">Q5</button><button type="button" aria-pressed="false" aria-label="Quarter 6" disabled data-values="7.10% 6.30% 7.70%">Q6</button><button type="button" aria-pressed="false" aria-label="Quarter 7" disabled data-values="6.90% 6.60% 7.50%">Q7</button><button type="button" aria-pressed="true" aria-label="Quarter 8" disabled data-values="7.20% 6.40% 7.60%">Q8</button></div>
+        </div>
+        <details class="disclose">
+          <summary>View the quarterly figures</summary>
+          <table class="history">
+            <caption>Distribution yield · Illustrative data</caption>
+            <thead><tr><th scope="col">Period</th><th scope="col">Harbour</th><th scope="col">Junction</th><th scope="col">Orchard</th></tr></thead>
+            <tbody><tr><th scope="row">Q1</th><td>6.30%</td><td>6.20%</td><td>8.00%</td></tr><tr><th scope="row">Q2</th><td>6.60%</td><td>6.10%</td><td>7.90%</td></tr><tr><th scope="row">Q3</th><td>6.50%</td><td>5.90%</td><td>7.40%</td></tr><tr><th scope="row">Q4</th><td>6.80%</td><td>6.20%</td><td>7.80%</td></tr><tr><th scope="row">Q5</th><td>6.70%</td><td>6.50%</td><td>8.00%</td></tr><tr><th scope="row">Q6</th><td>7.10%</td><td>6.30%</td><td>7.70%</td></tr><tr><th scope="row">Q7</th><td>6.90%</td><td>6.60%</td><td>7.50%</td></tr><tr><th scope="row">Q8</th><td>7.20%</td><td>6.40%</td><td>7.60%</td></tr></tbody>
+          </table>
+        </details>
+        <div class="reading"><p>Orchard has the highest trailing yield at the end of the example. To find out why, check whether its cash payments changed or its unit price fell.</p><a class="text-link" href="../guides/distribution-yield/">Check the yield</a></div>
+      </div><div data-panel="1" class="series">
+        <h3 class="fallback">Price to NAV · Illustrative data</h3>
+        <p>Quarter-end unit price divided by reported net asset value per unit for the same quarter.</p>
+        <div class="legend" aria-live="polite" aria-atomic="true"><strong data-quarter>Q8</strong><span><i class="pen-0"></i>Harbour <b data-readout>0.94×</b></span><span><i class="pen-1"></i>Junction <b data-readout>1.03×</b></span><span><i class="pen-2"></i>Orchard <b data-readout>0.91×</b></span></div>
+        <div class="chart">
+          <div class="ordinate" aria-hidden="true"><span style="bottom:0.0000%">0.80×</span><span style="bottom:16.6667%">0.85×</span><span style="bottom:33.3333%">0.90×</span><span style="bottom:50.0000%">0.95×</span><span style="bottom:66.6667%">1.00×</span><span style="bottom:83.3333%">1.05×</span><span style="bottom:100.0000%">1.10×</span></div>
+          <svg class="graph" viewBox="0 0 960 240" preserveAspectRatio="none" role="img" aria-label="Illustrative price to nav over eight quarters. Values in the table below."><polyline class="pen-0" points="60,64.0 180,48.0 300,88.0 420,72.0 540,112.0 660,136.0 780,120.0 900,128.0" vector-effect="non-scaling-stroke"/><polyline class="pen-1" points="60,88.0 180,104.0 300,72.0 420,48.0 540,40.0 660,64.0 780,40.0 900,56.0" vector-effect="non-scaling-stroke"/><polyline class="pen-2" points="60,200.0 180,176.0 300,184.0 420,200.0 540,168.0 660,144.0 780,160.0 900,152.0" vector-effect="non-scaling-stroke"/></svg>
+          <div class="quarters" role="group" aria-label="Select a quarter"><button type="button" aria-pressed="false" aria-label="Quarter 1" disabled data-values="1.02× 0.99× 0.85×">Q1</button><button type="button" aria-pressed="false" aria-label="Quarter 2" disabled data-values="1.04× 0.97× 0.88×">Q2</button><button type="button" aria-pressed="false" aria-label="Quarter 3" disabled data-values="0.99× 1.01× 0.87×">Q3</button><button type="button" aria-pressed="false" aria-label="Quarter 4" disabled data-values="1.01× 1.04× 0.85×">Q4</button><button type="button" aria-pressed="false" aria-label="Quarter 5" disabled data-values="0.96× 1.05× 0.89×">Q5</button><button type="button" aria-pressed="false" aria-label="Quarter 6" disabled data-values="0.93× 1.02× 0.92×">Q6</button><button type="button" aria-pressed="false" aria-label="Quarter 7" disabled data-values="0.95× 1.05× 0.90×">Q7</button><button type="button" aria-pressed="true" aria-label="Quarter 8" disabled data-values="0.94× 1.03× 0.91×">Q8</button></div>
+        </div>
+        <details class="disclose">
+          <summary>View the quarterly figures</summary>
+          <table class="history">
+            <caption>Price to NAV · Illustrative data</caption>
+            <thead><tr><th scope="col">Period</th><th scope="col">Harbour</th><th scope="col">Junction</th><th scope="col">Orchard</th></tr></thead>
+            <tbody><tr><th scope="row">Q1</th><td>1.02×</td><td>0.99×</td><td>0.85×</td></tr><tr><th scope="row">Q2</th><td>1.04×</td><td>0.97×</td><td>0.88×</td></tr><tr><th scope="row">Q3</th><td>0.99×</td><td>1.01×</td><td>0.87×</td></tr><tr><th scope="row">Q4</th><td>1.01×</td><td>1.04×</td><td>0.85×</td></tr><tr><th scope="row">Q5</th><td>0.96×</td><td>1.05×</td><td>0.89×</td></tr><tr><th scope="row">Q6</th><td>0.93×</td><td>1.02×</td><td>0.92×</td></tr><tr><th scope="row">Q7</th><td>0.95×</td><td>1.05×</td><td>0.90×</td></tr><tr><th scope="row">Q8</th><td>0.94×</td><td>1.03×</td><td>0.91×</td></tr></tbody>
+          </table>
+        </details>
+        <div class="reading"><p>Junction moves from below net asset value to above it. Both a rise in price and a fall in asset value can lift the ratio.</p><a class="text-link" href="../guides/price-to-nav/">Check the price</a></div>
+      </div><div data-panel="2" class="series">
+        <h3 class="fallback">Physical vacancy · Illustrative data</h3>
+        <p>Unleased area divided by total leasable area at each quarter end.</p>
+        <div class="legend" aria-live="polite" aria-atomic="true"><strong data-quarter>Q8</strong><span><i class="pen-0"></i>Harbour <b data-readout>10.0%</b></span><span><i class="pen-1"></i>Junction <b data-readout>4.0%</b></span><span><i class="pen-2"></i>Orchard <b data-readout>6.0%</b></span></div>
+        <div class="chart">
+          <div class="ordinate" aria-hidden="true"><span style="bottom:0.0000%">0%</span><span style="bottom:16.6667%">2%</span><span style="bottom:33.3333%">4%</span><span style="bottom:50.0000%">6%</span><span style="bottom:66.6667%">8%</span><span style="bottom:83.3333%">10%</span><span style="bottom:100.0000%">12%</span></div>
+          <svg class="graph" viewBox="0 0 960 240" preserveAspectRatio="none" role="img" aria-label="Illustrative physical vacancy over eight quarters. Values in the table below."><polyline class="pen-0" points="60,120.0 180,120.0 300,80.0 420,100.0 540,100.0 660,60.0 780,80.0 900,40.0" vector-effect="non-scaling-stroke"/><polyline class="pen-1" points="60,80.0 180,100.0 300,120.0 420,100.0 540,140.0 660,140.0 780,160.0 900,160.0" vector-effect="non-scaling-stroke"/><polyline class="pen-2" points="60,60.0 180,40.0 300,80.0 420,80.0 540,100.0 660,140.0 780,100.0 900,120.0" vector-effect="non-scaling-stroke"/></svg>
+          <div class="quarters" role="group" aria-label="Select a quarter"><button type="button" aria-pressed="false" aria-label="Quarter 1" disabled data-values="6.0% 8.0% 9.0%">Q1</button><button type="button" aria-pressed="false" aria-label="Quarter 2" disabled data-values="6.0% 7.0% 10.0%">Q2</button><button type="button" aria-pressed="false" aria-label="Quarter 3" disabled data-values="8.0% 6.0% 8.0%">Q3</button><button type="button" aria-pressed="false" aria-label="Quarter 4" disabled data-values="7.0% 7.0% 8.0%">Q4</button><button type="button" aria-pressed="false" aria-label="Quarter 5" disabled data-values="7.0% 5.0% 7.0%">Q5</button><button type="button" aria-pressed="false" aria-label="Quarter 6" disabled data-values="9.0% 5.0% 5.0%">Q6</button><button type="button" aria-pressed="false" aria-label="Quarter 7" disabled data-values="8.0% 4.0% 7.0%">Q7</button><button type="button" aria-pressed="true" aria-label="Quarter 8" disabled data-values="10.0% 4.0% 6.0%">Q8</button></div>
+        </div>
+        <details class="disclose">
+          <summary>View the quarterly figures</summary>
+          <table class="history">
+            <caption>Physical vacancy · Illustrative data</caption>
+            <thead><tr><th scope="col">Period</th><th scope="col">Harbour</th><th scope="col">Junction</th><th scope="col">Orchard</th></tr></thead>
+            <tbody><tr><th scope="row">Q1</th><td>6.0%</td><td>8.0%</td><td>9.0%</td></tr><tr><th scope="row">Q2</th><td>6.0%</td><td>7.0%</td><td>10.0%</td></tr><tr><th scope="row">Q3</th><td>8.0%</td><td>6.0%</td><td>8.0%</td></tr><tr><th scope="row">Q4</th><td>7.0%</td><td>7.0%</td><td>8.0%</td></tr><tr><th scope="row">Q5</th><td>7.0%</td><td>5.0%</td><td>7.0%</td></tr><tr><th scope="row">Q6</th><td>9.0%</td><td>5.0%</td><td>5.0%</td></tr><tr><th scope="row">Q7</th><td>8.0%</td><td>4.0%</td><td>7.0%</td></tr><tr><th scope="row">Q8</th><td>10.0%</td><td>4.0%</td><td>6.0%</td></tr></tbody>
+          </table>
+        </details>
+        <div class="reading"><p>Harbour and Junction finish with different shares of empty space. Both have 30,000 m² of leasable space. At the end of the example, Harbour has 1,800 m² more to fill.</p><a class="text-link" href="../guides/physical-vacancy/">Check vacancy</a></div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="foot-layout">
+      <div><a class="brand" href="../" aria-label="Gonggi home">
+      <svg viewBox="0 0 194 52" width="155" height="42" fill="currentColor" aria-hidden="true">
+        <g transform="translate(1 4)">
+  <path d="M20 8C19 3 23 0 28 0C34 0 36 4 35 8C34 12 30 14 26 13C23 13 21 11 20 8Z" fill="#ff8748"/>
+  <path d="M4 19C4 15 9 10 14 11C19 11 21 16 20 20C19 24 15 26 10 25C6 24 4 22 4 19Z"/>
+  <path d="M25 23C25 19 29 16 34 16C40 16 43 21 42 25C41 29 37 31 32 30C27 30 25 27 25 23Z" transform="translate(1 -1)"/>
+  <path d="M0 34C1 30 5 27 10 28C15 28 18 33 16 38C14 42 9 43 5 41C1 40 0 37 0 34Z"/>
+  <path d="M19 36C20 31 24 29 29 31C34 33 36 37 33 41C31 45 25 44 22 42C20 41 19 39 19 36Z"/>
+</g>
+        <g transform="translate(61 15)"><g fill="none" stroke="currentColor" stroke-width="5.6">
+<path id="letter-foot" d="M17 1v18.7c0 7.2-4.2 10-9 10-3.3 0-6-1.2-8-3.2M17 10A8.5 8.5 0 1 1 0 10a8.5 8.5 0 1 1 17 0Z"/>
+<circle cx="35" cy="10" r="8.7"/>
+<path d="M52 21V.2M52 11C52-1 67-2 67 8V21M127 0V21"/>
+<use href="#letter-foot" x="75"/><use href="#letter-foot" x="101"/>
+</g><circle cx="127" cy="-6.6" r="3.3"/></g>
+      </svg></a>
+        <p>Research tools for real estate fund investors.</p>
+      </div>
+      <nav aria-label="Footer"><a href="../">Overview</a><a href="../explorer/">Fund explorer</a><a href="../guides/">Fund checks</a><a href="../about/">About Gonggi</a></nav>
+      <nav aria-label="Individual fund checks"><strong>Fund checks</strong><a href="../guides/distribution-yield/">Distribution yield</a><a href="../guides/price-to-nav/">Price to NAV</a><a href="../guides/physical-vacancy/">Physical vacancy</a></nav>
+    </div>
+    <div class="foot-base">
+      <p>For research and education only. No investment advice or promised returns.</p>
+      <a href="https://markovchainsgroup.com/">A Markov Chains company</a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

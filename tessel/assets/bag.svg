@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 370 268" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<defs>
+<pattern id="shade" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(40)"><path stroke="#111" stroke-width=".9" d="M1 0v4"/></pattern>
+</defs>
+<ellipse cx="192" cy="237" rx="150" ry="12" fill="#000" opacity=".07"/>
+<g stroke="#101010" stroke-width="2.6" transform="rotate(-9 156 152)">
+<rect x="123" y="20" width="82" height="64" rx="11" fill="#ddd"/><rect x="132" y="29" width="64" height="52" rx="4" fill="white"/>
+<rect x="122" y="19" width="85" height="12" rx="6" fill="#111"/>
+<rect x="78" y="210" width="18" height="29" rx="8" fill="#111"/><rect x="230" y="209" width="18" height="29" rx="8" fill="#111"/>
+<rect x="58" y="59" width="214" height="168" rx="26" fill="url(#shade)"/>
+<rect x="51" y="53" width="213" height="168" rx="26" fill="#fff"/>
+<rect x="60" y="62" width="194" height="150" rx="20" stroke-width="1.2"/>
+<rect x="87" y="53" width="15" height="168" fill="#111"/>
+<rect x="211" y="53" width="15" height="168" fill="#111"/>
+<rect x="84" y="111" width="21" height="26" rx="3" fill="#fff"/><rect x="208" y="111" width="21" height="26" rx="3" fill="#fff"/>
+<path d="M93 119h4m-4 8h4m120 -8h4m-4 8h4M49 87q32 0 34 -34m147 0q0 31 33 34M51 182q33 0 33 39"/>
+<g transform="translate(144 148) rotate(23)">
+<rect x="-27" y="-28" width="54" height="50" fill="white"/>
+<rect x="-22" y="-23" width="44" height="34" fill="#eee" stroke-width="1.5"/>
+<path d="M-21 6l17 -18 10 11 4 -5 11 11v5h-42Z" fill="#0070f3" stroke="none"/>
+<circle cx="11" cy="-15" r="4" fill="#111" stroke="none"/></g>
+<g transform="translate(170 27) rotate(-30)">
+<path d="M0 0q-30 22 -6 55" stroke-width="1.3"/>
+<path d="M-5 38l-17 13v40h34V51z" fill="#0070f3"/><circle cx="-5" cy="49" r="3" fill="white"/><path d="M-13 62H5m-18 6H5m-18 6H0" stroke="white" stroke-width="2"/></g></g>
+<g stroke="#111" stroke-width="2.5" transform="translate(216 151) rotate(8)">
+<path d="M41 2Q90 -95 111 -40Q119 -18 99 11" stroke-width="6"/>
+<rect x="7" y="-2" width="16" height="9" rx="4" fill="#111"/>
+<rect y="4" width="96" height="65" rx="9" fill="white"/>
+<rect y="22" width="96" height="38" fill="#111"/>
+<path d="M29 9l7 -15h27l9 15" fill="white"/>
+<rect x="74" y="10" width="12" height="6" rx="2" fill="#111"/>
+<circle cx="50" cy="39" r="29" fill="white"/>
+<circle cx="50" cy="39" r="23" fill="url(#shade)"/>
+<circle cx="50" cy="39" r="18" fill="#111"/>
+<circle cx="45" cy="33" r="5" fill="white" stroke="none"/></g>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 510" preserveAspectRatio="none">
+ <defs>
+  <linearGradient id="pool" x2="0" y2="1">
+   <stop stop-color="#ebfffb"/><stop offset=".23" stop-color="#bff8ed"/><stop offset=".67" stop-color="#69e7e7"/><stop offset="1" stop-color="#28cbd3"/>
+  </linearGradient>
+  <g id="rocks">
+   <path d="M-30 173V-14H280Q260 42 204 32Q174 95 102 97Q90 161-30 173" fill="#069d93"/>
+   <path d="M110 72Q79 62 104 36Q124 14 156 32Q170 24 186 39Q180 78 110 72" fill="#67a9aa"/>
+   <path d="M107 45Q135 13 157 36L137 53L110 51Z" fill="#a9d9c4"/>
+   <path d="M-12 130Q23 29 137 14Q41 25-12 130Q18 30 29-17Q-28-2-12 130M0 86Q54-6 217-2Q136 21 0 86" fill="#79e1a5"/>
+   <path d="M-14 0H84Q33 38-14 134Z" fill="#2ec983"/>
+   <path d="M-8 152Q30 116 48 120Q106 101 135 106Q62 87-8 152" fill="#048b7e"/>
+   <path d="M7 171Q71 162 113 110M172 72Q248 77 264 61" fill="none" stroke="white" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <g id="ripple" fill="none" stroke="#f8fffe" stroke-linecap="round" stroke-width="4">
+   <path d="M0 0H90M108 0H124M78 12H151M154 12H160"/>
+   <path d="M0-27Q0-14 11-14Q0-14 0 1Q0-14-10-14Q0-14 0-27" fill="white" stroke="none"/>
+  </g>
+  <g id="fish">
+   <path d="M0 0Q33-59 106-16Q137-31 141-53Q154-18 125-8Q150 8 145 33Q120 23 108-2Q50 31 0 0" fill="#087fa0" opacity=".18"/>
+   <path d="M34-4Q50-12 86-12" stroke="#85ece8" stroke-width="6" fill="none"/>
+  </g>
+ </defs>
+ <path fill="url(#pool)" d="M0 0H1440V510H0Z"/>
+ <use href="#rocks"/>
+ <use href="#rocks" transform="translate(1440 0)scale(-1 1)"/>
+ <use href="#ripple" x="284" y="67"/><use href="#ripple" x="1188" y="143"/>
+ <use href="#ripple" x="135" y="368"/><use href="#ripple" x="1120" y="425"/>
+ <use href="#ripple" x="13" y="493"/><use href="#ripple" x="1325" y="267"/>
+ <use href="#fish" transform="translate(206 429)rotate(-17)scale(1.17)"/>
+ <use href="#fish" transform="translate(137 474)rotate(-17)scale(.6)"/>
+ <use href="#fish" transform="translate(1325 455)rotate(190)scale(.87)"/>
+ <g fill="none" stroke="#d5ffff" stroke-width="3" opacity=".76">
+  <circle cx="120" cy="423" r="12"/><circle cx="146" cy="402" r="5"/><circle cx="159" cy="435" r="7"/>
+  <circle cx="1366" cy="440" r="11"/><circle cx="1355" cy="410" r="5"/>
+  <path d="M1288 360Q1189 387 1102 352M1290 372Q1210 401 1160 379M595 362Q482 394 419 366M453 168Q517 143 571 164"/>
+ </g>
+</svg>

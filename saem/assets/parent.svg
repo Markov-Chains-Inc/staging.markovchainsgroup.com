@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 355" stroke-linecap="round" stroke-linejoin="round" fill="none">
+ <defs>
+  <linearGradient id="skin" x1=".1" y1=".3" x2=".7" y2="1"><stop stop-color="#ef9d67"/><stop offset="1" stop-color="#c75e40"/></linearGradient>
+  <linearGradient id="hair" x2=".3" y2="1"><stop stop-color="#553752"/><stop offset="1" stop-color="#201931"/></linearGradient>
+  <linearGradient id="shirt" x2=".4" y2="1"><stop stop-color="#ff9981"/><stop offset="1" stop-color="#ed564d"/></linearGradient>
+ </defs>
+ <ellipse cx="178" cy="332" rx="166" ry="17" fill="#125457" opacity=".16"/>
+ <path d="M217 246C296 275 339 197 299 172Q319 133 279 92Q222 64 186 130L155 215Z" fill="url(#hair)" stroke="#261930" stroke-width="4"/>
+ <path d="M107 303Q125 245 166 233Q221 196 268 224Q316 235 326 285L260 316L222 320H102Z" fill="url(#shirt)" stroke="#90303c" stroke-width="4"/>
+ <path d="M162 219Q128 254 177 273Q236 288 265 222L221 215Z" fill="#fff4c9"/>
+ <path d="M172 186L218 154L243 222Q236 250 197 259Q154 267 167 238L174 218Z" fill="url(#skin)" stroke="#88363a" stroke-width="3.8"/>
+ <path d="M177 188L218 182L229 208Q209 233 170 238Z" fill="#ae4938"/>
+ <g transform="rotate(10 152 133)">
+ <path d="M102 132Q50 115 75 69C56 26 113 15 135 24Q181-8 215 31Q243 6 265 32Q306 14 311 55Q354 74 317 110Q324 143 284 135Q265 163 227 135L193 181Z" fill="url(#hair)" stroke="#211b33" stroke-width="4"/>
+ <path d="M208 28Q243 45 234 84" stroke="#ffdf52" stroke-width="11"/>
+ <path d="M96 77Q65 104 70 153Q54 176 76 202C113 242 199 230 224 172C251 181 278 143 251 127Q238 120 226 134C228 73 189 46 149 54Q128 49 96 77" fill="url(#skin)" stroke="#813035" stroke-width="4"/>
+ <path d="M231 145Q241 130 248 144M239 142L237 154" stroke="#a24637" stroke-width="4"/>
+ <circle cx="230" cy="169" r="9" fill="#ffe45e" stroke="#a04b27" stroke-width="3"/>
+ <path d="M73 129Q78 92 112 86Q147 92 175 62Q196 117 222 141L225 154Q227 125 245 124C259 76 216 41 160 39Q77 49 73 129" fill="#c26446"/>
+ <path d="M65 133Q59 102 91 79C124 94 165 72 172 55Q190 105 215 109Q209 139 224 144Q226 117 241 123Q269 56 202 30Q146 5 97 46Q39 66 65 133" fill="url(#hair)"/>
+ <path d="M70 87Q76 57 108 54M122 46Q146 24 175 34M262 51Q280 37 293 49" stroke="#896078" stroke-width="8"/>
+ <path d="M81 71Q87 64 97 61M139 39L148 36M269 46L276 44" stroke="#cc8874" stroke-width="4"/>
+ <path d="M87 110Q99 102 110 107M148 105Q159 94 178 104" stroke="#391e33" stroke-width="6"/>
+ <path d="M121 150L112 165Q109 170 125 172" stroke="#ae493e" stroke-width="4"/>
+ <ellipse cx="94" cy="139" rx="8" ry="14" fill="#351a2e"/><ellipse cx="158" cy="139" rx="9" ry="14" fill="#351a2e"/>
+ <circle cx="92" cy="135" r="3" fill="white"/><circle cx="155" cy="135" r="3" fill="white"/>
+ <path d="M106 186Q136 200 166 179Q139 222 106 186" fill="#fff6da" stroke="#742732" stroke-width="4"/>
+ <ellipse cx="181" cy="173" rx="17" ry="8" fill="#fa785c"/>
+ <g stroke="#083b4d" stroke-width="5.5" fill="#d2ffff" fill-opacity=".13">
+ <circle cx="93" cy="140" r="28"/><circle cx="166" cy="140" r="32"/>
+ <path d="M121 136Q129 131 134 136M199 133L226 128"/>
+ </g>
+ <path d="M75 137Q77 127 86 123M145 133Q149 123 157 121" stroke="#fff" stroke-width="4" opacity=".85"/>
+ </g>
+ <path d="M133 271Q110 268 93 297L112 326L191 325" fill="#e44846" stroke="#9a3637" stroke-width="3"/>
+ <path d="M162 288Q93 271 61 283Q30 272 17 297Q11 309 23 312Q22 328 42 326Q51 335 66 330Q77 337 90 325L121 319L157 321Z" fill="url(#skin)" stroke="#773239" stroke-width="4"/>
+ <path d="M23 312Q24 303 36 299M42 326Q39 310 50 303M66 330Q61 313 69 308" stroke="#9e4037" stroke-width="4"/>
+ <path d="M256 270Q246 290 217 283L164 283Q144 296 159 330Q211 343 305 334C362 329 328 243 288 233" fill="url(#shirt)" stroke="#993337" stroke-width="4"/>
+ <path d="M300 255Q319 269 319 294" stroke="#ffb78c" stroke-width="8"/>
+ <path d="M155 278L194 281Q180 315 197 337L157 336Q137 311 155 278Z" fill="#fff4d2" stroke="#9f3a36" stroke-width="3"/>
+ <path d="M156 285Q148 312 161 330M168 285Q160 312 173 330M180 285Q172 312 185 330" stroke="#ffbf86" stroke-width="4"/>
+ <path d="M142 287Q133 269 110 273Q92 277 86 298L89 315Q100 312 102 305L108 299L143 307" fill="url(#skin)" stroke="#903c38" stroke-width="3.5"/>
+</svg>

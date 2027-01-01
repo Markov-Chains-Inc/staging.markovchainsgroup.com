@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Design &amp; Engineering · Odara</title>
+  <meta name="description" content="Odara is a planned design and engineering hub for our own companies first. See how changing the shape of a dial changes the space it needs.">
+  <meta name="theme-color" content="#f8dce6">
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+  <link rel="canonical" href="https://markovchainsgroup.com/odara/">
+  <link rel="stylesheet" href="./assets/site.css">
+  <script src="./assets/site.js" defer></script>
+  <script src="./assets/drawing.js" defer></script>
+  <script src="./assets/dial.js" defer></script>
+</head>
+<body class="home">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="mast wrap">
+    <a href="./" class="brand" aria-label="Odara home"><img src="./assets/odara.svg" width="327" height="78" alt="Odara"></a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="nav" hidden>Menu <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M1 8H23M1 16H23"/></svg></button>
+    <nav id="nav" aria-label="Main">
+      <a href="./" aria-current="page">Home</a>
+      <a href="./workbench/">Workbench</a>
+      <a href="./studies/">Studies</a>
+      <a href="./plan/">The plan</a>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="cover">
+      <h1 class="wrap"><span class="sr">Design &amp; Engineering</span><picture>
+        <source media="(max-width: 700px)" srcset="./assets/title-stacked.svg" width="964" height="434">
+        <img src="./assets/title.svg" alt="" width="1767" height="199">
+      </picture></h1>
+      <div class="board">
+        <div class="cover-copy">
+          <p>Odara plans to bring designers and engineers together from the first sketch, so our own companies can see what fits before they build.</p>
+        </div>
+        <div class="plate">
+        <div class="drawing" role="img" aria-label="Rotary dial with a ridged grip, shown as a marker sketch and a section through the shell and shaft.">
+          <noscript><img src="./assets/section.svg" alt="" width="900" height="600"></noscript>
+        </div>
+        <div class="reveal" data-js hidden>
+          <input id="reveal" type="range" value="50" min="0" max="100" aria-label="Reveal the sketch or engineering drawing">
+          <span class="seam"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="m16 13-7 7 7 7m8-14 7 7-7 7" fill="none" stroke="currentColor" stroke-width="2"/></svg></span>
+        </div>
+      </div>
+        <div class="cover-edit">
+          <div class="fig"><i>Example</i> Rotary dial</div>
+          <div class="adjust" data-js hidden>
+          <div class="value-line"><label for="diameter">Dial diameter</label> <output for="diameter" data-read="diameter">36 mm</output></div>
+          <input type="range" id="diameter" min="24" max="44" step="1" value="36">
+        </div>
+          <p class="measure" aria-live="polite"><span data-read="short">2 mm free on each side</span> in a 40&nbsp;mm opening.</p>
+          <a class="action" data-bench href="./workbench/">Open workbench <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 20 20 4M5 4h15v15"/></svg></a>
+        </div>
+        <div class="legend" data-js hidden><span><i>Sketch</i></span> Drag to compare <span><i>Cutaway</i></span></div>
+      </div>
+    </section>
+
+    <section class="dark rotation">
+      <div class="wrap spread">
+        <div class="turn">
+        <div class="wheel" role="img" aria-label="Dial with equally spaced marks and a pointer.">
+          <noscript><img src="./assets/face-36.svg" width="560" height="560" alt=""></noscript>
+        </div>
+        <div class="stepper" data-js hidden>
+          <button type="button" aria-label="Previous setting" data-step="-1">−</button>
+          <span data-read="setting">Setting 3 of 9</span>
+          <button type="button" aria-label="Next setting" data-step="1">+</button>
+        </div>
+      </div>
+        <div class="story">
+          <h2>At the <em>rim</em></h2>
+          <p>A wider dial gives your fingers a longer path between settings. Add more settings and each turn gets shorter.</p>
+          <div class="experiment">
+            <div class="fig"><i>Example</i> 240° turning arc</div>
+            <noscript><p>Nine settings divide the arc into eight equal steps. The dial is 36 mm across.</p></noscript>
+            <div class="adjust" data-js hidden>
+          <div class="value-line"><label for="count">Settings</label> <output for="count" data-read="count">9</output></div>
+          <input type="range" id="count" min="5" max="21" step="1" value="9">
+        </div>
+            <p class="reading" aria-live="polite"><strong data-read="travel">9.4 mm</strong> at the rim per step</p>
+          </div>
+          <p class="help" data-js hidden>Drag the pointer, tap a mark or use the arrow keys to try the spacing.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="clearance paper">
+      <div class="wrap spread">
+        <div class="story">
+          <h2>Will it <em>fit?</em></h2>
+          <p>The grip has to fit between two raised edges. In this example they’re 40 mm apart.</p>
+          <div class="adjust" data-js hidden>
+          <div class="value-line"><label for="width">Dial diameter</label> <output for="width" data-read="width">36 mm</output></div>
+          <input type="range" id="width" min="24" max="44" step="1" value="36">
+        </div>
+          <p class="result" aria-live="polite" data-read="result">The 36 mm dial leaves 2 mm on each side.</p>
+          <a class="action" data-bench href="./workbench/">Open workbench <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 20 20 4M5 4h15v15"/></svg></a>
+        </div>
+        <figure class="fit-art">
+        <div class="elevation" role="img" aria-label="Front view of the grip between two fixed edges.">
+          <noscript><img src="./assets/elevation.svg" width="780" height="428" alt=""></noscript>
+        </div>
+        <figcaption>Example · Front view of the panel</figcaption>
+      </figure>
+      </div>
+    </section>
+    <section class="more">
+      <div class="wrap">
+        <h2>Three ways to <em>adjust</em></h2>
+        <div class="strip">
+          <a href="./studies/key/"><img src="./assets/key.svg" alt="" width="800" height="640"><span><i>01</i> Press</span></a>
+          <a href="./studies/dial/"><img src="./assets/dial.svg" alt="" width="800" height="640"><span><i>02</i> Turn</span></a>
+          <a href="./studies/slider/"><img src="./assets/slider.svg" alt="" width="800" height="640"><span><i>03</i> Slide</span></a>
+        </div>
+        <div class="more-end"><a class="text-link" href="./studies/">Explore the control studies</a>
+        <p>Odara is planned. Product work has not started. <a class="text-link" href="./plan/">The plan</a></p></div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <div class="endmark"><a href="./" class="brand" aria-label="Odara home"><img src="./assets/odara.svg" width="327" height="78" alt="Odara"></a>
+      <a class="group-link" href="https://markovchainsgroup.com/">A Markov Chains company</a>
+    </div>
+    <nav aria-label="Footer">
+      <a href="./" aria-current="page">Home</a>
+      <a href="./workbench/">Workbench</a>
+      <a href="./studies/">Studies</a>
+      <a href="./plan/">The plan</a>
+    </nav>
+  </footer>
+</body>
+</html>

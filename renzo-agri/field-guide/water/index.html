@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en" id="top">
+<head>
+  <meta charset="utf-8"><meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rainfall calculator — Renzo Agri</title>
+  <meta name="description" content="Choose a rainfall depth and plot area to see how much water lands on a field before runoff, drainage and evaporation.">
+  <link rel="canonical" href="https://markovchainsgroup.com/renzo-agri/field-guide/water/">
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../assets/style.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&amp;family=Newsreader:ital,opsz,wght@0,60,400;0,60,500;1,60,400&amp;display=swap">
+  <script src="../../assets/main.js" defer></script>
+  
+</head>
+<body class="water-page">
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="mast-inner">
+    <a class="brand" href="../../"><img src="../../assets/favicon.svg" alt="" width="55" height="50">Renzo Agri</a>
+    <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="navigation"><span>Menu</span><svg class="icon menu" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M1 8h22M1 16h22"/></svg><svg class="icon close" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="m4 4 16 16M4 20 20 4"/></svg></button>
+    <nav id="navigation" aria-label="Main">
+      <div class="nav-start">
+        <a href="../../plan/">Our plan</a>
+        <div class="guide-nav current">
+          <a href="../../field-guide/">The land</a>
+          <button type="button" aria-label="Land topics" aria-controls="topics" aria-expanded="false"><svg class="icon down" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="m5 9 7 7 7-7"/></svg></button>
+          <div id="topics" hidden><a href="../../field-guide/soil/">Soil</a><a href="../../field-guide/water/" aria-current="page">Water</a><a href="../../field-guide/terrain/">Terrain</a></div>
+        </div>
+      </div>
+      <div class="nav-end"><a href="../../seasons/">Farming year</a><a href="../../planner/">Farm planner</a></div>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+  <div class="wrap">
+    <nav class="trail" aria-label="Breadcrumb"><a href="../../field-guide/">The land</a><span aria-hidden="true">/</span><span aria-current="page">Water</span></nav>
+    <div class="water-heading">
+      <h1>Rain on a <em>field</em></h1>
+      <p>How much water would a shower bring? We would compare that with what the crop needs before planning irrigation.</p>
+    </div>
+    <section class="calculator" aria-label="Rainfall volume calculator">
+      <div class="rain-picture grain">
+        <img src="../../assets/rain.svg" width="640" height="472" alt="Rain falling evenly on an illustrated plot. The layer of water is exaggerated to show depth.">
+        <p class="caption">Example field · Water depth exaggerated</p>
+      </div>
+      <div class="rain-controls">
+        <h2>Rainfall volume</h2>
+        <p class="caption">Illustrative data</p>
+        <div class="quantities" hidden>
+          <div class="quantity">
+          <p>Rainfall depth</p>
+          <div class="options" role="group" aria-label="Rainfall depth" data-choice="depth">
+            <button type="button" data-value="1" aria-pressed="false">1 mm</button><button type="button" data-value="5" aria-pressed="false">5 mm</button><button type="button" data-value="10" aria-pressed="true">10 mm</button><button type="button" data-value="25" aria-pressed="false">25 mm</button>
+          </div>
+        </div>
+          <div class="quantity">
+          <p>Field area</p>
+          <div class="options" role="group" aria-label="Field area" data-choice="area">
+            <button type="button" data-value="1" aria-pressed="false">1 ha</button><button type="button" data-value="2" aria-pressed="true">2 ha</button><button type="button" data-value="5" aria-pressed="false">5 ha</button><button type="button" data-value="10" aria-pressed="false">10 ha</button>
+          </div>
+        </div>
+        </div>
+        <div class="answer" aria-live="polite" aria-atomic="true">
+          <p id="calculation">10 mm over 2 hectares gives</p>
+          <p id="litres">200,000 litres</p>
+          <p id="cubic">Equivalent to 200 m³</p>
+        </div>
+      </div>
+    </section>
+    <details class="formula"><summary>How the calculation works</summary><p>A hectare is 10,000 square metres. Multiply rainfall in millimetres by the number of hectares and then by 10,000 to get litres. Divide litres by 1,000 for cubic metres. This example assumes rain falls evenly across the whole area.</p></details>
+  </div>
+  <section class="reading water-notes">
+    <h2>Where does it go?</h2>
+    <p>The result is all the rain that falls on the field. Only part of it becomes available to plants.</p>
+    <h3>Across the surface</h3>
+    <p>If rain falls faster than the ground can absorb it, water may pool or move <a href="../../field-guide/terrain/">down a slope</a>. Some water stays on leaves and evaporates.</p>
+    <h3>Into the soil</h3>
+    <p>Water that soaks in can remain within reach of roots. Some drains deeper. The difference depends on the <a href="../../field-guide/soil/">soil profile</a>, rooting depth and how wet the soil was before the rain.</p>
+  <a class="link" href="../../planner/?plot=B&amp;season=summer">Compare irrigation needs</a>
+  </section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="footer-main">
+      <div><a class="brand" href="../../"><img src="../../assets/favicon.svg" alt="" width="55" height="50">Renzo Agri</a></div>
+      <nav aria-label="Footer"><a href="../../">Home</a><a href="../../plan/">Our plan</a><a href="../../seasons/">Farming year</a><a href="../../planner/">Farm planner</a></nav>
+      <nav aria-label="The land"><a href="../../field-guide/">The land</a><a href="../../field-guide/soil/">Soil</a><a href="../../field-guide/water/" aria-current="page">Water</a><a href="../../field-guide/terrain/">Terrain</a></nav>
+    </div>
+    <div class="footer-end"><a href="https://markovchainsgroup.com/">A Markov Chains company</a><a href="#top">Back to top <svg class="icon arrow" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h20m-6-6 6 6-6 6"/></svg></a></div>
+  </div>
+</footer>
+</body>
+</html>

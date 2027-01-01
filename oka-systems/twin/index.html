@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Digital twin workspace | Oka Systems</title>
+  <meta name="description" content="Try a simulated building management workspace. Select a part, compare repairs, record approvals, schedule work and verify the result.">
+  <meta name="theme-color" content="#f4f7fb">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://markovchainsgroup.com/oka-systems/twin/">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="../assets/site.css">
+  <link rel="stylesheet" href="../assets/workspace.css">
+  <script defer src="../assets/kit.js"></script>
+  <script defer src="../assets/districts.js"></script>
+  <script defer src="../assets/california.js"></script>
+  <script defer src="../assets/model.js"></script>
+  <script defer src="../assets/site.js"></script>
+  <script defer src="../assets/work-data.js"></script>
+  <script defer src="../assets/workspace.js"></script>
+</head>
+<body id="top" class="page-8">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="mast">
+    <div class="wrap">
+      <a class="brand" href="../" aria-label="Oka Systems home"><img width="40" height="42" src="../assets/favicon.svg" alt="">Oka Systems</a>
+      <button type="button" class="menu" aria-expanded="false" aria-controls="navigation" hidden>Menu <svg aria-hidden="true" viewBox="0 0 24 24" class="icon"><path d="M1 7h22M1 17h22"/></svg></button>
+      <nav id="navigation" aria-label="Main">
+        <a href="../">Overview</a>
+        <div class="subnav">
+          <a href="../building/">Building</a>
+          <details>
+            <summary aria-label="Building topics"><svg aria-hidden="true" viewBox="0 0 24 24" class="icon"><path d="m5 9 7 7 7-7"/></svg></summary>
+            <div><a href="../building/maintenance/">Maintenance</a><a href="../building/decisions/">Decisions</a><a href="../building/money/">Money</a></div>
+          </details>
+        </div>
+        <a href="../places/">Places</a>
+        <a href="../month/">Month view</a>
+        <a href="../people/">People</a>
+        <a href="../about/">About</a>
+        <a href="../twin/" aria-current="page"><svg aria-hidden="true" viewBox="0 0 24 24" class="icon"><path d="m12 2 9 5v10l-9 5-9-5V7zM3 7l9 5 9-5m-9 5v10"/></svg>Twin workspace</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+<div class="ops">
+  <div class="ops-head">
+    <h1>Twin workspace</h1>
+    <label class="ops-property" hidden><span>Property</span>
+      <select id="ops-property" aria-label="Example property" aria-describedby="ops-disclosure">
+        <option value="sao-paulo">São Paulo</option>
+        <option value="new-york">New York</option>
+        <option value="seoul">Seoul</option>
+        <option value="california">California</option>
+        <option value="singapore">Singapore</option>
+        <option value="australia">Australia</option>
+      </select>
+    </label>
+    <span id="ops-disclosure">Fictional properties<br>Simulated data<span class="ops-wide"> · 40 homes</span></span>
+    <div class="ops-tools" hidden>
+      <button type="button" data-op="undo" disabled>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4 3 10l6 6M4 10h11a6 6 0 0 1 0 12h-2"/></svg>
+        <span>Undo</span>
+      </button>
+      <button type="button" data-op="restart" aria-label="Reset simulation for this property" title="Reset simulation for this property">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4v6h6M3 10a9 9 0 1 1 1 7"/></svg>
+        <span>Reset<span class="ops-wide"> simulation</span></span>
+      </button>
+    </div>
+  </div>
+  <p id="ops-update" class="sr-only" role="status"></p>
+  <div class="ops-grid">
+    <section class="ops-rail" id="ops-list" aria-label="Operations" tabindex="-1" hidden>
+      <div class="ops-tabs" role="group" aria-label="Management views">
+        <button type="button" data-view="queue" aria-pressed="true">Work</button>
+        <button type="button" data-view="assets" aria-pressed="false">Equipment</button>
+        <button type="button" data-view="ledger" aria-pressed="false">Budget</button>
+      </div>
+      <div class="ops-list"></div>
+      <div class="ops-budget"></div>
+    </section>
+
+    <section class="ops-view" aria-label="Property model">
+      <div class="ops-mobile" hidden>
+        <label for="ops-part">Inspect</label>
+        <select id="ops-part"></select>
+        <a href="#ops-list">Work list</a>
+      </div>
+      <div class="ops-model">
+        <div class="scene" data-scene="workspace">
+          <img src="../assets/workspace.webp" width="816" height="816" alt="A residential building with its shared water riser highlighted on level six.">
+        </div>
+        <div class="ops-layers" hidden>
+          <div class="ops-switch" role="group" aria-label="Model layers">
+            <button type="button" data-layer="all" aria-pressed="true">Overlay</button>
+            <button type="button" data-layer="building" aria-pressed="false">Building</button>
+            <button type="button" data-layer="shadow" aria-pressed="false">Shadow</button>
+            <button type="button" data-layer="twin" aria-pressed="false">Twin</button>
+          </div>
+          <div class="ops-spread">
+            <button type="button" data-op="align">Align</button>
+            <input type="range" id="ops-offset" aria-label="Layer separation" min="0" max="100" value="0">
+            <button type="button" data-op="separate">Separate</button>
+          </div>
+        </div>
+        <div class="ops-scale" role="group" aria-label="View scale" hidden>
+          <button type="button" data-scale="site" aria-pressed="true">Site</button>
+          <button type="button" data-scale="building" aria-pressed="false">Building</button>
+          <button type="button" data-scale="part" aria-pressed="false">Part</button>
+        </div>
+        <div class="ops-camera" hidden>
+          <button type="button" data-op="wide" aria-label="Show the whole building" title="Show the whole building">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6"/></svg>
+          </button>
+          <button type="button" data-op="left" aria-label="Rotate left" title="Rotate left">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4 4 9l5 5M4 9h10c9 0 10 11 0 11h-2"/></svg>
+          </button>
+          <button type="button" data-op="right" aria-label="Rotate right" title="Rotate right">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 4 5 5-5 5m5-5H10C1 9 0 20 10 20h2"/></svg>
+          </button>
+        </div>
+      </div>
+      <div class="ops-section" hidden>
+        <label for="ops-floor">Section</label>
+        <input id="ops-floor" type="range" min="0" max="11" value="11" aria-label="Cut through floor">
+        <output for="ops-floor">Roof</output>
+      </div>
+      <div class="ops-tabs ops-systems" role="group" aria-label="Property system" hidden></div>
+    </section>
+
+    <section class="ops-inspect" aria-label="Part inspector" hidden>
+      <div class="ops-name">
+        <div>
+          <h2 tabindex="-1">Water riser</h2>
+          <p></p>
+        </div>
+        <button type="button" data-op="locate" aria-label="Locate selected part in the model" title="Locate selected part">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="7.5"/><circle cx="12" cy="12" r="2"/><path d="M12 1v6m0 10v6M1 12h6m10 0h6"/></svg>
+          Locate
+        </button>
+        <span class="ops-payers"></span>
+      </div>
+      <div class="ops-readings">
+        <div class="ops-flex">
+          <h3></h3>
+          <div class="ops-clock">
+            <button type="button" data-op="earlier" aria-label="Previous hour">−</button>
+            <output for="ops-time"></output>
+            <button type="button" data-op="later" aria-label="Next hour">+</button>
+          </div>
+        </div>
+        <div class="ops-measures"></div>
+        <div class="ops-plot">
+          <svg viewBox="0 0 300 62" preserveAspectRatio="none" aria-hidden="true"></svg>
+          <input type="range" id="ops-time" min="0" max="23" value="2" aria-label="Hour of the selected day">
+        </div>
+        <div class="ops-hours" aria-hidden="true"><span>00</span><span>06</span><span>12</span><span>18</span><span>23</span></div>
+      </div>
+      <div class="ops-task"></div>
+      <div class="ops-record"></div>
+    </section>
+
+    <noscript>
+      <section class="ops-static">
+        <h2>Water riser R-06</h2>
+        <p>At 02:00 on day 2, flow through the shared riser reaches 8 L/min. The model expects 2 L/min. A technician finds a worn seal on level six.</p>
+        <p>The board compares a new seal with a replacement coupling and approves up to $240 for the seal. That leaves $1,760 of the $2,000 fund available. The repair takes place on day 6.</p>
+        <p>On day 7 the reading returns to 2 L/min. The manager closes the order, pays $200, releases $40 and records a $5 share for each of the 40 homes.</p>
+        <a href="../month/">Review the month</a>
+        <p><a href="../places/">Compare all six example properties</a> or <a href="../places/california/">follow an irrigation repair in California</a>.</p>
+      </section>
+    </noscript>
+  </div>
+</div>
+
+  </main>
+  <footer>
+    <div class="wrap">
+      <div class="footlinks">
+        <div><a class="brand" href="../" aria-label="Oka Systems home"><img width="40" height="42" src="../assets/favicon.svg" alt="">Oka Systems</a><span class="sim">In development</span></div>
+        <nav aria-label="Building topics"><a href="../building/">Building</a><a href="../building/maintenance/">Maintenance</a><a href="../building/decisions/">Decisions</a><a href="../building/money/">Money</a></nav>
+        <nav aria-label="Site map"><a href="../">Overview</a><a href="../twin/" aria-current="page">Twin workspace</a><a href="../month/">Month view</a><a href="../people/">People</a><a href="../about/">About</a></nav>
+        <nav aria-label="Property models"><a href="../places/">Places</a><a href="../places/california/">California complex</a></nav>
+      </div>
+      <div class="credit"><a href="https://markovchainsgroup.com/">A Markov Chains company</a><a href="#top">Back to top</a></div>
+    </div>
+  </footer>
+</body>
+</html>

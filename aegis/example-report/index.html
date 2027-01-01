@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en" id="top">
+<head>
+  <meta charset="utf-8"><meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Example inspection report — Aegis</title>
+  <meta name="description" content="Read and print example findings, their consequences, proposed repairs and follow-up checks for a fictional project log.">
+  <link rel="canonical" href="https://markovchainsgroup.com/aegis/example-report/">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="stylesheet" href="../assets/site.css">
+  <script src="../assets/site.js" defer></script>
+</head>
+<body class="example-report">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head"><div class="wrap mast">
+  <a href="../" class="brand" aria-label="Aegis home"><img width="42" height="39" src="../assets/mark.svg" alt="">Aegis</a>
+  <button class="menu-toggle" type="button" hidden aria-expanded="false" aria-controls="nav">Menu <i></i></button>
+  <nav aria-label="Main" id="nav">
+    <a href="../">Overview</a>
+    <div class="subnav"><a href="../inspection-areas/">Inspection areas</a><button type="button" hidden class="sub-toggle" aria-expanded="false" aria-controls="area-menu" aria-label="Inspection area links"><svg width="14" height="8" viewBox="0 0 14 8" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M1 1l6 6 6-6"/></svg></button>
+      <div class="area-menu" id="area-menu" hidden><a href="../inspection-areas/software/">Software</a><a href="../inspection-areas/networks/">Networks</a><a href="../inspection-areas/data-access/">Data access</a></div>
+    </div>
+    <a href="../method/">Method</a><a href="../example-report/" aria-current="page">Example report</a><a href="../about/">About</a>
+    <a href="../inspection-walk/" class="btn walk-btn"><svg class="icon focus" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 8V3h5m8 0h5v5m0 8v5h-5m-8 0H3v-5M6 12h12m-6 6V6"/></svg> Inspection walk</a>
+  </nav>
+</div></header>
+<main id="main">
+<span id="software" hidden></span><span id="networks" hidden></span><span id="data-access" hidden></span><div class="wrap"><div class="crumb"><a href="../">Overview</a><i>/</i>Example report</div><div class="heading"><h1>Example report</h1><p>Three findings from a fictional project log. Each includes an observation, a proposed repair and the result of a follow-up check.</p></div></div>
+ <div class="wrap report">
+ <div class="operation"><div hidden class="choice report-switch" role="group" aria-label="Select finding"><button type="button" aria-pressed="true">Software</button><button type="button" aria-pressed="false">Networks</button><button type="button" aria-pressed="false">Data access</button></div><button class="link print" type="button" hidden><svg class="icon print" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M6 9V3h12v6M6 17H2V9h20v8h-4M6 14h12v7H6zM18 11h1"/></svg> Print all findings</button></div>
+ <div aria-live="polite"><article class="sheet">
+  <div class="mastline"><span>Example finding &nbsp; / &nbsp; 01</span><span>Software</span></div>
+  <div class="report-top"><div><h2>Readers can change project records.</h2><p>A reader saved a change from “Draft” to “Approved”. Only editors should approve entries.</p></div>
+   <figure class="grid"><div class="flow" data-flow="0">
+ <svg class="ink " viewBox="0 0 560 310" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" stroke-linecap="round" stroke-linejoin="round"><g class="route full" fill="none"><path d="M76 82H188L240 113H300L356 82H481" stroke="#111719" stroke-width="7"/><path class="signal" d="M76 82H188L240 113H300L356 82H481" stroke="#34ed88" stroke-width="5"/></g><g class="route cut" fill="none"><path d="M76 82H188" stroke="#111719" stroke-width="7"/><path class="signal" d="M76 82H188" stroke="#34ed88" stroke-width="5"/></g><g transform="translate(188 82)"><g class="stopper"><circle r="13" stroke="white" stroke-width="2" fill="#111516"/><path d="M-5 -5L5 5M5 -5L-5 5" stroke="#34ed88" stroke-width="2.5"/></g></g><g class="route keep" fill="none"><path d="M76 238H188L240 207H300L356 238H481" stroke="#111719" stroke-width="7"/><path class="signal" d="M76 238H188L240 207H300L356 238H481" stroke="#34ed88" stroke-width="5"/></g><circle cx="77" cy="82" r="7" stroke="#111516" stroke-width="1.7" fill="white"/><circle cx="77" cy="82" r="3" fill="#111516"/><circle cx="77" cy="238" r="7" stroke="#111516" stroke-width="1.7" fill="white"/><circle cx="77" cy="238" r="3" fill="#111516"/><circle cx="481" cy="82" r="7" stroke="#111516" stroke-width="1.7" fill="white"/><circle cx="481" cy="82" r="3" fill="#111516"/><circle cx="481" cy="238" r="7" stroke="#111516" stroke-width="1.7" fill="white"/><circle cx="481" cy="238" r="3" fill="#111516"/><use href="../assets/parts.svg#laptop" transform="translate(203 172) scale(0.46)"/></svg>
+ <span>Reader</span><span>Editor</span><span><b class="only-before">Saves edit</b><b class="only-after">Blocked</b></span><span>Saves edit</span></div><figcaption class="micro">Before repair &nbsp; / &nbsp; Project log</figcaption></figure>
+  </div>
+  <div class="report-main"><div><h3>Consequence</h3><p>A team could start work on a decision that an editor never made.</p><h3>Proposed repair</h3><p>Check edit permission when saving an entry. Let readers keep their view of the log.</p></div><div>
+   <h3>Example check after repair</h3>
+   <table><caption class="sr">Example results</caption><thead><tr><th scope="col">Action</th><th scope="col">Result</th></tr></thead><tbody><tr><th scope="row">Reader views draft</th><td>Visible</td></tr><tr><th scope="row">Reader edits draft</th><td>Unchanged</td></tr><tr><th scope="row">Editor edits draft</th><td>Saved</td></tr></tbody></table>
+   </div></div>
+  <p class="limit"><strong>Scope</strong> This covers one type of entry in a test log. The live log remains outside the review.</p>
+  <div class="sheet-end"><span>Aegis &nbsp; / &nbsp; Example report</span><a href="../inspection-areas/software/" class="link">Explore software <svg class="icon arrow" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a></div>
+ </article><article class="sheet">
+  <div class="mastline"><span>Example finding &nbsp; / &nbsp; 02</span><span>Networks</span></div>
+  <div class="report-top"><div><h2>Guests can reach a private service.</h2><p>A guest device reached the private project service. The owner intended that connection for staff only.</p></div>
+   <figure class="grid"><div class="flow" data-flow="1">
+ <svg class="ink " viewBox="0 0 560 310" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" stroke-linecap="round" stroke-linejoin="round"><g class="route full" fill="none"><path d="M76 82H188L240 113H300L356 82H481" stroke="#111719" stroke-width="7"/><path class="signal" d="M76 82H188L240 113H300L356 82H481" stroke="#34ed88" stroke-width="5"/></g><g class="route cut" fill="none"><path d="M76 82H188" stroke="#111719" stroke-width="7"/><path class="signal" d="M76 82H188" stroke="#34ed88" stroke-width="5"/></g><g transform="translate(188 82)"><g class="stopper"><circle r="13" stroke="white" stroke-width="2" fill="#111516"/><path d="M-5 -5L5 5M5 -5L-5 5" stroke="#34ed88" stroke-width="2.5"/></g></g><g class="route keep" fill="none"><path d="M76 238H188L240 207H300L356 238H481" stroke="#111719" stroke-width="7"/><path class="signal" d="M76 238H188L240 207H300L356 238H481" stroke="#34ed88" stroke-width="5"/></g><circle cx="77" cy="82" r="7" stroke="#111516" stroke-width="1.7" fill="white"/><circle cx="77" cy="82" r="3" fill="#111516"/><circle cx="77" cy="238" r="7" stroke="#111516" stroke-width="1.7" fill="white"/><circle cx="77" cy="238" r="3" fill="#111516"/><circle cx="481" cy="82" r="7" stroke="#111516" stroke-width="1.7" fill="white"/><circle cx="481" cy="82" r="3" fill="#111516"/><circle cx="481" cy="238" r="7" stroke="#111516" stroke-width="1.7" fill="white"/><circle cx="481" cy="238" r="3" fill="#111516"/><use href="../assets/parts.svg#hub" transform="translate(218 149) scale(0.52)"/></svg>
+ <span>Guest</span><span>Staff</span><span><b class="only-before">Connects</b><b class="only-after">Blocked</b></span><span>Connects</span></div><figcaption class="micro">Before repair &nbsp; / &nbsp; Private service</figcaption></figure>
+  </div>
+  <div class="report-main"><div><h3>Consequence</h3><p>The service is reachable from a wider network than intended. Access to records remains unconfirmed.</p><h3>Proposed repair</h3><p>Restrict the private service to staff networks. Preserve internet access for guests.</p></div><div>
+   <h3>Example check after repair</h3>
+   <table><caption class="sr">Example results</caption><thead><tr><th scope="col">Action</th><th scope="col">Result</th></tr></thead><tbody><tr><th scope="row">Guest reaches service</th><td>Blocked</td></tr><tr><th scope="row">Staff reaches service</th><td>Allowed</td></tr><tr><th scope="row">Guest uses internet</th><td>Allowed</td></tr></tbody></table>
+   </div></div>
+  <p class="limit"><strong>Scope</strong> This covers the example networks only. Remote connections remain unchecked.</p>
+  <div class="sheet-end"><span>Aegis &nbsp; / &nbsp; Example report</span><a href="../inspection-areas/networks/" class="link">Explore networks <svg class="icon arrow" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a></div>
+ </article><article class="sheet">
+  <div class="mastline"><span>Example finding &nbsp; / &nbsp; 03</span><span>Data access</span></div>
+  <div class="report-top"><div><h2>A former reviewer can open the export.</h2><p>The project review ended. The former reviewer could still open the shared export through a separate permission.</p></div>
+   <figure class="grid"><div class="flow" data-flow="2">
+ <svg class="ink " viewBox="0 0 560 310" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" stroke-linecap="round" stroke-linejoin="round"><g class="route full" fill="none"><path d="M76 82H188L240 113H300L356 82H481" stroke="#111719" stroke-width="7"/><path class="signal" d="M76 82H188L240 113H300L356 82H481" stroke="#34ed88" stroke-width="5"/></g><g class="route cut" fill="none"><path d="M76 82H188" stroke="#111719" stroke-width="7"/><path class="signal" d="M76 82H188" stroke="#34ed88" stroke-width="5"/></g><g transform="translate(188 82)"><g class="stopper"><circle r="13" stroke="white" stroke-width="2" fill="#111516"/><path d="M-5 -5L5 5M5 -5L-5 5" stroke="#34ed88" stroke-width="2.5"/></g></g><g class="route keep" fill="none"><path d="M76 238H188L240 207H300L356 238H481" stroke="#111719" stroke-width="7"/><path class="signal" d="M76 238H188L240 207H300L356 238H481" stroke="#34ed88" stroke-width="5"/></g><circle cx="77" cy="82" r="7" stroke="#111516" stroke-width="1.7" fill="white"/><circle cx="77" cy="82" r="3" fill="#111516"/><circle cx="77" cy="238" r="7" stroke="#111516" stroke-width="1.7" fill="white"/><circle cx="77" cy="238" r="3" fill="#111516"/><circle cx="481" cy="82" r="7" stroke="#111516" stroke-width="1.7" fill="white"/><circle cx="481" cy="82" r="3" fill="#111516"/><circle cx="481" cy="238" r="7" stroke="#111516" stroke-width="1.7" fill="white"/><circle cx="481" cy="238" r="3" fill="#111516"/><use href="../assets/parts.svg#folder" transform="translate(280 177) scale(0.49)"/></svg>
+ <span>Former reviewer</span><span>Project team</span><span><b class="only-before">Opens file</b><b class="only-after">Blocked</b></span><span>Opens file</span></div><figcaption class="micro">Before repair &nbsp; / &nbsp; Shared export</figcaption></figure>
+  </div>
+  <div class="report-main"><div><h3>Consequence</h3><p>The decisions in that copy remain visible to someone outside the current project team.</p><h3>Proposed repair</h3><p>Remove the former reviewer’s file permission and keep the team’s access.</p></div><div>
+   <h3>Example check after repair</h3>
+   <table><caption class="sr">Example results</caption><thead><tr><th scope="col">Action</th><th scope="col">Result</th></tr></thead><tbody><tr><th scope="row">Former reviewer opens log</th><td>Blocked</td></tr><tr><th scope="row">Former reviewer opens file</th><td>Blocked</td></tr><tr><th scope="row">Team opens file</th><td>Allowed</td></tr></tbody></table>
+   </div></div>
+  <p class="limit"><strong>Scope</strong> This check covers one file. It cannot settle whether someone downloaded another copy.</p>
+  <div class="sheet-end"><span>Aegis &nbsp; / &nbsp; Example report</span><a href="../inspection-areas/data-access/" class="link">Explore data access <svg class="icon arrow" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a></div>
+ </article></div>
+ </div>
+ <div class="wrap tail"><p>Which of these would you fix first?</p><a href="../inspection-walk/#software" class="btn" data-start>Set a repair order <svg class="icon arrow" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a></div>
+</main>
+<footer><div class="wrap">
+  <div class="foot-grid"><div><a href="../" class="brand" aria-label="Aegis home"><img width="42" height="39" src="../assets/mark.svg" alt="">Aegis</a><p>Defensive cybersecurity</p></div>
+    <nav aria-label="Aegis"><a href="../">Overview</a><a href="../inspection-walk/">Inspection walk</a><a href="../example-report/" aria-current="page">Example report</a><a href="../method/">Method</a><a href="../about/">About</a></nav>
+    <nav aria-label="Inspection areas"><a href="../inspection-areas/">Inspection areas</a><a href="../inspection-areas/software/">Software</a><a href="../inspection-areas/networks/">Networks</a><a href="../inspection-areas/data-access/">Data access</a></nav>
+    <a class="back" href="#top">Back to top <svg class="icon arrow" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a>
+  </div>
+  <div class="foot-end"><a href="https://markovchainsgroup.com/">A Markov Chains company <svg class="icon arrow" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a></div>
+</div></footer>
+</body>
+</html>

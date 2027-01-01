@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Approach — Tessel</title>
+  <meta name="description" content="How Tessel plans to design and build an app, from defining one task to testing it in difficult conditions.">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400..700&amp;family=Geist+Mono:wght@400..600&amp;display=swap">
+  <link rel="stylesheet" href="../assets/site.css">
+  <script src="../assets/apps.js" defer></script>
+  <script src="../assets/site.js" defer></script>
+  <script src="../assets/studies.js" defer></script>
+
+  <link rel="canonical" href="https://markovchainsgroup.com/tessel/approach/">
+</head>
+<body data-page="process" data-root="../">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead frame">
+    <a class="brand" href="../" aria-label="Tessel home"><svg aria-hidden="true" width="36" height="36" viewBox="0 0 40 40" fill="currentColor"><path d="M20 0 40 10 20 20 0 10ZM0 14 18 23V39L10 35V24L0 19ZM40 14 22 23V39L30 35V24L40 19Z"/></svg>Tessel</a>
+    <button type="button" class="menu" aria-expanded="false" aria-controls="navigation" hidden>Menu <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8h20"/><path d="M2 16h20"/></svg></button>
+    <nav aria-label="Main" id="navigation"><a href="../">Overview</a><a href="../anatomy/">Make an app</a><a href="../approach/" aria-current="page">Approach</a><a href="../studio/">Studio</a></nav>
+  </header>
+  <main id="main">
+    <noscript><p class="frame notice">This is a static example. Enable JavaScript to try the controls.</p></noscript>
+    
+  <header class="frame chapter"><h1>Our approach</h1><p>We’d start with one task and build just enough of the app to try it.</p></header>
+  <section class="frame study">
+    <div class="studybar"><span class="mono">Example / Walk planner</span><div class="choices" role="group" aria-label="Compare sketch and app"><button disabled type="button" data-process="0" aria-pressed="false">Sketch</button><button disabled type="button" data-process="1" aria-pressed="true">Compare</button><button disabled type="button" data-process="2" aria-pressed="false">Screen</button></div></div>
+    <div class="comparison gridfield" data-mode="1"><span class="corners" aria-hidden="true"></span>
+      <div class="margins"><div><small>01</small><h2>Show the route</h2><p>Can I tell where the walk takes me?</p></div>
+        <div><small>02</small><h2>Put time first</h2><p>Can I get back in half an hour?</p></div>
+        <div><small>03</small><h2>Make Start easy to find</h2><p>What do I tap when I’m ready?</p></div>
+      </div>
+      <div class="compare-pair">
+        <div class="drawing"><img class="draft" src="../assets/sketch-walk.svg" width="282" height="360" alt="Hand-drawn walk planner screen with a single main action"></div>
+        <div class="built"><div class="device "><div class="screen">
+    <div class="statusbar" aria-hidden="true"><span>9:41</span><i></i><svg viewBox="0 0 46 12"><path d="M0 10V8h2v2zm3 0V6h2v4zm3 0V4h2v6zm3 0V2h2v8zM14 4q6-6 13 0l-1 1q-6-4-11 0zm2 2q5-4 9 0l-1 1q-3-2-7 0zm2 2q2-2 5 0l-2.5 2.5Z"/><rect x="30" y="2" rx="2" width="14" height="8" stroke="currentColor" fill="none"/><rect x="31.5" y="3.5" width="11" height="5" rx=".5"/><path d="M45 4h1v4h-1z"/></svg></div>
+    <div class="app walk  ready">
+    <div class="app-art"><div class="map map-1"><svg aria-hidden="true" viewBox="0 0 600 640" preserveAspectRatio="xMidYMid slice">
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M161,371L86,325L212,123L317,186L401,174L457,294L423,377L335,477L285,448L260,402L211,400L161,371" stroke="white" stroke-width="24"/>
+      <path class="route" d="M161,371L86,325L212,123L317,186L401,174L457,294L423,377L335,477L285,448L260,402L211,400L161,371" stroke="#0070f3" stroke-width="14"/>
+      
+    </g>
+    <circle cx="401" cy="174" r="13" fill="#111" stroke="white" stroke-width="6"/><circle cx="423" cy="377" r="13" fill="#111" stroke="white" stroke-width="6"/>
+    <g transform="translate(161 371)"><circle r="55" fill="#0070f3" opacity=".15"/><circle r="23" fill="#0070f3" stroke="white" stroke-width="8"/></g>
+    <g transform="translate(401 174)"><path fill="#111" stroke="white" stroke-width="4" d="M0 0Q-32 -32 -32 -52a32 32 0 1 1 64 0Q32 -32 0 0Z"/><circle cy="-52" r="11" fill="white"/></g>
+  </svg></div></div>
+    <div class="app-caption"><strong>Riverside loop</strong><div>30 min <span>·</span> 2.4 km</div></div>
+    <div class="app-actions"><button disabled type="button" data-action="start" class="app-action"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" d="M3 10L21 3l-7 18-2-9Z"/></svg>Start walk</button></div>
+    </div></div></div></div>
+      </div>
+    </div>
+  </section>
+  <section class="frame method"><h2>What we’d test</h2>
+    <div><span class="mono">Design</span><h3>Does the idea fit the day?</h3><p>We’d ask someone to pick a route for a lunch break. If they start by checking the clock, time belongs on the first screen.</p></div>
+    <div><span class="mono">Prototype</span><h3>Can someone start on their own?</h3><p>We’d watch where they tap without pointing to a button. A missed action would send us back to the sketch.</p></div>
+    <div><span class="mono">Build</span><h3>What if the walk is interrupted?</h3><p>We’d check that the route survives a locked screen, a lost signal and an app restart. We’d also try <a class="text-link" href="../anatomy/interface/">larger text</a> and a screen reader.</p></div>
+    <a class="text-link" href="../anatomy/">Make an example app</a>
+  </section>
+    <div class="sr" role="status" id="reading"></div>
+  </main>
+  <footer class="frame">
+    <div><a class="brand" href="../" aria-label="Tessel home"><svg aria-hidden="true" width="36" height="36" viewBox="0 0 40 40" fill="currentColor"><path d="M20 0 40 10 20 20 0 10ZM0 14 18 23V39L10 35V24L0 19ZM40 14 22 23V39L30 35V24L40 19Z"/></svg>Tessel</a><a class="group-link" href="https://markovchainsgroup.com/">A Markov Chains company</a></div>
+    <nav aria-label="Footer"><div><a href="../">Overview</a><a href="../approach/" aria-current="page">Approach</a><a href="../studio/">Studio</a></div><div><a href="../anatomy/">Make an app</a><a href="../anatomy/interface/">Larger text</a><a href="../anatomy/logic/">Accidental taps</a><a href="../anatomy/data/">Lost connections</a></div></nav>
+  </footer>
+</body>
+</html>

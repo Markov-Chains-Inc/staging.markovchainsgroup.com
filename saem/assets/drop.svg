@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 284 260" fill="none">
+  <defs>
+    <linearGradient id="water" x2=".14" y2="1">
+      <stop stop-color="#62F0E8"/><stop offset=".48" stop-color="#13D7DB"/><stop offset="1" stop-color="#00BBCA"/>
+    </linearGradient>
+    <path id="shape" d="M145 10C142 7 137 9 134 14C109 54 39 94 39 160C39 216 84 248 143 248C204 248 245 210 245 157C245 102 195 71 145 10Z"/>
+    <clipPath id="inside"><use href="#shape"/></clipPath>
+  </defs>
+  <!-- A single bead of water -->
+  <use href="#shape" fill="url(#water)"/>
+  <g clip-path="url(#inside)">
+    <path d="M141 8C131 42 59 97 55 150C51 208 97 238 169 232L107 272L12 210L28 91Z" fill="#6EF1E7" opacity=".43"/>
+    <path d="M197 45C304 211 104 275 38 165C35 231 81 271 155 266C250 260 292 137 197 45Z" fill="#00A8BC" opacity=".52"/>
+    <path d="M221 108C228 121 237 145 230 162" stroke="#5DEBE9" stroke-width="6" stroke-linecap="round" opacity=".65"/>
+    <path d="M115 60C104 72 91 83 84 96C81 103 89 106 94 99C104 83 112 72 119 63C121 60 119 57 115 60Z" fill="#EEFFFF"/>
+    <ellipse cx="76.8" cy="112" rx="5.5" ry="7" transform="rotate(21 76.8 112)" fill="#EEFFFF"/>
+  </g>
+  <g fill="#073B4C">
+    <ellipse cx="103" cy="149" rx="9.8" ry="15"/>
+    <ellipse cx="183" cy="149" rx="9.8" ry="15"/>
+    <path d="M124 169Q143 176 162 169Q165 168 164 174C161 187 152 193 143 193C132 193 124 185 122 174Q121 168 124 169Z"/>
+  </g>
+  <g fill="white"><circle cx="106" cy="143" r="3.6"/><circle cx="186" cy="143" r="3.6"/></g>
+  <path d="M131 185Q141 175 154 185Q143 197 131 185Z" fill="#FF907C"/>
+  <g fill="#FFAE91">
+    <ellipse cx="79" cy="171" rx="14" ry="7.7" transform="rotate(9 79 171)"/>
+    <ellipse cx="206" cy="171" rx="14" ry="7.7" transform="rotate(-9 206 171)"/>
+  </g>
+  <path d="M61 191C32 202 16 176 12 161Q9 145 24 149Q43 154 59 170" fill="#00C7D1"/>
+  <path d="M55 190Q26 201 13 162Q15 195 52 201Z" fill="#00B5C5"/>
+  <path d="M226 175C251 179 277 143 272 128C267 111 246 129 226 149" fill="#03CED4"/>
+  <path d="M237 166Q259 164 272 130C274 146 256 176 237 179Z" fill="#00B2C1"/>
+</svg>

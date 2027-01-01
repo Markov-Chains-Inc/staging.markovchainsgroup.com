@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Compare two versions of a packing instruction and recover the revision that applied to an earlier batch.">
+<title>Document control — Prana</title>
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+<script src="../../assets/site.js" defer></script>
+<link rel="canonical" href="https://markovchainsgroup.com/prana/focus-areas/documentation/">
+</head>
+<body class="docs" id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="shell bar">
+    <a class="brand" href="../../" aria-label="Prana home"><img alt="Prana" src="../../assets/prana.svg" width="178" height="48"></a>
+    <button type="button" class="menu-trigger" aria-expanded="false" aria-controls="navigation" hidden>Menu <span></span></button>
+    <nav aria-label="Main" id="navigation">
+      <a href="../../">Overview</a>
+      <a href="../../focus-areas/" aria-current="true">Record systems</a>
+      <a href="../../record-explorer/">Batch tracer</a>
+      <a href="../../about/">About Prana</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<nav class="crumbs shell" aria-label="Breadcrumb"><a href="../../">Overview</a><i>/</i><a href="../../focus-areas/">Record systems</a><i>/</i><span aria-current="page">Document control</span></nav>
+
+<header class="shell title"><h1>Document control</h1><p>When an instruction changes, a maker still needs to show which version the team followed on each run. The packing order identifies the revision for each batch.</p></header>
+<section class="shell instrument doc-tool blueprint" aria-label="Look up a packing instruction">
+  <div class="doc-source">
+    <span class="example">Example  ·  Packing order</span>
+    <div class="segment" role="group" aria-label="Retrieve an instruction" hidden><button type="button" data-order="B-17" aria-pressed="true">B-17</button><button type="button" data-order="B-18" aria-pressed="false">B-18</button><button type="button" data-order="B-19" aria-pressed="false">B-19</button></div>
+    <img src="../../assets/B-17.svg" alt="Example tablet carton" class="drawing">
+    <p class="reference">B-17 &nbsp; / &nbsp; PK-6 &nbsp; / &nbsp; Rev B</p>
+  </div>
+  <div class="doc-holder">
+    <article class="document" aria-live="polite">
+      <header><b>PK-6</b><span>Revision B</span></header>
+      <h2>Printed code check</h2>
+      <ol>
+        <li>Read the batch code on the carton.</li>
+        <li>Record the code and compare it with the packing order.</li>
+        <li hidden>Repeat the check after a change of carton lot.</li>
+      </ol>
+      <div class="doc-foot"><span>Instruction excerpt</span><span class="barcode" aria-hidden="true"></span></div>
+    </article>
+  </div>
+</section>
+<section class="shell revisions">
+  <header>
+    <h2>What changed?</h2>
+    <p>Both revisions call for a code check. Revision C adds a repeat check when the carton lot changes. Applying it to B-17 could make an earlier record look incomplete.</p>
+  </header>
+  <div>
+    <table>
+      <caption>Example · Packing instruction PK-6</caption>
+      <thead><tr><th scope="col">Batch</th><th scope="col">Revision</th><th scope="col">Repeat check</th></tr></thead>
+      <tbody><tr><th scope="row">B-17</th><td>B</td><td>Not specified</td></tr><tr><th scope="row">B-18</th><td>C</td><td>On carton lot change</td></tr><tr><th scope="row">B-19</th><td>C</td><td>On carton lot change</td></tr></tbody>
+    </table>
+    <a class="primary" href="../../record-explorer/?batch=B-17&amp;step=instruction">Inspect B-17 in the tracer<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+  </div>
+</section>
+</main>
+<footer class="footer">
+  <div class="shell">
+    <div class="foot-nav">
+      <a class="brand" href="../../" aria-label="Prana home"><img alt="Prana" src="../../assets/prana.svg" width="178" height="48"></a>
+      <nav aria-label="Site"><a href="../../">Overview</a>
+      <a href="../../focus-areas/">Record systems</a>
+      <a href="../../record-explorer/">Batch tracer</a>
+      <a href="../../about/">About Prana</a></nav>
+      <nav aria-label="Record systems"><a href="../../focus-areas/traceability/">Traceability</a>
+      <a href="../../focus-areas/documentation/" aria-current="page">Document control</a>
+      <a href="../../focus-areas/quality-records/">Quality records</a></nav>
+      <a href="#top" class="to-top">Back to top <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></a>
+    </div>
+    <div class="credit"><a href="https://markovchainsgroup.com/">A Markov Chains company</a><span class="printmark" aria-hidden="true"></span></div>
+  </div>
+</footer>
+</body>
+</html>

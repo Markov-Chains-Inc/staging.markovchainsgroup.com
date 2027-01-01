@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 386" fill="#fff1d2" stroke="#191810" stroke-width="8" stroke-linejoin="round">
+<rect x="4" y="6" width="340" height="374" rx="16" fill="#e5c69b"/>
+<rect x="19" y="21" width="310" height="342" rx="8" stroke-width="4"/>
+<g transform="rotate(8 175 193)">
+<rect x="57" y="54" width="249" height="293" rx="32" fill="#191810"/>
+<rect x="43" y="46" width="249" height="293" rx="32"/>
+<rect x="60" y="65" width="215" height="253" rx="18" fill="#191810"/>
+<g id="onion" stroke-width="6"><circle cx="124" cy="126" r="58"/><circle cx="124" cy="126" r="41"/><circle cx="124" cy="126" r="23"/></g>
+<use href="#onion" x="86" y="16"/><use href="#onion" x="64" y="94"/><use href="#onion" x="2" y="75"/>
+<use href="#onion" x="13" y="124"/><use href="#onion" x="88" y="123"/>
+<use href="#onion" x="44" y="59"/>
+</g></svg>

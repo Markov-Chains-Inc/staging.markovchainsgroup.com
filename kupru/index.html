@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Data systems for oil and underground resources | Kupru</title>
+  <meta name="description" content="Kupru is developing subsurface data systems. Explore the connections between well logs, reservoir volumes and oil flows with illustrative data.">
+  <meta name="theme-color" content="#10100f">
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chivo:wght@400;500&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Newsreader:opsz,wght@60,400&amp;display=swap">
+  <link rel="stylesheet" href="./assets/site.css">
+  <script src="./assets/main.js" defer></script>
+  <script src="./assets/wells.js" defer></script>
+  <script src="./assets/strata.js" defer></script>
+<link rel="canonical" href="https://markovchainsgroup.com/kupru/">
+</head>
+<body id="top" class="home">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="mast">
+    <a class="brand" href="./" aria-label="Kupru home"><img src="./assets/kupru.svg" width="144" height="36" alt="Kupru"></a>
+    <button type="button" class="toggle" aria-expanded="false" aria-controls="nav"><span>Menu</span><i aria-hidden="true"></i></button>
+    <nav id="nav" aria-label="Main"><a href="./" aria-current="page">Overview</a><a href="./systems/">Data systems</a><a href="./log-explorer/">Log explorer</a><a href="./company/">Company</a></nav>
+  </header>
+  <main id="main">
+
+    <section class="cover" aria-labelledby="intro">
+      <div class="landscape">
+        <div class="intro">
+          <h1 id="intro">Subsurface data systems</h1>
+          <p>Kupru is developing software to interpret well logs, estimate reservoir volumes and trace the flow of oil.</p>
+          <a class="button" href="./systems/">Explore systems <svg class="arrow" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M2 10h15m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.6"/></svg></a>
+        </div>
+        <div class="section-art">
+          <canvas id="strata" aria-hidden="true"></canvas>
+          <div class="scale" aria-hidden="true"><span>0 m</span><span>500</span><span>1,000</span><span>1,500</span><span>2,000</span></div>
+          <div class="stations" role="group" aria-label="Select a well to read its values">
+            <button type="button" class="bore b1" disabled aria-pressed="false" aria-label="Well K-01"><span class="station"><i></i>K–01</span><span class="pipe"></span><i class="probe"></i></button><button type="button" class="bore b2" disabled aria-pressed="true" aria-label="Well K-02"><span class="station"><i></i>K–02</span><span class="pipe"></span><i class="probe"></i></button><button type="button" class="bore b3" disabled aria-pressed="false" aria-label="Well K-03"><span class="station"><i></i>K–03</span><span class="pipe"></span><i class="probe"></i></button>
+          </div>
+        </div>
+      </div>
+      <div class="instruments">
+        <div class="caption"><svg class="log-icon" width="27" height="22" viewBox="0 0 27 22" fill="none" aria-hidden="true"><path d="M0 12h5l2-7 4 15 4-18 4 15 2-8 2 3h4" stroke="currentColor" stroke-width="1.5"/></svg> Example section</div>
+        <div class="measurements" aria-live="polite" aria-atomic="true">
+          <b id="well-id">K–02</b><span>Depth <strong id="depth">2,200 m</strong></span><span>GR <strong id="gamma">44 API</strong></span><span>Rt <strong id="resistance">14.8 Ω·m</strong></span>
+        </div>
+        <a href="./log-explorer/" id="open-log">Open log explorer <svg class="arrow" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M2 10h15m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.6"/></svg></a>
+      </div>
+    </section>
+    <section class="home-depth shell">
+      <div class="core-figure" aria-hidden="true"><img loading="lazy" width="420" height="640" src="./assets/core.svg" alt=""></div>
+      <div class="directory">
+        <span class="status">In development</span>
+        <h2>From the well to the field</h2>
+        <p>For oil and other underground resources, one well gives a local view. We plan to connect readings at depth with maps of the reservoir and records of what leaves the field.</p>
+        <nav aria-label="Explore planned systems">
+          <a href="./systems/well-logs/"><span>01</span><div><h3>Well logs</h3><p>Do the curves line up at the same depth?</p></div></a>
+          <a href="./systems/reservoir-volumes/"><span>02</span><div><h3>Reservoir volumes</h3><p>How much space is there in the rock?</p></div></a>
+          <a href="./systems/oil-flows/"><span>03</span><div><h3>Oil flows</h3><p>Can the records account for a change in storage?</p></div></a>
+        </nav>
+      </div>
+    </section>
+  </main>
+  <footer class="foot">
+    <div class="shell">
+      <div class="foot-main">
+        <div><a class="brand" href="./" aria-label="Kupru home"><img src="./assets/kupru.svg" width="144" height="36" alt="Kupru"></a><span class="status">In development</span></div>
+        <nav aria-label="Systems"><a href="./systems/">Data systems</a><a href="./systems/well-logs/">Well logs</a><a href="./systems/reservoir-volumes/">Reservoir volumes</a><a href="./systems/oil-flows/">Oil flows</a></nav>
+        <nav aria-label="More about Kupru"><a href="./" aria-current="page">Overview</a><a href="./log-explorer/">Log explorer</a><a href="./company/">Company</a></nav>
+        <a class="surface" href="#top">Back to surface <svg class="arrow up" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M2 10h15m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.6"/></svg></a>
+      </div>
+      <div class="colophon"><span>© Kupru</span><a href="https://markovchainsgroup.com/">A Markov Chains company</a></div>
+    </div>
+  </footer>
+</body>
+</html>

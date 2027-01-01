@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Build the arch — Voxel</title>
+  <meta name="description" content="Look inside a filament print head. Change the nozzle gap and inspect the first lines of a bracket before building the arch.">
+  <link rel="canonical" href="https://markovchainsgroup.com/voxel/process/printing/">
+  <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg">
+  <link rel="stylesheet" href="../../assets/site.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" media="print" onload="this.media='all'">
+  <script defer src="../../assets/site.js"></script>
+</head>
+<body class="printing">
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast">
+  <div class="wrap">
+  <a class="logo" href="../../" aria-label="Voxel home"><img src="../../assets/voxel.svg" width="178" height="48" alt="Voxel"></a>
+  <button class="toggle" aria-expanded="false" aria-controls="navigation">Menu <span></span></button>
+  <nav id="navigation" aria-label="Main">
+    <a href="../../">Overview</a>
+    <a href="../../planner/">Print planner</a>
+    <a href="../../process/" aria-current="true">Making a part</a>
+    <a href="../../materials/">Materials</a>
+    <a href="../../about/">About Voxel</a>
+  </nav>
+  </div>
+</header>
+<main id="main">
+<nav class="stages wrap" aria-label="Making a part"><a href="../" class="up"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M2 12h19m-8-8 8 8-8 8"/></svg> Making a part</a><div><a href="../../process/model/"><span>01</span> Model</a><a href="../../process/slicing/"><span>02</span> Slicing</a><a href="../../process/printing/" aria-current="page"><span>03</span> Printing</a><a href="../../process/finishing/"><span>04</span> Finishing</a></div></nav>
+
+<div class="wrap title-block">
+  <h1>Build the arch</h1>
+  <p class="lead">For the pin to slide, the arch needs to hold its shape. That starts with a flat base and a continuous first layer.</p>
+</div>
+<section class="dark hot-end">
+  <div class="wrap hot-grid">
+    <figure>
+      <img src="../../assets/extrusion.svg" alt="Cutaway of the print head. Filament travels down through the heater and leaves a line on the previous layers as the nozzle moves right.">
+      <figcaption class="micro">Example &nbsp;/&nbsp; Extrusion head, section view</figcaption>
+    </figure>
+    <div>
+      <h2>Through the nozzle</h2>
+      <ol class="flow">
+        <li><h3>Feed</h3><p>Drive gears push solid filament into the print head. Fins help keep the upper section cool so the strand stays stiff enough to push.</p></li>
+        <li><h3>Heat</h3><p>Inside the heated block, plastic softens and starts to flow. Different <a href="../../materials/">filaments</a> need different temperatures.</p></li>
+        <li><h3>Deposit</h3><p>The narrow tip guides the flow. As the head moves, it presses a line against the layer below. The two surfaces need enough heat and contact to bond.</p></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="wrap gap">
+  <div>
+    <h2>Check the first layer</h2>
+    <p class="lead">The distance between nozzle and bed changes the shape of the first lines.</p>
+    <div class="options js" role="group" aria-label="First layer nozzle gap"><button aria-pressed="false">Too close</button><button aria-pressed="true">Even</button><button aria-pressed="false">Too far</button></div>
+    <p aria-live="polite" class="gap-reading">The lines flatten enough to meet. A continuous first layer helps the base stay in contact with the bed.</p>
+  </div>
+  <figure>
+    <svg viewBox="0 0 480 286" role="img" aria-label="Cross-section of five printed lines and the nozzle above a print bed">
+      <defs>
+        <linearGradient id="line" x2="0" y2="1"><stop stop-color="#fe825c"/><stop offset=".4" stop-color="#ff4712"/><stop offset="1" stop-color="#b02902"/></linearGradient>
+        <pattern id="plate" patternUnits="userSpaceOnUse" width="7" height="7" patternTransform="rotate(32)"><path d="M1 0V7" stroke="#151513"/></pattern>
+      </defs>
+      <g class="gap-nozzle">
+        <path d="M215 16H265V103L249 174H232L215 103Z" fill="#ff4512"/>
+        <path fill="#373734" d="M136 35H344V106L268 173H250L265 100V35H215V100L231 173H213L136 106Z"/>
+        <path fill="#151513" d="M136 101h76v5h-76zm132 0h76v5h-76z"/>
+        <path d="M233 61V115L240 144" fill="none" stroke="#ff9265" stroke-width="3"/>
+      </g>
+      <g class="tracks" fill="url(#line)" stroke="#bd3004">
+        <rect x="20" y="173" width="88" height="48" rx="22"/><rect x="108" y="173" width="88" height="48" rx="22"/>
+        <rect x="196" y="173" width="88" height="48" rx="22"/><rect x="284" y="173" width="88" height="48" rx="22"/><rect x="372" y="173" width="88" height="48" rx="22"/>
+      </g>
+      <path d="M6 221H474V249H6Z" fill="url(#plate)" stroke="#151513" stroke-width="2"/>
+    </svg>
+    <figcaption class="micro">Example &nbsp;/&nbsp; Adjacent lines, end view</figcaption>
+  </figure>
+</section>
+<section class="wrap arch-note">
+  <h2>As the gap closes</h2>
+  <p>Near the top of the hole, a strand has to span open air. Cooling can limit sag, but cooling too quickly can weaken the bond. Once the bracket has cooled, <a href="../finishing/">check the pin</a> against the printed arch.</p>
+</section>
+
+</main>
+<footer class="wrap">
+  <div class="footmark"><a class="logo" href="../../" aria-label="Voxel home"><img src="../../assets/voxel.svg" width="178" height="48" alt="Voxel"></a>
+    <a class="markov" href="https://markovchainsgroup.com/">A Markov Chains company</a></div>
+  <nav aria-label="Footer">
+    <a href="../../">Overview</a>
+    <a href="../../planner/">Print planner</a>
+    <a href="../../process/" aria-current="true">Making a part</a>
+    <a href="../../materials/">Materials</a>
+    <a href="../../about/">About Voxel</a>
+  </nav>
+</footer>
+</body>
+</html>

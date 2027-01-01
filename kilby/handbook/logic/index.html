@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en" id="top">
+<head>
+<meta charset="utf-8"><meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Decision logic — Kilby</title>
+<meta name="description" content="Set the rule for a doorbell indicator. Switch the chime, alert setting and test input on an example decision circuit.">
+<meta name="theme-color" content="#f8f3e6">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,72,500;0,72,600;1,72,500&amp;family=Source+Sans+3:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/kilby.css">
+<script defer src="../../assets/kilby.js"></script>
+<link rel="canonical" href="https://markovchainsgroup.com/kilby/handbook/logic/">
+</head>
+<body class="logic" data-root="../../">
+<a class="skip" href="#content">Skip to content</a>
+<header class="mast">
+<div class="wrap">
+<a class="brand" href="../../" aria-label="Kilby home"><img src="../../assets/logo.svg" alt="Kilby"></a>
+<button class="menu-switch" hidden aria-expanded="false" aria-controls="navigation">Menu <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M2 7H22M2 16H22"/></svg></button>
+<nav id="navigation" aria-label="Main"><a href="../../">Overview</a>
+<a href="../../explorer/">Plan explorer</a>
+<a href="../../handbook/" aria-current="true">Design views</a>
+<a href="../../about/">About Kilby</a>
+</nav>
+</div></header>
+<main id="content">
+<div class="opener wrap"><a class="back" href="../../handbook/"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M21 12H3M10 5L3 12L10 19"/></svg> Design views</a>
+<h1>Decision logic</h1>
+<p>A doorbell indicator should light when it hears the chime and alerts are enabled. A test switch should light it at any time.</p></div>
+<section class="logic-panel dark">
+<div class="wrap">
+<div class="logic-bar"><span class="caption"><b>Fig. 01</b> Example indicator circuit</span><span data-ui hidden>Switch an input to see the result.</span></div>
+<div class="circuit">
+<div class="logic-keys">
+<button class="logic-switch" disabled data-switch="0" aria-pressed="true"><span>Chime</span><b>1</b></button>
+<button class="logic-switch" disabled data-switch="1" aria-pressed="true"><span>Alerts</span><b>1</b></button>
+<button class="logic-switch" disabled data-switch="2" aria-pressed="false"><span>Test</span><b>0</b></button></div>
+<svg class="logic-diagram" viewBox="0 0 500 260" fill="none" stroke-width="4" stroke="currentColor" role="img" aria-label="An AND gate checks Chime and Alerts. An OR gate combines that result with Test.">
+<path data-wire="0" d="M0 35H85"/><path data-wire="1" d="M0 130H31V101H85"/>
+<path data-wire="2" d="M0 225H230L285 170H321"/>
+<path data-wire="3" d="M220 68H267L302 103H321"/><path data-wire="4" d="M449 136H500"/>
+<path class="gate-a" d="M85 11H163A57 57 0 0 1 163 125H85Z"/>
+<path class="gate-o" d="M302 71Q400 71 449 136Q400 201 302 201Q343 136 302 71Z"/>
+<g fill="currentColor" stroke="none" text-anchor="middle"><text x="147" y="78">AND</text><text x="374" y="146">OR</text></g>
+</svg>
+<svg class="mobile-logic" viewBox="0 0 330 347" fill="none" stroke-width="3.5" stroke="currentColor" role="img" aria-label="Chime and Alerts feed an AND gate. The result and Test feed an OR gate.">
+<path data-wire="0" d="M52 0V57H82V76"/><path data-wire="1" d="M165 0V57H136V76"/>
+<path data-wire="2" d="M278 0V182L247 213H220V238"/>
+<path data-wire="3" d="M109 166V185L155 218V238"/><path data-wire="4" d="M188 325V347"/>
+<path class="gate-a" d="M55 76H163V113A54 54 0 0 1 55 113Z"/>
+<path class="gate-o" d="M120 220Q188 255 256 220Q256 290 188 325Q120 290 120 220Z"/>
+<g stroke="none" fill="currentColor" font-family="monospace" font-size="22" font-weight="600" text-anchor="middle"><text x="109" y="124">AND</text><text x="188" y="275">OR</text></g>
+</svg>
+<div class="bulb"><img src="../../assets/lamp.svg" alt="Indicator light"><strong data-value="lamp">Light on</strong></div>
+</div>
+<p class="verdict" data-value="verdict" aria-live="polite">The chime and the alert setting both give a 1. The indicator lights up.</p>
+</div></section>
+<section class="wrap rule-check">
+<div>
+<h2>What to check</h2>
+<p>Try turning alerts off while the chime is still present. The AND gate loses a required input. Now turn on the test switch. The OR gate lets a test light the indicator independently.</p></div>
+<div>
+<h3>Try another rule</h3>
+<p>What if either input alone could turn the light on? Compare the same inputs across six gates.</p><a class="jump" href="../../logic-lab/">Use the logic lab <svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M3 12H21M14 5L21 12L14 19"/></svg></a></div></section>
+<div class="wrap return"><a class="back" href="../../handbook/"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M21 12H3M10 5L3 12L10 19"/></svg> Design views</a><a href="../../explorer/" class="line-link">Open the plan explorer</a></div></main>
+<footer>
+<div class="wrap">
+<div class="foot"><a class="brand" href="../../" aria-label="Kilby home"><img src="../../assets/logo.svg" alt="Kilby"></a>
+<nav aria-label="Footer"><a href="../../">Overview</a>
+<a href="../../explorer/">Plan explorer</a>
+<a href="../../handbook/" aria-current="true">Design views</a>
+<a href="../../about/">About Kilby</a>
+</nav>
+<nav aria-label="Design details"><a href="../../handbook/anatomy/">Chip connections</a>
+<a href="../../handbook/logic/" aria-current="page">Decision logic</a>
+<a href="../../handbook/layout/">Layout on silicon</a>
+<a href="../../logic-lab/">Logic lab</a>
+</nav>
+<a href="#top" class="up">Back to top <svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M12 21V3M5 10L12 3L19 10"/></svg></a></div>
+<div class="foot-base"><a href="https://markovchainsgroup.com/">A Markov Chains company</a><span aria-hidden="true"></span></div>
+</div></footer>
+</body>
+</html>

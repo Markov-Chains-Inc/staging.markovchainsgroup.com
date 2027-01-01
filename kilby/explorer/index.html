@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en" id="top">
+<head>
+<meta charset="utf-8"><meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plan explorer — Kilby</title>
+<meta name="description" content="Change the task, inspect the blocks of a conceptual chip and test example signals for a doorbell, a printed mark or a fan.">
+<meta name="theme-color" content="#f8f3e6">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,72,500;0,72,600;1,72,500&amp;family=Source+Sans+3:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="../assets/kilby.css">
+<script defer src="../assets/kilby.js"></script>
+<link rel="canonical" href="https://markovchainsgroup.com/kilby/explorer/">
+</head>
+<body class="explorer" data-root="../">
+<a class="skip" href="#content">Skip to content</a>
+<header class="mast">
+<div class="wrap">
+<a class="brand" href="../" aria-label="Kilby home"><img src="../assets/logo.svg" alt="Kilby"></a>
+<button class="menu-switch" hidden aria-expanded="false" aria-controls="navigation">Menu <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M2 7H22M2 16H22"/></svg></button>
+<nav id="navigation" aria-label="Main"><a href="../">Overview</a>
+<a href="../explorer/" aria-current="page">Plan explorer</a>
+<a href="../handbook/">Design views</a>
+<a href="../about/">About Kilby</a>
+</nav>
+</div></header>
+<main id="content">
+<div class="wrap explorer-start">
+<div>
+<h1>Plan explorer</h1>
+<p>Change the task and see which blocks need more room.</p></div>
+<div class="tasks options" data-ui hidden role="group" aria-label="Choose a task">
+<button data-task="hearing" aria-pressed="true"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M2 11V13M5.3 7V17M8.6 3V21M12 8V16M15.4 5V19M18.7 9V15M22 11V13"/></svg>Hearing</button>
+<button data-task="seeing" aria-pressed="false"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M1.5 12Q12-3 22.5 12Q12 27 1.5 12ZM15.5 12A3.5 3.5 0 1 1 8.5 12A3.5 3.5 0 1 1 15.5 12Z"/></svg>Seeing</button>
+<button data-task="control" aria-pressed="false"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M3 6H8M12 6H21M3 12H14M18 12H21M3 18H6M10 18H21M8 4H12V8H8ZM14 10H18V14H14ZM6 16H10V20H6Z"/></svg>Control</button></div></div>
+<section class="workbench wrap" aria-label="Example floor plan">
+<div class="desk dark">
+<div class="desk-top"><span>Example floor plan</span>
+<button hidden data-ui class="zoom" aria-pressed="false"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M17 17L22 22M19 10.5A8.5 8.5 0 1 1 2 10.5A8.5 8.5 0 1 1 19 10.5M7 10.5H14M10.5 7V14"/></svg><span>Zoom in</span></button></div>
+<div class="lens">
+<div class="plot">
+<img class="surface" src="../assets/hearing0.svg" alt="An example die divided into four functional blocks.">
+<div class="locator"></div>
+<div class="pins" role="group" aria-label="Inspect a block" data-ui hidden>
+<button class="pin" data-pin="0">1</button>
+<button class="pin" data-pin="1">2</button>
+<button class="pin" data-pin="2">3</button>
+<button class="pin" data-pin="3">4</button></div>
+</div></div>
+<div class="stepper" data-ui hidden>
+<button data-step="-1" aria-label="Previous block"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M21 12H3M10 5L3 12L10 19"/></svg></button>
+<span>Block <span data-value="num">1</span> / 4</span>
+<button data-step="1" aria-label="Next block"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M3 12H21M14 5L21 12L14 19"/></svg></button></div>
+</div>
+<div class="brief">
+<h2 data-value="job">Listen for a doorbell</h2>
+<div class="options modes" data-ui hidden role="group" aria-label="Change the brief">
+<button data-mode="0" aria-pressed="true"><span data-value="basic">Single ring</span></button>
+<button data-mode="1" aria-pressed="false"><span data-value="variant">Double ring</span></button></div>
+<p data-value="why" aria-live="polite">A single ring needs only a short sound record. The largest block looks for the chime in those samples.</p>
+<div class="inspection">
+<div class="report" aria-live="polite" aria-atomic="true">
+<h2><span class="badge" data-value="num">1</span><span data-value="block">Sound input</span></h2>
+<p data-value="detail">A microphone signal enters here. This block turns it into a sequence of samples.</p></div>
+<dl class="io">
+<div><dt>In</dt><dd data-value="input">Sound</dd></div>
+<div><dt>Out</dt><dd data-value="output">Samples</dd></div></dl>
+</div></div>
+</section>
+<div class="wrap sequence" data-ui hidden role="group" aria-label="Follow the signal through the four blocks">
+<button data-pin="0"><span class="badge">1</span><span data-value="part0">Sound input</span></button>
+<button data-pin="1"><span class="badge">2</span><span data-value="part1">Sound store</span></button>
+<button data-pin="2"><span class="badge">3</span><span data-value="part2">Chime detector</span></button>
+<button data-pin="3"><span class="badge">4</span><span data-value="part3">Light control</span></button>
+</div>
+<noscript>
+<p class="wrap">The microphone feeds a sound store. A chime detector checks those samples and passes a match to the light control.</p></noscript>
+<section class="signal dark">
+<div class="wrap">
+<div class="signal-top">
+<h2><span data-value="situation">A doorbell you can see</span></h2>
+<div class="options samples" data-ui hidden role="group" aria-label="Try a different input">
+<button data-sample="0" aria-pressed="true"><span data-value="first">One ring</span></button>
+<button data-sample="1" aria-pressed="false"><span data-value="second">Two rings</span></button>
+<button data-sample="2" aria-pressed="false"><span data-value="third">Knock</span></button></div>
+</div>
+<p class="test-note">Example signal <span data-ui hidden>· Switch the rule below to compare responses to the same input.</span></p>
+<div class="flow">
+<figure class="source"><img class="source-art" src="../assets/microphone.svg" alt="">
+<figcaption data-value="source">Microphone</figcaption></figure>
+<figure class="middle">
+<div class="scope">
+<svg aria-hidden="true" viewBox="0 0 600 220" fill="none">
+<defs><pattern id="grid" width="40" height="22" patternUnits="userSpaceOnUse"><path d="M0 22V0H40" stroke="#739c85" stroke-width="1"/></pattern></defs>
+<path fill="url(#grid)" stroke="#99ac91" stroke-width="2" d="M1 1H599V219H1Z"/>
+<path d="M0 110H600M300 0V220M10 105v5M20 105v5M30 105v5M40 105v10M50 105v5M60 105v5M70 105v5M80 105v10M90 105v5M100 105v5M110 105v5M120 105v10M130 105v5M140 105v5M150 105v5M160 105v10M170 105v5M180 105v5M190 105v5M200 105v10M210 105v5M220 105v5M230 105v5M240 105v10M250 105v5M260 105v5M270 105v5M280 105v10M290 105v5M300 105v5M310 105v5M320 105v10M330 105v5M340 105v5M350 105v5M360 105v10M370 105v5M380 105v5M390 105v5M400 105v10M410 105v5M420 105v5M430 105v5M440 105v10M450 105v5M460 105v5M470 105v5M480 105v10M490 105v5M500 105v5M510 105v5M520 105v10M530 105v5M540 105v5M550 105v5M560 105v10M570 105v5M580 105v5M590 105v5" stroke="#99ac91" stroke-width="1.3"/>
+<path class="wave" stroke="#ffad73" stroke-width="3.3" stroke-linejoin="round" d="M0 110H60L70 90L80 150L90 50L100 175L110 25L120 180L130 40L140 173L150 52L160 160L170 66L180 151L190 75L200 141L210 84L220 132L230 93L240 123L250 101L260 115L270 110H600"/>
+</svg></div>
+<figcaption data-value="trace">Chime detected</figcaption></figure>
+<figure class="target">
+<div class="output-art"><img class="target-art" src="../assets/lamp.svg" alt=""><span aria-hidden="true"></span></div>
+<figcaption data-value="target">Indicator</figcaption></figure>
+</div>
+<div class="response">
+<div class="options rule-mode" data-ui hidden role="group" aria-label="Compare the same input under another rule">
+<button data-mode="0" aria-pressed="true"><span data-value="basic">Single ring</span></button>
+<button data-mode="1" aria-pressed="false"><span data-value="variant">Double ring</span></button></div>
+<p data-value="result" aria-live="polite">The sound matches the chime. The indicator lights up.</p></div>
+</div></section>
+<section class="wrap explanation">
+<h2>What changes on the die?</h2>
+<p>The coloured areas show design choices. Keeping more history gives the store a larger share of the drawing. Checking a more complex pattern gives the detector more space. The sizes illustrate priorities, with no physical scale.</p>
+<a href="../handbook/layout/" class="line-link">See how a layout takes shape</a>
+</section>
+</main>
+<footer>
+<div class="wrap">
+<div class="foot"><a class="brand" href="../" aria-label="Kilby home"><img src="../assets/logo.svg" alt="Kilby"></a>
+<nav aria-label="Footer"><a href="../">Overview</a>
+<a href="../explorer/" aria-current="page">Plan explorer</a>
+<a href="../handbook/">Design views</a>
+<a href="../about/">About Kilby</a>
+</nav>
+<nav aria-label="Design details"><a href="../handbook/anatomy/">Chip connections</a>
+<a href="../handbook/logic/">Decision logic</a>
+<a href="../handbook/layout/">Layout on silicon</a>
+<a href="../logic-lab/">Logic lab</a>
+</nav>
+<a href="#top" class="up">Back to top <svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M12 21V3M5 10L12 3L19 10"/></svg></a></div>
+<div class="foot-base"><a href="https://markovchainsgroup.com/">A Markov Chains company</a><span aria-hidden="true"></span></div>
+</div></footer>
+</body>
+</html>

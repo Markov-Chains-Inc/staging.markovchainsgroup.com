@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How AI workload routing would work — Acentra</title>
+  <meta name="description" content="Explore how Acentra plans to match an AI job to available hardware. Follow the same job from its requirements to a fallback route.">
+  <link rel="canonical" href="https://markovchainsgroup.com/acentra/routing/">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500..800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/site.css">
+  <script src="../assets/site.js" defer></script>
+</head>
+<body class="routing">
+<a class="skip" href="#content">Skip to content</a>
+<header id="top" class="wrap">
+  <a href="../" class="brand" aria-label="Acentra home"><svg viewBox="0 0 60 50" width="48" height="40" aria-hidden="true" fill="currentColor"><path d="M0 48 23.4 5.3Q25.8 1 30 1t6.6 4.3L60 48H46.6L30 16.9 13.4 48ZM20 48l10-19 10 19Z"/></svg>Acentra</a>
+  <button type="button" class="menu" aria-expanded="false" aria-controls="navigation" hidden><span>Menu</span><span aria-hidden="true"></span></button>
+  <nav id="navigation" aria-label="Main">
+    <a href="../">Overview</a> <a href="../routing/" aria-current="page">How routing works</a> <a href="../simulator/">Route simulator</a> <a href="../about/">About</a>
+  </nav>
+</header>
+<main id="content">
+
+<div class="wrap inner"><h1>How routing works</h1><p class="lead">Acentra would look for a second way to run the same job. Choose a workload to see which machines could take it if the first choice goes offline.</p></div>
+  <section class="wrap routes">
+    <div class="heading"><div class="choices" role="group" aria-label="Check a workload" hidden><button type="button" data-choice="0" aria-pressed="true">Training</button><button type="button" data-choice="1" aria-pressed="false">Inference</button><button type="button" data-choice="2" aria-pressed="false">Fine-tuning</button><button type="button" data-choice="3" aria-pressed="false">Batch scoring</button></div><span class="sample">Example routes</span></div>
+    <div class="fork-map"><div class="branch-art">
+      <svg viewBox="0 0 500 400" preserveAspectRatio="none" aria-hidden="true">
+        <path class="rail blue " d="M0 200H110Q132 200 147 185L267 65Q282 50 304 50H500"/><path class="rail red miss" d="M0 200H188Q205 200 217 188L243 162Q255 150 272 150H500"/><path class="rail green " d="M0 200H188Q205 200 217 212L243 238Q255 250 272 250H500"/><path class="rail yellow miss" d="M0 200H110Q132 200 147 215L267 335Q282 350 304 350H500"/>
+      </svg>
+      <div class="branch-job"><svg width="22" height="22" class="icon i-train" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m2 7 10-5 10 5-10 5zm0 5 10 5 10-5M2 17l10 5 10-5"/></svg><strong>Training</strong><span>32 GB</span></div>
+      <div class="fork"><svg viewBox="0 0 60 50" width="48" height="40" aria-hidden="true" fill="currentColor"><path d="M0 48 23.4 5.3Q25.8 1 30 1t6.6 4.3L60 48H46.6L30 16.9 13.4 48ZM20 48l10-19 10 19Z"/></svg></div>
+    </div>
+    <div class="branches">
+        <div class="branch blue "><span class="stop-dot"></span><img src="../assets/cloud.svg" width="380" height="290" alt="" class="machine "><strong>Cloud GPU</strong><span class="verdict">First choice</span></div><div class="branch red miss"><span class="stop-dot"></span><img src="../assets/accelerator.svg" width="380" height="290" alt="" class="machine "><strong>AI accelerator</strong><span class="verdict">No build</span></div><div class="branch green "><span class="stop-dot"></span><img src="../assets/gpu.svg" width="380" height="290" alt="" class="machine "><strong>On-site GPU</strong><span class="verdict">Fallback</span></div><div class="branch yellow miss"><span class="stop-dot"></span><img src="../assets/cluster.svg" width="380" height="290" alt="" class="machine "><strong>CPU cluster</strong><span class="verdict">No build</span></div>
+    </div></div>
+    <div class="route-info"><p role="status">Training can use either GPU. Both have a compatible build and at least 32 GB free.</p>
+      <a class="textlink carry" href="../simulator/?mix=1000">Try this job in the simulator</a></div>
+  </section>
+  <section class="explore">
+    <div class="wrap"><h2>Plan for a change of provider</h2>
+      <div class="stops">
+        <a href="workloads/" class="blue"><strong>Set the requirements</strong><span>See how a rule about data location changes the routes for one job.</span></a>
+        <a href="hardware/" class="red"><strong>Compare hardware</strong><span>Find out which machines have enough memory and the right software.</span></a>
+        <a href="placement/" class="green"><strong>Recover a training run</strong><span>Move to a second GPU and count the steps that have to run again.</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="footer-nav">
+      <a href="../" class="brand" aria-label="Acentra home"><svg viewBox="0 0 60 50" width="48" height="40" aria-hidden="true" fill="currentColor"><path d="M0 48 23.4 5.3Q25.8 1 30 1t6.6 4.3L60 48H46.6L30 16.9 13.4 48ZM20 48l10-19 10 19Z"/></svg>Acentra</a>
+      <nav aria-label="Footer"><a href="../">Overview</a> <a href="../simulator/">Route simulator</a> <a href="../about/">About</a></nav>
+      <nav aria-label="Routing"><a href="../routing/" aria-current="page">How routing works</a> <a href="../routing/workloads/">Job requirements</a> <a href="../routing/hardware/">Hardware options</a> <a href="../routing/placement/">Provider outages</a></nav>
+      <a class="top" href="#top">Back to top <svg width="22" height="22" class="icon i-up" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V3m-8 8 8-8 8 8"/></svg></a>
+    </div>
+    <div class="base"><a href="https://markovchainsgroup.com/">A Markov Chains company</a><span aria-hidden="true"></span></div>
+  </div>
+</footer>
+</body>
+</html>

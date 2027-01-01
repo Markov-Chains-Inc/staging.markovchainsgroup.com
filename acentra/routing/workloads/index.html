@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Set AI job requirements — Acentra</title>
+  <meta name="description" content="Choose a training, inference, fine-tuning or batch job. See how keeping data on site changes the hardware it can use.">
+  <link rel="canonical" href="https://markovchainsgroup.com/acentra/routing/workloads/">
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500..800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/site.css">
+  <script src="../../assets/site.js" defer></script>
+</head>
+<body class="workloads">
+<a class="skip" href="#content">Skip to content</a>
+<header id="top" class="wrap">
+  <a href="../../" class="brand" aria-label="Acentra home"><svg viewBox="0 0 60 50" width="48" height="40" aria-hidden="true" fill="currentColor"><path d="M0 48 23.4 5.3Q25.8 1 30 1t6.6 4.3L60 48H46.6L30 16.9 13.4 48ZM20 48l10-19 10 19Z"/></svg>Acentra</a>
+  <button type="button" class="menu" aria-expanded="false" aria-controls="navigation" hidden><span>Menu</span><span aria-hidden="true"></span></button>
+  <nav id="navigation" aria-label="Main">
+    <a href="../../">Overview</a> <a href="../../routing/" aria-current="true">How routing works</a> <a href="../../simulator/">Route simulator</a> <a href="../../about/">About</a>
+  </nav>
+</header>
+<main id="content">
+<nav class="crumb wrap" aria-label="Breadcrumb"><a href="../"><svg width="22" height="22" class="icon i-back" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7-7-7 7 7 7"/></svg>How routing works</a><span>Job requirements</span></nav>
+<div class="wrap inner"><h1>Set the job requirements</h1><p class="lead">Acentra plans to keep the model, memory needs and data rules together, so a team can change machines without losing a requirement.</p></div>
+  <section class="wrap builder">
+    <div class="heading"><div class="choices" role="group" aria-label="Example workload" hidden><button type="button" data-choice="0" aria-pressed="true">Training</button><button type="button" data-choice="1" aria-pressed="false">Inference</button><button type="button" data-choice="2" aria-pressed="false">Fine-tuning</button><button type="button" data-choice="3" aria-pressed="false">Batch scoring</button></div><span class="sample">Example workload</span></div>
+    <div class="spec">
+      <figure class="graph">
+        <div class="instrument"><span data-in>Examples</span><span data-out>Model weights</span></div>
+        <img width="798" height="380" alt="" src="../../assets/graph-0.svg">
+        <figcaption>Training adjusts the model’s weights as it works through examples.</figcaption>
+      </figure>
+      <div class="ticket">
+        <h2>Training</h2><p>Train a new model from examples.</p>
+        <dl>
+          <div><dt>Working memory</dt><dd data-memory>32 GB</dd></div>
+          <div><dt>Model</dt><dd data-model>Changes</dd></div>
+        </dl>
+        <button type="button" class="local" role="switch" aria-checked="false" hidden><svg width="22" height="22" class="icon i-lock" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="12" rx="2"/><path d="M7 10V7a5 5 0 0 1 10 0v3m-5 5v2"/></svg>Keep data on site<span class="lever" aria-hidden="true"></span></button>
+        <div class="suitable" role="status"><strong>2 possible routes</strong><p>Cloud GPU and On-site GPU</p></div>
+        <a class="button carry" href="../../simulator/?mix=1000">Simulate this job <svg width="22" height="22" class="icon i-arrow" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a>
+      </div>
+    </div>
+  </section>
+  <section class="logic"><div class="wrap"><h2>What travels with a job?</h2>
+    <p>For each destination, a team would need to check the same model version, test inputs and expected results. A working file on one chip can still need a different build on another.</p>
+    <div class="answers"><details><summary>Why reserve more than the model size?<svg width="22" height="22" class="icon i-plus" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></summary><p>Inputs, intermediate calculations and outputs all use memory. Training can also need space for gradients and optimizer state. The peak for a representative run matters more than the size of the saved model.</p></details><details><summary>What does keeping data on site cover?<svg width="22" height="22" class="icon i-plus" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></summary><p>A team may need to keep input files, temporary copies, logs and outputs inside its own environment. The example rules out both clouds. A real setup would also need to check where each copy lands.</p></details><details><summary>Can the work be split?<svg width="22" height="22" class="icon i-plus" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></summary><p>Batch scoring can often be divided by record. Training usually involves sharing updates between workers. The example assigns a whole job to one worker. <a href="../hardware/">Compare the four machines</a>.</p></details></div>
+  </div></section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="footer-nav">
+      <a href="../../" class="brand" aria-label="Acentra home"><svg viewBox="0 0 60 50" width="48" height="40" aria-hidden="true" fill="currentColor"><path d="M0 48 23.4 5.3Q25.8 1 30 1t6.6 4.3L60 48H46.6L30 16.9 13.4 48ZM20 48l10-19 10 19Z"/></svg>Acentra</a>
+      <nav aria-label="Footer"><a href="../../">Overview</a> <a href="../../simulator/">Route simulator</a> <a href="../../about/">About</a></nav>
+      <nav aria-label="Routing"><a href="../../routing/">How routing works</a> <a href="../../routing/workloads/" aria-current="page">Job requirements</a> <a href="../../routing/hardware/">Hardware options</a> <a href="../../routing/placement/">Provider outages</a></nav>
+      <a class="top" href="#top">Back to top <svg width="22" height="22" class="icon i-up" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V3m-8 8 8-8 8 8"/></svg></a>
+    </div>
+    <div class="base"><a href="https://markovchainsgroup.com/">A Markov Chains company</a><span aria-hidden="true"></span></div>
+  </div>
+</footer>
+</body>
+</html>

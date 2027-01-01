@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 42 94" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="silk">
+      <stop stop-color="#481229"/>
+      <stop offset=".05" stop-color="#661d3f"/>
+      <stop offset=".09" stop-color="#7f3455"/>
+      <stop offset=".14" stop-color="#6d2546"/>
+      <stop offset=".52" stop-color="#591835"/>
+      <stop offset=".88" stop-color="#6e2448"/>
+      <stop offset=".94" stop-color="#8a395c"/>
+      <stop offset="1" stop-color="#511331"/>
+    </linearGradient>
+    <linearGradient id="fold" x2="0" y2="1">
+      <stop stop-color="#270317"/>
+      <stop offset=".025" stop-color="#fff" stop-opacity=".2"/>
+      <stop offset=".08" stop-color="#30061c" stop-opacity=".14"/>
+      <stop offset=".55" stop-color="#30061c" stop-opacity="0"/>
+      <stop offset="1" stop-color="#30061c" stop-opacity=".1"/>
+    </linearGradient>
+    <pattern id="thread" width="2" height="3" patternUnits="userSpaceOnUse">
+      <path stroke="white" stroke-opacity=".14" stroke-width=".42" d="M0 3L2 0M2 1H0"/>
+    </pattern>
+    <path id="strip" d="M.5 94V3Q.5 0 4 0H38Q41.5 0 41.5 3V94L21 77Z"/>
+  </defs>
+  <use href="#strip" fill="url(#silk)"/>
+  <use href="#strip" fill="url(#fold)"/>
+  <use href="#strip" fill="url(#thread)"/>
+</svg>

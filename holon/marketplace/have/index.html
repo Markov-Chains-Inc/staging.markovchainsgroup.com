@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>I have compute — Holon marketplace</title>
+  <meta name="description" content="Choose spare cores, memory and time for an example machine. See how much capacity you could offer and what might limit it.">
+  <meta name="theme-color" content="#f1eff8">
+  <link rel="canonical" href="https://markovchainsgroup.com/holon/marketplace/have/">
+  <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;450;500;550;600;650;700&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="../../assets/site.css">
+  <script defer src="../../assets/site.js"></script>
+</head>
+<body class="have">
+  <a class="skip" href="#main">Skip to content</a>
+  <header id="top">
+    <div class="wrap head">
+      <a href="../../" class="mark" aria-label="Holon home"><img src="../../assets/holon.svg" width="148" height="38" alt="Holon"></a>
+      <button class="menu interactive" aria-controls="primary" aria-expanded="false">Menu <svg class="icon menu" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M2 8h20M2 16h20"/></svg></button>
+      <nav id="primary" aria-label="Main">
+        <a href="../../" class="home-link">Overview</a>
+        <a href="../../marketplace/" class="market-link">Marketplace</a>
+        <div class="roles">
+          <a href="../../marketplace/need/" class="need-link"><svg class="icon need" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M12 2v12m-5-5 5 5 5-5M4 14v6h16v-6"/></svg>I need compute</a>
+          <a href="../../marketplace/have/" class="have-link" aria-current="page"><svg class="icon have" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M12 15V3M7 8l5-5 5 5M4 14v6h16v-6"/></svg>I have compute</a>
+        </div>
+        <a href="../../how-it-works/" class="maker-link">Match maker</a>
+        <a href="../../plan/" class="plan-link">The plan</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <div class="wrap intro">
+        <a href="../../marketplace/" class="back"><svg class="icon left" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M20 12H4m7-7-7 7 7 7"/></svg>Marketplace</a>
+        <h1>I have compute</h1>
+        <p>Your computer could take on paid work while it sits idle. You would choose how much to share and when you need it back.</p>
+    </div>
+    <section class="wrap offering">
+      <div class="workspace">
+        <img class="chosen-room" src="../../assets/studio.svg" alt="An idle workstation in the example">
+        <div class="pills" role="group" data-choice="machine" aria-label="Choose a machine"><button data-value="studio" aria-pressed="true" disabled>Studio</button><button data-value="lab" aria-pressed="false" disabled>Lab</button><button data-value="office" aria-pressed="false" disabled>Office</button></div>
+      </div>
+      <div class="config">
+        <span class="note">Example · Machine limits</span>
+        <h2>What could I offer?</h2>
+        <div class="setting" data-setting="shared">
+              <span>Cores to share</span>
+              <div class="stepper">
+                <button aria-label="Decrease cores to share" disabled>−</button>
+                <output aria-label="Cores to share">4</output>
+                <button aria-label="Increase cores to share" disabled>+</button>
+              </div>
+            </div><div class="setting" data-setting="memory">
+              <span>Free memory</span>
+              <div class="stepper">
+                <button aria-label="Decrease free memory" disabled>−</button>
+                <output aria-label="Free memory">12 GB</output>
+                <button aria-label="Increase free memory" disabled>+</button>
+              </div>
+            </div><div class="setting" data-setting="hours">
+              <span>Available hours</span>
+              <div class="stepper">
+                <button aria-label="Decrease available hours" disabled>−</button>
+                <output aria-label="Available hours">4</output>
+                <button aria-label="Increase available hours" disabled>+</button>
+              </div>
+            </div>
+        <div class="capacity">
+          <div class="core-grid" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <div role="status"><strong>16 core-hours</strong><p>4 cores × 4 hours</p></div>
+        </div>
+        <a href="../../how-it-works/?machine=studio" class="button" data-example>Try this machine<svg class="icon right" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+      </div>
+    </section>
+    <section class="wrap contribution">
+      <div>
+        <h2>How much work is that?</h2>
+        <p>Each orange cell is one core available for one hour. Memory limits how many tasks can use those cores together.</p>
+        <p>In this example a frame takes two cores, 4 GB and one hour. Real rendering times depend on the hardware and scene.</p>
+      </div>
+      <figure>
+        <div class="offer-frames"><span class="frame" style="--x:5.0%;--y:12.0%;--r:-9.0deg"><img class="plane-image" src="../../assets/plane.svg" alt=""></span><span class="frame" style="--x:6.07%;--y:6.0%;--r:-7.79deg"><img class="plane-image" src="../../assets/plane.svg" alt=""></span><span class="frame" style="--x:9.0%;--y:1.61%;--r:-4.5deg"><img class="plane-image" src="../../assets/plane.svg" alt=""></span><span class="frame" style="--x:13.0%;--y:0.0%;--r:-0.0deg"><img class="plane-image" src="../../assets/plane.svg" alt=""></span><span class="frame" style="--x:17.0%;--y:1.61%;--r:4.5deg"><img class="plane-image" src="../../assets/plane.svg" alt=""></span><span class="frame" style="--x:19.93%;--y:6.0%;--r:7.79deg"><img class="plane-image" src="../../assets/plane.svg" alt=""></span><span class="frame" style="--x:21.0%;--y:12.0%;--r:9.0deg"><img class="plane-image" src="../../assets/plane.svg" alt=""></span><span class="frame" style="--x:19.93%;--y:18.0%;--r:7.79deg"><img class="plane-image" src="../../assets/plane.svg" alt=""></span></div>
+        <figcaption role="status">Example · Up to 8 frames in 4 hours</figcaption>
+      </figure>
+    </section>
+        <section class="wrap answers">
+      <h2>Keeping control</h2>
+      <div>
+        <details open>
+          <summary>When you need the machine back<svg class="icon more" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M5 12h14M12 5v14"/></svg></summary>
+          <p>An owner would need to be able to stop a task. If you reclaim your computer during a render, a different machine could restart the unfinished frame.</p>
+        </details>
+        <details>
+          <summary>What the job could access<svg class="icon more" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M5 12h14M12 5v14"/></svg></summary>
+          <p>A machine would need a way to run unfamiliar software in isolation. Your personal files, credentials and other devices on the network should stay out of reach.</p>
+        </details>
+        <details>
+          <summary>Whether sharing would be worthwhile<svg class="icon more" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M5 12h14M12 5v14"/></svg></summary>
+          <p>A busy computer can draw more power and run hotter. Electricity, bandwidth and wear would matter when weighing an offer. Payment terms remain open.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">
+      <div class="footlinks">
+        <a href="../../" class="mark" aria-label="Holon home"><img src="../../assets/holon.svg" width="148" height="38" alt="Holon"></a>
+        <nav aria-label="Footer">
+          <div><a href="../../marketplace/" class="market-link">Marketplace</a><a href="../../marketplace/need/" class="need-link">I need compute</a><a href="../../marketplace/have/" class="have-link" aria-current="page">I have compute</a></div>
+          <div><a href="../../" class="home-link">Overview</a><a href="../../how-it-works/" class="maker-link">Match maker</a><a href="../../plan/" class="plan-link">The plan</a></div>
+        </nav>
+        <a href="#top">Back to top <svg class="icon up" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M12 5v15M5 12l7-7 7 7"/></svg></a>
+      </div>
+      <a class="company" href="https://markovchainsgroup.com/">A Markov Chains company <svg class="icon exit" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19 19 5M7 5h12v12"/></svg></a>
+    </div>
+  </footer>
+</body>
+</html>

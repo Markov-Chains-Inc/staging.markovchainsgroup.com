@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en" id="top">
+<head>
+  <meta charset="utf-8"><meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Terrain and runoff — Renzo Agri</title>
+  <meta name="description" content="Switch between contours and runoff on a field map and see where water could collect after a shower.">
+  <link rel="canonical" href="https://markovchainsgroup.com/renzo-agri/field-guide/terrain/">
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../assets/style.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&amp;family=Newsreader:ital,opsz,wght@0,60,400;0,60,500;1,60,400&amp;display=swap">
+  <script src="../../assets/main.js" defer></script>
+  
+</head>
+<body class="terrain-page">
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="mast-inner">
+    <a class="brand" href="../../"><img src="../../assets/favicon.svg" alt="" width="55" height="50">Renzo Agri</a>
+    <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="navigation"><span>Menu</span><svg class="icon menu" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M1 8h22M1 16h22"/></svg><svg class="icon close" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="m4 4 16 16M4 20 20 4"/></svg></button>
+    <nav id="navigation" aria-label="Main">
+      <div class="nav-start">
+        <a href="../../plan/">Our plan</a>
+        <div class="guide-nav current">
+          <a href="../../field-guide/">The land</a>
+          <button type="button" aria-label="Land topics" aria-controls="topics" aria-expanded="false"><svg class="icon down" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="m5 9 7 7 7-7"/></svg></button>
+          <div id="topics" hidden><a href="../../field-guide/soil/">Soil</a><a href="../../field-guide/water/">Water</a><a href="../../field-guide/terrain/" aria-current="page">Terrain</a></div>
+        </div>
+      </div>
+      <div class="nav-end"><a href="../../seasons/">Farming year</a><a href="../../planner/">Farm planner</a></div>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+  <div class="wrap">
+    <nav class="trail" aria-label="Breadcrumb"><a href="../../field-guide/">The land</a><span aria-hidden="true">/</span><span aria-current="page">Terrain</span></nav>
+    <div class="terrain-layout">
+      <div class="terrain-text">
+        <h1>The shape of <em>the land</em></h1>
+        <p>We would trace the path of rain before deciding where to keep ground covered. Here the land falls towards a stream.</p>
+        <div class="layers" role="group" aria-label="Show or hide map layers" hidden>
+          <button type="button" aria-controls="heights" aria-pressed="true">Contours</button>
+          <button type="button" aria-controls="flows" aria-pressed="true">Runoff</button>
+        </div>
+        <div class="map-key">
+          <h2>Reading the map</h2>
+          <p><strong>Brown lines</strong> connect points at the same height on the western slope. The lines crowd together where the slope is steeper.</p>
+          <p><strong>Blue arrows</strong> show possible paths downhill. Water tends to cross the contours at right angles. A track or ditch can change its course.</p>
+        </div>
+      </div>
+      <figure class="field-map">
+        <div class="map-layers">
+          <img src="../../assets/plots.svg" width="780" height="680" alt="Illustrated fields with a stream running through the eastern half and a farm track crossing it.">
+          <img id="heights" width="780" height="680" src="../../assets/contours.svg" alt="Brown contour lines curve across the western slope.">
+          <img id="flows" width="780" height="680" src="../../assets/flows.svg" alt="Blue arrows cross the fields towards the stream.">
+        </div>
+        <figcaption>Example terrain · Schematic, not to scale</figcaption>
+      </figure>
+    </div>
+  </div>
+  <section class="ground-check">
+    <div class="reading">
+      <h2>Check the low ground</h2>
+      <p>A contour map can suggest where water might collect. It cannot show how fast <a href="../../field-guide/water/">rain</a> will soak in. A hollow in free-draining soil could dry before a flatter patch with compacted soil.</p>
+      <p>After a wet spell, look for silt at the bottom of slopes, standing water beside tracks and differences in how fast the surface dries. Those clues can help explain where water actually goes.</p>
+      <a class="link" href="../../planner/?plot=C&amp;season=autumn">Put a plot under cover</a>
+    </div>
+  </section>
+
+</main>
+<footer>
+  <div class="wrap">
+    <div class="footer-main">
+      <div><a class="brand" href="../../"><img src="../../assets/favicon.svg" alt="" width="55" height="50">Renzo Agri</a></div>
+      <nav aria-label="Footer"><a href="../../">Home</a><a href="../../plan/">Our plan</a><a href="../../seasons/">Farming year</a><a href="../../planner/">Farm planner</a></nav>
+      <nav aria-label="The land"><a href="../../field-guide/">The land</a><a href="../../field-guide/soil/">Soil</a><a href="../../field-guide/water/">Water</a><a href="../../field-guide/terrain/" aria-current="page">Terrain</a></nav>
+    </div>
+    <div class="footer-end"><a href="https://markovchainsgroup.com/">A Markov Chains company</a><a href="#top">Back to top <svg class="icon arrow" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h20m-6-6 6 6-6 6"/></svg></a></div>
+  </div>
+</footer>
+</body>
+</html>

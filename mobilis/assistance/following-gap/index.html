@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Following gap — Mobilis</title>
+  <meta name="description" content="Compare distances and speeds in a two-car illustration. See how a possible time gap reading changes at constant speed.">
+  <meta name="theme-color" content="#090c10">
+  <link rel="canonical" href="https://markovchainsgroup.com/mobilis/assistance/following-gap/">
+  <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&amp;family=Saira:wght@500;550&amp;display=swap">
+  <link rel="stylesheet" href="../../assets/style.css">
+  <script defer src="../../assets/main.js"></script>
+</head>
+<body id="top" class="gap-page">
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="mast">
+    <div class="wrap header-inner">
+      <a class="brand" href="../../" aria-label="Mobilis home"><img src="../../assets/mobilis.svg" width="242" height="34" alt="Mobilis"></a>
+      <button class="menu" type="button" aria-expanded="false" aria-controls="navigation" hidden>Menu <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8H22M2 16H22"/></svg></button>
+      <nav id="navigation" aria-label="Primary">
+        <a href="../../">Overview</a>
+        <a href="../../drive/">Drive view</a>
+        <a href="../../retrofit/">The retrofit</a>
+        <a href="../../assistance/" aria-current="location">Driver cues</a>
+        <a href="../../driver/">Your role</a>
+        <a href="../../development/">Development</a>
+      </nav>
+    </div>
+  </header>
+  <main id="content">
+    <div class="wrap"><a class="back" href="../"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 12H2M9 5L2 12L9 19"/></svg>All driver cues</a></div>
+        <div class="wrap title"><h1>Following gap</h1><p>How long would it take you to reach the point the car ahead just passed?</p></div>
+    <section class="gap-instrument wrap" aria-label="Following gap calculator">
+      <div class="gap-road tar">
+        <div class="pair">
+          <div class="vehicle follow"><img src="../../assets/vehicle.svg" width="110" height="220" alt="Your car"></div>
+          <div class="measure"><span class="distance-copy">40 m</span></div>
+          <div class="vehicle precede"><img src="../../assets/vehicle.svg" width="110" height="220" alt="Car ahead"></div>
+        </div>
+      </div>
+      <div class="gap-controls">
+        <div class="result">
+          <div><span class="example"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9V4H8M16 4H21V9M21 15V20H16M8 20H3V15M12 9A3 3 0 1 0 12 15A3 3 0 1 0 12 9"/></svg>Example</span><h2>Time gap</h2></div>
+          <output id="seconds" for="speed distance" aria-label="Time gap in seconds">2.0 s</output>
+        </div>
+        <div class="adjust" hidden>
+            <label for="distance">Following distance <strong id="meters">40 m</strong></label>
+            <input type="range" id="distance" min="8" max="80" step="1" value="40">
+          </div>
+          <div class="adjust" hidden>
+            <label for="speed">Your speed <strong id="velocity">72 km/h</strong></label>
+            <input type="range" id="speed" min="18" max="126" step="3" value="72">
+          </div>
+      </div>
+      <div class="equation-row"><p id="equation">At 72 km/h, your car covers 40 meters in 2.0 seconds.</p><a class="action" href="../../drive/" data-drive>See this gap on the road <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12H22M15 5L22 12L15 19"/></svg></a></div>
+    </section>
+    <section class="section reasoning wrap">
+      <div>
+        <h2>Where the time comes from</h2>
+        <p>Divide the space between the cars by your speed in meters per second. Double your speed while keeping the distance the same and the time halves.</p>
+        <p>A gap estimate would depend on following the right vehicle. At a fork, a camera might keep tracking a car that’s leaving your lane.</p>
+      </div>
+      <div class="calculation">
+        <span class="example"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9V4H8M16 4H21V9M21 15V20H16M8 20H3V15M12 9A3 3 0 1 0 12 15A3 3 0 1 0 12 9"/></svg>Illustrative data</span>
+        <div><span id="calc-m">40 m</span><span>÷</span><span id="calc-speed">20 m/s</span><span>≈</span><strong id="calc-s">2.0 s</strong></div>
+        <p>This example assumes constant speed. It gives no stopping distance or recommended gap.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="wrap">
+      <div class="foot-top">
+        <a class="brand" href="../../" aria-label="Mobilis home"><img src="../../assets/mobilis.svg" width="242" height="34" alt="Mobilis"></a>
+        <nav aria-label="Explore Mobilis">
+        <a href="../../">Overview</a>
+        <a href="../../drive/">Drive view</a>
+        <a href="../../retrofit/">The retrofit</a>
+        </nav>
+        <nav aria-label="Assistance examples">
+        <a href="../../assistance/following-gap/" aria-current="page">Following gap</a>
+        <a href="../../assistance/lane-position/">Lane position</a>
+        <a href="../../assistance/limited-view/">Limited view</a>
+        </nav>
+        <nav aria-label="About Mobilis">
+        <a href="../../assistance/">Driver cues</a>
+        <a href="../../driver/">Your role</a>
+        <a href="../../development/">Development</a>
+        </nav>
+        <a class="top" href="#top">Back to top <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22V2M5 9L12 2L19 9"/></svg></a>
+      </div>
+      <div class="foot-base">
+        <span>Mobilis</span>
+        <a href="https://markovchainsgroup.com/">A Markov Chains company</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

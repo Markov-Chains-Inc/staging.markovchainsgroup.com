@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Markov Chains | US holding company</title>
+<meta name="description" content="Markov Chains LLC is a US holding company registered in Wyoming. We turn our own ideas into companies and invest in them as their long-term owner.">
+<meta name="theme-color" content="#edf1f5">
+<link rel="canonical" href="https://markovchainsgroup.com/">
+<meta property="og:title" content="Markov Chains">
+<meta property="og:description" content="We build companies that solve hard problems. Markov Chains is a US holding company that owns and invests in the companies it builds.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://markovchainsgroup.com/">
+<meta property="og:image" content="https://markovchainsgroup.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600&amp;family=STIX+Two+Text:ital@0;1&amp;display=swap">
+<link rel="stylesheet" href="/styles.css">
+<script src="/script.js" defer></script>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<svg class="symbols" width="0" height="0" aria-hidden="true">
+  <symbol id="mark" viewBox="0 0 22 22">
+    <path d="M7.6 9.7 14.4 6.3M7.6 12.3l6.8 3.4M17 8v6" fill="none" stroke="currentColor" stroke-width="1.4"/>
+    <g fill="currentColor"><circle cx="5" cy="11" r="3"/><circle cx="17" cy="17" r="3"/></g>
+    <circle cx="17" cy="5" r="3" fill="#1f45e0"/>
+  </symbol>
+  <symbol id="arrow" viewBox="0 0 24 24">
+    <path d="M3 12h18m-7-7 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+</svg>
+<header class="wrap top">
+  <a class="brand" href="/"><svg width="30" height="30" aria-hidden="true"><use href="#mark"/></svg>Markov Chains</a>
+  <nav aria-label="Main">
+    <a href="#about">About</a>
+    <a href="#companies">Companies</a>
+    <a href="#approach">Approach</a>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="wrap hero">
+    <div class="say">
+      <h1>We build companies that solve hard problems<span>.</span></h1>
+      <p>Markov Chains is a US holding company. We own and invest in what we build.</p>
+    </div>
+    <div class="machine">
+      <svg id="chain" viewBox="0 0 600 450" role="img" aria-labelledby="chain-title" aria-describedby="chain-desc">
+        <title id="chain-title">How a question can become a company</title>
+        <desc id="chain-desc">A question can stay open or lead to a prototype. A prototype can return to the question or go to a test. A test can send us back to the prototype or the question, or lead to a company, where the chain stops.</desc>
+        <defs>
+          <marker id="tip" viewBox="0 0 11 10" refX="10" refY="5" markerWidth="11" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto">
+            <path d="M0 0 11 5 0 10 2 5Z"/>
+          </marker>
+        </defs>
+        <g class="arcs" marker-end="url(#tip)">
+          <path data-edge="0-0" d="M48 96C-27 60 55 -32 91 38"/>
+          <path data-edge="0-1" d="M178.2 85.9Q294.5 30.6 410.9 81"/>
+          <path data-edge="1-0" d="M418.6 138.2Q305.7 176.1 192.8 141.9"/>
+          <path data-edge="1-2" d="M519.4 176.9Q547 225.6 524.9 274.4"/>
+          <path data-edge="2-1" d="M450.6 285.1Q423 236.4 445.1 187.6"/>
+          <path data-edge="2-3" d="M421.8 376.1Q305.5 431.4 189.1 381"/>
+          <path data-edge="2-0" d="M419.8 320.5Q264.5 259.9 173.3 173.7"/>
+        </g>
+        <path id="trail" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>
+        <circle id="dot" r="8" visibility="hidden"/>
+        <g class="nodes">
+          <g class="at" transform="translate(115 116)"><circle class="ring" r="78"/><circle r="70"/><text>Question</text></g>
+          <g transform="translate(485 116)"><circle class="ring" r="78"/><circle r="70"/><text>Prototype</text></g>
+          <g transform="translate(485 346)"><circle class="ring" r="78"/><circle r="70"/><text>Test</text></g>
+          <g transform="translate(115 346)"><circle class="ring" r="78"/><circle r="70"/><text>Company</text></g>
+        </g>
+      </svg>
+      <div class="run" hidden>
+        <button id="step" class="action" type="button">
+          <span>Next step</span>
+          <svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true">
+            <use href="#arrow"/>
+            <path d="M4 11a8 8 0 1 1 2 7M4 5v6h6" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+        <p id="log" role="status" aria-atomic="true">Now at <strong>Question</strong></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="wrap about">
+    <h2>About</h2>
+    <div class="profile">
+      <p>Markov Chains is a US company that turns ideas into companies and invests in them for the long term.</p>
+      <p>Our companies and projects include <a href="https://veravoxsystems.com">VeraVox</a>, SyncFlow, <a href="https://quantasolutionsinc.com">Quanta Solutions</a>, <a href="https://musubisystemsinc.com">Musubi Systems</a> and <a href="#companies">others</a>.</p>
+    </div>
+  </section>
+
+  <section id="companies" class="wrap companies">
+    <div class="directory-head">
+      <h2>Companies</h2>
+      <p>Some are still plans or in early development.</p>
+    </div>
+    <div class="group">
+      <h3>Security and identity</h3>
+      <ul role="list">
+        <li class="external"><a href="https://veravoxsystems.com"><strong>VeraVox</strong><span>Voice authentication for banks and contact centres.</span><svg aria-hidden="true" width="20" height="20"><use href="#arrow"/></svg></a></li>
+        <li class="external"><a href="https://quantasolutionsinc.com"><strong>Quanta Solutions</strong><span>Post-quantum security for systems that can’t be rewritten.</span><svg aria-hidden="true" width="20" height="20"><use href="#arrow"/></svg></a></li>
+        <li><a href="/pharos/"><strong>Pharos</strong><span>Privacy-first video analytics for shops.</span><svg aria-hidden="true" width="20" height="20"><use href="#arrow"/></svg></a></li>
+        <li><a href="/aegis/"><strong>Aegis</strong><span>Cybersecurity.</span><svg aria-hidden="true" width="20" height="20"><use href="#arrow"/></svg></a></li>
+      </ul>
+    </div>
+    <div class="group">
+      <h3>Chips and computing</h3>
+      <ul role="list">
+        <li class="external"><a href="https://musubisystemsinc.com"><strong>Musubi Systems</strong><span>Processors that work beside memory.</span><svg aria-hidden="true" width="20" height="20"><use href="#arrow"/></svg></a></li>
+        <li><a href="/kilby/"><strong>Kilby</strong><span>A second chip company, alongside Musubi.</span><svg aria-hidden="true" width="20" height="20"><use href="#arrow"/></svg></a></li>
+        <li><a href="/acentra/"><strong>Acentra</strong><span>AI computing that isn’t tied to one cloud or one chip.</span><svg aria-hidden="true" width="20" height="20"><use href="#arrow"/></svg></a></li>
+        <li><a href="/holon/"><strong>Holon</strong><span>A marketplace for distributed computing.</span><svg aria-hidden="true" width="20" height="20"><use href="#arrow"/></svg></a></li>
+      </ul>
+    </div>
+    <div class="group">
+      <h3>Software and AI</h3>
+      <ul role="list">
+        <li><a href="/tessel/"><strong>Tessel</strong><span>A studio that designs and builds apps.</span><svg aria-hidden="true" width="20" height="20"><use href="#arrow"/></svg></a></li>
+        <li><a href="/cicera/"><strong>Cicera</strong><span>AI for legal review, research and drafting.</span><svg aria-hidden="true" width="20" height="20"><use href="#arrow"/></svg></a></li>
+        <li><a href="/saem/"><strong>Saem</strong><span>An AI tutor that asks, listens and explains.</span><svg aria-hidden="true" width="20" height="20"><use href="#arrow"/></svg></a></li>
+        <li><a href="/oka-systems/"><strong>Oka Systems</strong><span>One place to run a residential building.</span><svg aria-hidden="true" width="20" height="20"><use href="#arrow"/></svg></a></li>
+        <li><a href="/gonggi/"><strong>Gonggi</strong><span>Research tools for real-estate fund investors.</span><svg aria-hidden="true" width="20" height="20"><use href="#arrow"/></svg></a></li>
+      </ul>
+    </div>
+    <div class="group">
+      <h3>Energy and materials</h3>
+      <ul role="list">
+        <li><a href="/dolivo/"><strong>Dolivo</strong><span>Software to design and simulate solar sites.</span><svg aria-hidden="true" width="20" height="20"><use href="#arrow"/></svg></a></li>
+        <li><a href="/kupru/"><strong>Kupru</strong><span>Data systems for oil and underground resources.</span><svg aria-hidden="true" width="20" height="20"><use href="#arrow"/></svg></a></li>
+        <li><a href="/lithos/"><strong>Lithos</strong><span>Mining.</span><svg aria-hidden="true" width="20" height="20"><use href="#arrow"/></svg></a></li>
+        <li><a href="/plastikos/"><strong>Plastikos</strong><span>Plastics.</span><svg aria-hidden="true" width="20" height="20"><use href="#arrow"/></svg></a></li>
+      </ul>
+    </div>
+    <div class="group">
+      <h3>Making and mobility</h3>
+      <ul role="list">
+        <li><a href="/voxel/"><strong>Voxel</strong><span>3D printing.</span><svg aria-hidden="true" width="20" height="20"><use href="#arrow"/></svg></a></li>
+        <li><a href="/odara/"><strong>Odara</strong><span>A design and engineering hub.</span><svg aria-hidden="true" width="20" height="20"><use href="#arrow"/></svg></a></li>
+        <li><a href="/mobilis/"><strong>Mobilis</strong><span>Driver assistance for cars that came without it.</span><svg aria-hidden="true" width="20" height="20"><use href="#arrow"/></svg></a></li>
+        <li><a href="/prana/"><strong>Prana</strong><span>Infrastructure for regulated medical products.</span><svg aria-hidden="true" width="20" height="20"><use href="#arrow"/></svg></a></li>
+      </ul>
+    </div>
+    <div class="group">
+      <h3>Everyday life</h3>
+      <ul role="list">
+        <li><a href="/voya/"><strong>Voya</strong><span>Audio-guided tours you press play on.</span><svg aria-hidden="true" width="20" height="20"><use href="#arrow"/></svg></a></li>
+        <li><a href="/vectorbeam/"><strong>Vectorbeam</strong><span>Original multiplayer games, arcade-born.</span><svg aria-hidden="true" width="20" height="20"><use href="#arrow"/></svg></a></li>
+        <li><a href="/danzi/"><strong>Danzi</strong><span>Street food and food-truck equipment.</span><svg aria-hidden="true" width="20" height="20"><use href="#arrow"/></svg></a></li>
+        <li><a href="/renzo-agri/"><strong>Renzo Agri</strong><span>Farming in Italy.</span><svg aria-hidden="true" width="20" height="20"><use href="#arrow"/></svg></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="approach" class="approach">
+    <div class="wrap">
+      <h2>Approach</h2>
+      <div class="principle">
+        <p class="formula" role="math" aria-label="Probability of the next state given the current state"><i>P</i>(<i>X</i><sub><i>n</i>+1</sub> | <i>X</i><sub><i>n</i></sub>)</p>
+        <div>
+          <h3>The next step depends on where you are now.</h3>
+          <p>In a Markov chain, the probability of each move depends only on the current state. A test might lead to a company, a new prototype or a return to the original question.</p>
+          <p>We base each investment on what the company has shown it can do. Our companies share legal, finance, brand and infrastructure support.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap foot">
+  <a class="brand" href="/"><svg width="30" height="30" aria-hidden="true"><use href="#mark"/></svg>Markov Chains</a>
+  <p>© 2026 Markov Chains LLC <span>Wyoming, United States</span></p>
+  <a class="back" href="#top">Back to top<svg width="20" height="20" aria-hidden="true"><use href="#arrow"/></svg></a>
+</footer>
+</body>
+</html>

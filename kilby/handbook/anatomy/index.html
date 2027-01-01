@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en" id="top">
+<head>
+<meta charset="utf-8"><meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chip connections — Kilby</title>
+<meta name="description" content="See how a signal reaches the die through the leads, wires and pads of an example chip package.">
+<meta name="theme-color" content="#f8f3e6">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,72,500;0,72,600;1,72,500&amp;family=Source+Sans+3:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/kilby.css">
+<script defer src="../../assets/kilby.js"></script>
+<link rel="canonical" href="https://markovchainsgroup.com/kilby/handbook/anatomy/">
+</head>
+<body class="connections" data-root="../../">
+<a class="skip" href="#content">Skip to content</a>
+<header class="mast">
+<div class="wrap">
+<a class="brand" href="../../" aria-label="Kilby home"><img src="../../assets/logo.svg" alt="Kilby"></a>
+<button class="menu-switch" hidden aria-expanded="false" aria-controls="navigation">Menu <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M2 7H22M2 16H22"/></svg></button>
+<nav id="navigation" aria-label="Main"><a href="../../">Overview</a>
+<a href="../../explorer/">Plan explorer</a>
+<a href="../../handbook/" aria-current="true">Design views</a>
+<a href="../../about/">About Kilby</a>
+</nav>
+</div></header>
+<main id="content">
+<div class="opener wrap"><a class="back" href="../../handbook/"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M21 12H3M10 5L3 12L10 19"/></svg> Design views</a>
+<h1>Chip connections</h1>
+<p>For a doorbell indicator, sound comes in from a microphone circuit and a light signal goes out. Both need a way across the package.</p></div>
+<section class="wrap anatomy-grid" aria-label="Parts of the package">
+<figure class="plate ">
+<div class="graph"><img src="../../assets/anatomy.svg" alt="Lid lifted above a die, with wire loops joining it to the metal legs."></div>
+<figcaption><span class="caption"><b>Fig. 01</b> Example wire-bonded package</span></figcaption></figure>
+<dl class="parts">
+<div><dt><span class="badge">1</span>Package</dt><dd>The body protects the tiny circuit. The lid lifts off in this drawing so you can see the connections.</dd></div>
+<div><dt><span class="badge">2</span>Die</dt><dd>The die carries the circuit. Metal pads along its edge give signals a way in and out.</dd></div>
+<div><dt><span class="badge">3</span>Bond wires</dt><dd>Each curved wire joins a pad on the die to a metal lead. This is one way to make the connection.</dd></div>
+<div><dt><span class="badge">4</span>Leads</dt><dd>The metal legs meet the board. Some carry signals. Others supply power or provide a return path.</dd></div></dl>
+</section>
+<section class="dark">
+<div class="wrap trace-section">
+<div class="trace-words">
+<h2>Follow the input</h2>
+<p>Trace the path from the board to the first circuit on the die.</p>
+<p data-value="cross" aria-live="polite">A copper line on the board carries the microphone signal to a metal foot.</p></div>
+<figure>
+<div class="cross">
+<img src="../../assets/section.svg" alt="A board trace, a bent lead and a loop of wire connect to the top of the die.">
+<div data-ui hidden role="group" aria-label="Input path">
+<button data-cross="0" aria-label="1. Board trace" style="left:6.11%" class="pin" aria-pressed="true">1</button>
+<button data-cross="1" aria-label="2. Lead" style="left:21.53%" class="pin" aria-pressed="false">2</button>
+<button data-cross="2" aria-label="3. Bond wire" style="left:53.61%" class="pin" aria-pressed="false">3</button>
+<button data-cross="3" aria-label="4. Die pad" style="left:70.14%" class="pin" aria-pressed="false">4</button>
+<button data-cross="4" aria-label="5. Input circuit" style="left:84.72%" class="pin" aria-pressed="false">5</button>
+</div></div>
+<figcaption><span class="caption"><b>Fig. 02</b> Example cross section</span><span data-value="crossName">1 / Board trace</span></figcaption></figure>
+</div></section>
+<div class="wrap return"><a class="back" href="../../handbook/"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M21 12H3M10 5L3 12L10 19"/></svg> Design views</a><a href="../../explorer/" class="line-link">Open the plan explorer</a></div></main>
+<footer>
+<div class="wrap">
+<div class="foot"><a class="brand" href="../../" aria-label="Kilby home"><img src="../../assets/logo.svg" alt="Kilby"></a>
+<nav aria-label="Footer"><a href="../../">Overview</a>
+<a href="../../explorer/">Plan explorer</a>
+<a href="../../handbook/" aria-current="true">Design views</a>
+<a href="../../about/">About Kilby</a>
+</nav>
+<nav aria-label="Design details"><a href="../../handbook/anatomy/" aria-current="page">Chip connections</a>
+<a href="../../handbook/logic/">Decision logic</a>
+<a href="../../handbook/layout/">Layout on silicon</a>
+<a href="../../logic-lab/">Logic lab</a>
+</nav>
+<a href="#top" class="up">Back to top <svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M12 21V3M5 10L12 3L19 10"/></svg></a></div>
+<div class="foot-base"><a href="https://markovchainsgroup.com/">A Markov Chains company</a><span aria-hidden="true"></span></div>
+</div></footer>
+</body>
+</html>

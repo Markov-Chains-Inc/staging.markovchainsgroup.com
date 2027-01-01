@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1198 138" overflow="visible">
+<defs>
+    <linearGradient id="metal" x1="0" x2="0" y1="0" y2="1">
+    <stop stop-color="#fff"/><stop offset=".06" stop-color="#ddffff"/>
+    <stop offset=".23" stop-color="#81fbff"/><stop offset=".48" stop-color="#28edff"/>
+    <stop offset=".5" stop-color="#00cdea"/><stop offset=".505" stop-color="#0094cc"/>
+    <stop offset=".56" stop-color="#0bb8df"/><stop offset=".8" stop-color="#24eafb"/>
+    <stop offset="1" stop-color="#acffff"/></linearGradient>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><path fill="#062067" opacity=".18" d="M0 0h4v1H0z"/></pattern>
+    <g id="type" transform="translate(37 8) skewX(-13)" fill-rule="evenodd">
+    <path transform="translate(0)" d="M0 0H37L54 66H57L79 0H114L73 108H32Z"/>
+<path transform="translate(121)" d="M0 0H94V24H32V41H84V64H32V83H94V108H0Z"/>
+<path transform="translate(225)" d="M17 0H100V27H36L32 31V77L36 81H100V108H17L0 91V17Z"/>
+<path transform="translate(335)" d="M0 0H102V28H68V108H34V28H0Z"/>
+<path transform="translate(447)" d="M17 0H89L106 17V91L89 108H17L0 91V17ZM36 26L32 30V78L36 82H70L74 78V30L70 26Z"/>
+<path transform="translate(563)" d="M0 0H89L105 16V54L90 69H81L110 108H72L47 72H32V108H0ZM32 25V48H69L73 44V29L69 25Z"/>
+<path transform="translate(680)" d="M0 0H87L102 15V40L91 51L106 66V92L90 108H0ZM32 24V42H68L71 39V27L68 24ZM32 64V84H70L74 80V68L70 64Z"/>
+<path transform="translate(795)" d="M0 0H94V24H32V41H84V64H32V83H94V108H0Z"/>
+<path transform="translate(899)" d="M0 108L38 0H81L118 108H83L78 90H39L33 108ZM46 67H71L60 28H58Z"/>
+<path transform="translate(1025)" d="M0 108V0H42L63 53L85 0H126V108H95V44L71 98H54L31 44V108Z"/>
+</g>
+    <path id="shine" d="M0-25L2-4L14-10L6-2L28 0L5 2L10 10L2 5L0 24L-2 4L-12 11L-5 2L-26 0L-5-2L-10-10L-2-4Z"/>
+    </defs>
+<use xlink:href="#type" x="-4" y="15" stroke="#470a62" fill="#470a62" stroke-width="6"/>
+<use xlink:href="#type" x="-4" y="14" stroke="#ff34c2" fill="#ff34c2" stroke-width="4"/>
+<use xlink:href="#type" x="-3" y="11" stroke="#be168f" fill="#be168f" stroke-width="3"/>
+<use xlink:href="#type" x="-2" y="9" stroke="#7b115f" fill="#7b115f" stroke-width="3"/>
+<use xlink:href="#type" x="-1" y="6" stroke="#27063b" fill="#27063b" stroke-width="4"/>
+<use xlink:href="#type" x="0" y="4" stroke="#092253" fill="#092253" stroke-width="3"/>
+<use xlink:href="#type" x="0" y="2" stroke="#008bb8" fill="#008bb8" stroke-width="2"/>
+<use xlink:href="#type" x="0" y="0" stroke="#85ffff" fill="#85ffff" stroke-width="1.6"/>
+<use xlink:href="#type" fill="url(#metal)"/><use xlink:href="#type" fill="url(#scan)"/><use fill="white" xlink:href="#shine" transform="translate(148 9) scale(1)"/><use fill="white" xlink:href="#shine" transform="translate(477 113) scale(0.66)"/><use fill="white" xlink:href="#shine" transform="translate(867 8) scale(0.8)"/><use fill="white" xlink:href="#shine" transform="translate(1107 114) scale(0.65)"/>
+</svg>

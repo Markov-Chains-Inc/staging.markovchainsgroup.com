@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Model the fit — Voxel</title>
+  <meta name="description" content="Locate the faces that matter on a mounting bracket. Compare pin and hole diameters to see the clearance left for sliding.">
+  <link rel="canonical" href="https://markovchainsgroup.com/voxel/process/model/">
+  <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg">
+  <link rel="stylesheet" href="../../assets/site.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" media="print" onload="this.media='all'">
+  <script defer src="../../assets/site.js"></script>
+</head>
+<body class="model">
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast">
+  <div class="wrap">
+  <a class="logo" href="../../" aria-label="Voxel home"><img src="../../assets/voxel.svg" width="178" height="48" alt="Voxel"></a>
+  <button class="toggle" aria-expanded="false" aria-controls="navigation">Menu <span></span></button>
+  <nav id="navigation" aria-label="Main">
+    <a href="../../">Overview</a>
+    <a href="../../planner/">Print planner</a>
+    <a href="../../process/" aria-current="true">Making a part</a>
+    <a href="../../materials/">Materials</a>
+    <a href="../../about/">About Voxel</a>
+  </nav>
+  </div>
+</header>
+<main id="main">
+<nav class="stages wrap" aria-label="Making a part"><a href="../" class="up"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M2 12h19m-8-8 8 8-8 8"/></svg> Making a part</a><div><a href="../../process/model/" aria-current="page"><span>01</span> Model</a><a href="../../process/slicing/"><span>02</span> Slicing</a><a href="../../process/printing/"><span>03</span> Printing</a><a href="../../process/finishing/"><span>04</span> Finishing</a></div></nav>
+
+<section class="wrap">
+  <div class="title-block">
+    <h1>Model the fit</h1>
+    <p class="lead">What has to line up? Start with the pin, the two screws and the surface that supports the bracket.</p>
+  </div>
+  <figure class="blueprint">
+    <figcaption class="micro">Example &nbsp;/&nbsp; Bracket geometry</figcaption>
+    <div class="plan-view">
+      <div class="drawing">
+        <img src="../../assets/lug-cad.svg" alt="Bracket with the pin axis shown through the upright and two vertical axes through the base.">
+        <span class="tag tag-a">A</span><span class="tag tag-b">B</span><span class="tag tag-c">C</span>
+      </div>
+      <dl class="features">
+        <div><dt><span class="tag">A</span> Pin opening</dt><dd>A sliding fit needs clearance. A hole drawn at the exact pin diameter leaves no room for variation in the print.</dd></div>
+        <div><dt><span class="tag">B</span> Mounting holes</dt><dd>Measure the distance between screw centres. Check that a tool can reach each head without hitting the upright.</dd></div>
+        <div><dt><span class="tag">C</span> Base face</dt><dd>Use the underside as a reference for the height of the pin. A change in base thickness can move the pin out of line.</dd></div>
+      </dl>
+    </div>
+  </figure>
+</section>
+
+<section class="clearance dark">
+  <div class="wrap proof-grid">
+    <figure>
+      <svg viewBox="0 0 500 345" role="img" aria-label="End view of a pin inside a larger hole, with the clearance exaggerated">
+        <defs>
+          <pattern id="ring-hatch" width="7" height="9" patternTransform="rotate(35)" patternUnits="userSpaceOnUse"><path d="M1 0V9" stroke="#ff5d2f" stroke-width="2"/></pattern>
+          <radialGradient id="shaft" cx=".38" cy=".31" r=".81"><stop stop-color="#f6f6f0"/><stop offset=".6" stop-color="#d5d5cf"/><stop offset="1" stop-color="#9b9c96"/></radialGradient>
+        </defs>
+        <g transform="translate(245 171)">
+          <circle r="150" fill="url(#ring-hatch)" stroke="#ff5d2f" stroke-width="2"/>
+          <circle id="bore" r="118" fill="#1c1c1a" stroke="#ff5d2f" stroke-width="3"/>
+          <circle r="96" fill="url(#shaft)" stroke="#fafaf2" stroke-width="2"/>
+          <circle r="88" fill="none" stroke="#868781"/>
+          <path d="M0 -170V170M-230 0H230" stroke="#989a95" stroke-dasharray="10 4 2 4"/>
+          <path d="M0 -22V22M-22 0H22M-96 30H96m-86 -5 -10 5 10 5m172 -10 10 5 -10 5" stroke="#222320" stroke-width="1.8" fill="none"/>
+          <text x="0" y="55" text-anchor="middle" font-size="18" font-family="monospace">Ø 8.0 mm</text>
+        </g>
+      </svg>
+      <figcaption class="micro">Example &nbsp;/&nbsp; Pin and hole, gap exaggerated</figcaption>
+    </figure>
+    <div>
+      <h2>Leave room to slide</h2>
+      <p class="lead">The difference between hole and pin diameters is the diametral clearance.</p>
+      <label class="gap-slide js" for="hole-size">Hole diameter <span id="diameter">8.4 mm</span></label>
+      <input class="js" id="hole-size" type="range" min="80" max="88" step="1" value="84" aria-label="Hole diameter in tenths of a millimetre">
+      <p class="fit-result" aria-live="polite">An 8.4 mm hole leaves 0.2 mm on each side of a centred 8.0 mm pin.</p>
+      <p>These are model dimensions. Check the scale after export and <a href="../slicing/">preview the arch</a>. A test print tells you how much space survives.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="wrap">
+  <div class="footmark"><a class="logo" href="../../" aria-label="Voxel home"><img src="../../assets/voxel.svg" width="178" height="48" alt="Voxel"></a>
+    <a class="markov" href="https://markovchainsgroup.com/">A Markov Chains company</a></div>
+  <nav aria-label="Footer">
+    <a href="../../">Overview</a>
+    <a href="../../planner/">Print planner</a>
+    <a href="../../process/" aria-current="true">Making a part</a>
+    <a href="../../materials/">Materials</a>
+    <a href="../../about/">About Voxel</a>
+  </nav>
+</footer>
+</body>
+</html>

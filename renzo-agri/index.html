@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en" id="top">
+<head>
+  <meta charset="utf-8"><meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Renzo Agri — Farming in Italy</title>
+  <meta name="description" content="Renzo Agri plans to grow food on Italian farmland. Walk through an example harvest and try a seasonal farm plan while the location and crops remain open.">
+  <link rel="canonical" href="https://markovchainsgroup.com/renzo-agri/">
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./assets/style.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&amp;family=Newsreader:ital,opsz,wght@0,60,400;0,60,500;1,60,400&amp;display=swap">
+  <script src="./assets/main.js" defer></script>
+  <script src="./assets/farm.js" defer></script>
+</head>
+<body class="home">
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="mast-inner">
+    <a class="brand" href="./" aria-current="page"><img src="./assets/favicon.svg" alt="" width="55" height="50">Renzo Agri</a>
+    <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="navigation"><span>Menu</span><svg class="icon menu" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M1 8h22M1 16h22"/></svg><svg class="icon close" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="m4 4 16 16M4 20 20 4"/></svg></button>
+    <nav id="navigation" aria-label="Main">
+      <div class="nav-start">
+        <a href="./plan/">Our plan</a>
+        <div class="guide-nav">
+          <a href="./field-guide/">The land</a>
+          <button type="button" aria-label="Land topics" aria-controls="topics" aria-expanded="false"><svg class="icon down" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="m5 9 7 7 7-7"/></svg></button>
+          <div id="topics" hidden><a href="./field-guide/soil/">Soil</a><a href="./field-guide/water/">Water</a><a href="./field-guide/terrain/">Terrain</a></div>
+        </div>
+      </div>
+      <div class="nav-end"><a href="./seasons/">Farming year</a><a href="./planner/" data-plan>Farm planner</a></div>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<section class="farm" data-view="summer" data-active="A" aria-labelledby="headline">
+  <div class="front">
+    <div class="intro wrap">
+      <h1 id="headline">Farming <em>in Italy</em></h1>
+      <p>We plan to grow good food for Italian tables, matching crops to the land and giving the soil time to rest.</p>
+    </div>
+    <div class="vista grain"><div class="sun"></div><img class="valley" src="./assets/valley.svg#summer" alt=""><img class="fields" src="./assets/fields.svg#summer" alt="An example summer harvest with a combine cutting wheat, people picking tomatoes and a stream beside a clover field." fetchpriority="high"></div>
+    <div class="markers" role="group" aria-label="Select a plot" hidden><button type="button" class="pin" data-plot="A" aria-pressed="true"><span>A</span> <b>Wheat</b></button><button type="button" class="pin" data-plot="B" aria-pressed="false"><span>B</span> <b>Tomatoes</b></button><button type="button" class="pin" data-plot="C" aria-pressed="false"><span>C</span> <b>Clover</b></button></div>
+  </div>
+  <div class="dock">
+    <div class="wrap">
+      <div class="season-dial"><span>Example farm</span><div class="season-switch" role="group" aria-label="Season" hidden><button type="button" data-season="spring" aria-pressed="false"><svg class="icon spring" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M11 21c2-6 2-11-3-14M12.3 13C6 14 3 10 2 4c7 0 11 3 10.3 9Zm.4 4C12 11 17 8 22 8c0 5-3 10-9.3 9ZM13 17l5-5"/></svg>Spring</button><button type="button" data-season="summer" aria-pressed="true"><svg class="icon summer" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2.3 2.3m11.4 11.4L20 20M4 20l2.3-2.3M17.7 6.3 20 4"/></svg>Summer</button><button type="button" data-season="autumn" aria-pressed="false"><svg class="icon autumn" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18C0 7 14 7 20 2c2 15-3 20-14 16Zm-3 4L16 9M10 15l.4-4m1.4 1.8 4 .2"/></svg>Autumn</button><button type="button" data-season="winter" aria-pressed="false"><svg class="icon winter" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M12 1v22M2.5 6.5l19 11m0-11-19 11M9 3l3 3 3-3M9 21l3-3 3 3M3 10l4-1-1-4m15 9-4 1 1 4m-15-5 4 1-1 4M21 10l-4-1 1-4"/></svg>Winter</button></div></div>
+      <div class="plot-reading" aria-live="polite" aria-atomic="true">
+        <h2 id="job">Harvest the wheat</h2>
+        <p id="plot-info">Plot A · 2 ha · 4 days of work</p>
+      </div>
+      <a class="button" href="./planner/" data-plan>Plan this farm <svg class="icon arrow" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h20m-6-6 6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</section>
+<section class="grow wrap">
+  <div class="specimen tomatoes"><img src="./assets/tomatoes.svg" alt="Tomatoes ripening on the vine"></div>
+  <div class="grow-text">
+    <h2>Before the <em>first pick</em></h2>
+    <p>A tomato ripens in summer. Planning for it starts the autumn before, with a crop grown just to cover the ground.</p>
+    <ol class="sequence">
+      <li><span>Autumn</span>Sow a winter cover crop.</li>
+      <li><span>Winter</span>Keep roots in the soil.</li>
+      <li><span>Spring</span>Cut the cover and plant tomatoes.</li>
+      <li><span>Summer</span>Water the rows and pick ripe fruit.</li>
+    </ol>
+    <a class="link" href="./seasons/">Follow the farming year</a>
+  </div>
+</section>
+<section class="return">
+  <div class="wrap">
+    <div>
+      <h2>After the harvest</h2>
+      <p>We would plan for what stays in the field, too. Stems soften the impact of rain. Living roots hold soil in place until the next crop takes over.</p>
+      <a class="link" href="./field-guide/">How we would assess the land</a>
+    </div>
+    <div class="root-picture grain"><img src="./assets/soil.svg" alt="Roots branching through topsoil into a lighter layer of earth"></div>
+  </div>
+</section>
+<div class="intention wrap"><p>Renzo Agri is planned. We have yet to choose a location in Italy or decide what to grow.</p><a class="link" href="./plan/">Our plan</a></div>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="footer-main">
+      <div><a class="brand" href="./" aria-current="page"><img src="./assets/favicon.svg" alt="" width="55" height="50">Renzo Agri</a></div>
+      <nav aria-label="Footer"><a href="./" aria-current="page">Home</a><a href="./plan/">Our plan</a><a href="./seasons/">Farming year</a><a href="./planner/" data-plan>Farm planner</a></nav>
+      <nav aria-label="The land"><a href="./field-guide/">The land</a><a href="./field-guide/soil/">Soil</a><a href="./field-guide/water/">Water</a><a href="./field-guide/terrain/">Terrain</a></nav>
+    </div>
+    <div class="footer-end"><a href="https://markovchainsgroup.com/">A Markov Chains company</a><a href="#top">Back to top <svg class="icon arrow" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h20m-6-6 6 6-6 6"/></svg></a></div>
+  </div>
+</footer>
+</body>
+</html>

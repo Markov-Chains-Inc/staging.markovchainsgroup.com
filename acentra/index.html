@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Acentra — AI workload routing across chips and clouds</title>
+  <meta name="description" content="Acentra is developing a way to route AI workloads across hardware and providers. Try closing a route and see where each example job goes.">
+  <link rel="canonical" href="https://markovchainsgroup.com/acentra/">
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500..800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/site.css">
+  <script src="./assets/site.js" defer></script>
+</head>
+<body class="home">
+<a class="skip" href="#content">Skip to content</a>
+<header id="top" class="wrap">
+  <a href="./" class="brand" aria-label="Acentra home"><svg viewBox="0 0 60 50" width="48" height="40" aria-hidden="true" fill="currentColor"><path d="M0 48 23.4 5.3Q25.8 1 30 1t6.6 4.3L60 48H46.6L30 16.9 13.4 48ZM20 48l10-19 10 19Z"/></svg>Acentra</a>
+  <button type="button" class="menu" aria-expanded="false" aria-controls="navigation" hidden><span>Menu</span><span aria-hidden="true"></span></button>
+  <nav id="navigation" aria-label="Main">
+    <a href="./" aria-current="page">Overview</a> <a href="./routing/">How routing works</a> <a href="./simulator/">Route simulator</a> <a href="./about/">About</a>
+  </nav>
+</header>
+<main id="content">
+
+  <section class="dispatch">
+    <div class="wrap intro">
+      <div><h1>Keep AI jobs moving</h1>
+      <p>Acentra is building a way for AI teams to run jobs on any suitable hardware, without relying on one cloud or chip provider.</p></div>
+      <div class="legend"><span><svg width="22" height="22" class="icon i-map" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 5 6-2 6 3 6-2v15l-6 2-6-3-6 2zm6-12v15m6-12v15"/></svg> Example network</span><button type="button" class="motion" hidden><svg width="22" height="22" class="icon i-pause" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5v14m8-14v14" stroke-width="3.5" stroke-linecap="butt"/></svg><svg width="22" height="22" class="icon i-play" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" d="m6 4 13 8-13 8Z"/></svg><span>Pause</span></button></div>
+    </div>
+    <div class="network" aria-label="Example routing network" role="group">
+      <div class="tracks">
+        <svg class="rails wide" viewBox="0 0 1000 400" preserveAspectRatio="none" aria-hidden="true"><g class="red" data-track="1"><g class="in"><path class="casing" d="M-20 164H247Q261 164 273 176L296 199Q308 211 324 211H345Q361 211 372 200Q383 189 399 189H597"/><path class="rail" d="M-20 164H247Q261 164 273 176L296 199Q308 211 324 211H345Q361 211 372 200Q383 189 399 189H597"/><circle class="stop" cx="221" cy="164" r="7"/><circle class="stop" cx="337" cy="211" r="7"/><circle class="stop" cx="426" cy="189" r="7"/><path class="rail extension" d="M-4000 164H-19"/><circle class="major stop" cx="79" cy="164" r="12"/></g><g class="out"><path class="casing" d="M597 189H760Q776 189 788 177L803 162Q815 150 831 150H1003"/><path class="rail" d="M597 189H760Q776 189 788 177L803 162Q815 150 831 150H1003"/><circle class="stop" cx="741" cy="189" r="7"/><circle class="stop" cx="870" cy="150" r="7"/><circle class="major stop" cx="986" cy="150" r="11"/></g></g>
+<g class="green" data-track="2"><g class="in"><path class="casing" d="M-20 264H304Q320 264 332 252L359 225Q371 213 387 213H597"/><path class="rail" d="M-20 264H304Q320 264 332 252L359 225Q371 213 387 213H597"/><circle class="stop" cx="272" cy="264" r="7"/><circle class="stop" cx="459" cy="213" r="7"/><path class="rail extension" d="M-4000 264H-19"/><circle class="major stop" cx="79" cy="264" r="12"/></g><g class="out"><path class="casing" d="M597 213H723Q739 213 751 225L799 273Q811 285 827 285H872Q888 285 900 273L911 262Q923 250 939 250H1003"/><path class="rail" d="M597 213H723Q739 213 751 225L799 273Q811 285 827 285H872Q888 285 900 273L911 262Q923 250 939 250H1003"/><circle class="stop" cx="774" cy="248" r="7"/><circle class="stop" cx="857" cy="285" r="7"/><circle class="major stop" cx="986" cy="250" r="11"/></g></g>
+<g class="yellow" data-track="3"><g class="in"><path class="casing" d="M-20 364H355Q371 364 383 352L486 249Q498 237 514 237H597"/><path class="rail" d="M-20 364H355Q371 364 383 352L486 249Q498 237 514 237H597"/><circle class="stop" cx="254" cy="364" r="7"/><circle class="stop" cx="402" cy="333" r="7"/><path class="rail extension" d="M-4000 364H-19"/><circle class="major stop" cx="79" cy="364" r="12"/></g><g class="out"><path class="casing" d="M597 237H675Q691 237 703 249L792 338Q804 350 820 350H1003"/><path class="rail" d="M597 237H675Q691 237 703 249L792 338Q804 350 820 350H1003"/><circle class="stop" cx="752" cy="298" r="7"/><circle class="stop" cx="888" cy="350" r="7"/><circle class="major stop" cx="986" cy="350" r="11"/></g></g>
+<g class="blue" data-track="0"><g class="in"><path class="casing" d="M-20 64H293Q309 64 321 76L398 153Q410 165 426 165H597"/><path class="rail" d="M-20 64H293Q309 64 321 76L398 153Q410 165 426 165H597"/><circle class="stop" cx="248" cy="64" r="7"/><circle class="stop" cx="360" cy="115" r="7"/><circle class="stop" cx="461" cy="165" r="7"/><path class="rail extension" d="M-4000 64H-19"/><circle class="major stop" cx="79" cy="64" r="12"/></g><g class="out"><path class="casing" d="M597 165H702Q718 165 730 153L821 62Q833 50 849 50H1003"/><path class="rail" d="M597 165H702Q718 165 730 153L821 62Q833 50 849 50H1003"/><circle class="stop" cx="774" cy="109" r="7"/><circle class="stop" cx="887" cy="50" r="7"/><circle class="major stop" cx="986" cy="50" r="11"/></g></g>
+<g class="transfer" transform="translate(506,165)"><rect x="-9" y="-10" width="18" height="44" rx="9"/><circle r="4"/><circle cy="24" r="4"/></g><g class="transfer" transform="translate(683,189)"><rect x="-9" y="-10" width="18" height="44" rx="9"/><circle r="4"/><circle cy="24" r="4"/></g><g class="vehicles"></g></svg><svg class="rails phone" viewBox="0 0 244 400" preserveAspectRatio="none" aria-hidden="true"><g class="red" data-track="1"><g class="in"><path class="casing" d="M-10 163H111Q127 163 132 177L138 192H166"/><path class="rail" d="M-10 163H111Q127 163 132 177L138 192H166"/><circle class="stop" cx="91" cy="163" r="4"/></g><g class="out"><path class="casing" d="M166 192L192 159Q199 150 214 150H245"/><path class="rail" d="M166 192L192 159Q199 150 214 150H245"/><circle class="major stop" cx="233" cy="150" r="7"/></g></g>
+<g class="green" data-track="2"><g class="in"><path class="casing" d="M-10 263H102Q118 263 127 241L139 209H166"/><path class="rail" d="M-10 263H102Q118 263 127 241L139 209H166"/><circle class="stop" cx="88" cy="263" r="4"/></g><g class="out"><path class="casing" d="M166 209L194 242Q202 250 213 250H245"/><path class="rail" d="M166 209L194 242Q202 250 213 250H245"/><circle class="major stop" cx="233" cy="250" r="7"/></g></g>
+<g class="yellow" data-track="3"><g class="in"><path class="casing" d="M-10 363H106Q119 363 123 336L146 226H166"/><path class="rail" d="M-10 363H106Q119 363 123 336L146 226H166"/><circle class="stop" cx="86" cy="363" r="4"/></g><g class="out"><path class="casing" d="M166 226L200 336Q205 350 219 350H245"/><path class="rail" d="M166 226L200 336Q205 350 219 350H245"/><circle class="stop" cx="187" cy="294" r="4"/><circle class="major stop" cx="233" cy="350" r="7"/></g></g>
+<g class="blue" data-track="0"><g class="in"><path class="casing" d="M-10 63H94Q105 63 110 78L143 175H166"/><path class="rail" d="M-10 63H94Q105 63 110 78L143 175H166"/><circle class="stop" cx="85" cy="63" r="4"/></g><g class="out"><path class="casing" d="M166 175L199 66Q204 50 219 50H245"/><path class="rail" d="M166 175L199 66Q204 50 219 50H245"/><circle class="stop" cx="189" cy="99" r="4"/><circle class="major stop" cx="233" cy="50" r="7"/></g></g>
+<g class="vehicles"></g></svg>
+        <div class="hub"><svg viewBox="0 0 60 50" width="48" height="40" aria-hidden="true" fill="currentColor"><path d="M0 48 23.4 5.3Q25.8 1 30 1t6.6 4.3L60 48H46.6L30 16.9 13.4 48ZM20 48l10-19 10 19Z"/></svg></div>
+      </div>
+      <div class="sources"><div class="source blue" data-source="0"><span class="job-name"><svg width="22" height="22" class="icon i-train" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m2 7 10-5 10 5-10 5zm0 5 10 5 10-5M2 17l10 5 10-5"/></svg>Training</span></div>
+<div class="source red" data-source="1"><span class="job-name"><svg width="22" height="22" class="icon i-infer" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m13 2-9 12h7l-1 8 10-13h-8z"/></svg>Inference</span></div>
+<div class="source green" data-source="2"><span class="job-name"><svg width="22" height="22" class="icon i-tune" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h3m5 0h10M3 17h10m5 0h3"/><circle cx="8.5" cy="7" r="2.5"/><circle cx="15.5" cy="17" r="2.5"/></svg>Fine-tuning</span></div>
+<div class="source yellow" data-source="3"><span class="job-name"><svg width="22" height="22" class="icon i-batch" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>Batch scoring</span></div>
+</div>
+      <div class="terminals"><button type="button" disabled role="switch" aria-checked="true" aria-label="Cloud GPU online" class="terminal blue" aria-describedby="load-0" data-dest="0">
+          <img src="./assets/cloud.svg" width="380" height="290" alt="" class="machine "><span class="desc"><b>Cloud GPU</b><span class="load" id="load-0">1 job</span></span>
+          <span class="lever" aria-hidden="true"></span>
+        </button>
+<button type="button" disabled role="switch" aria-checked="true" aria-label="AI accelerator online" class="terminal red" aria-describedby="load-1" data-dest="1">
+          <img src="./assets/accelerator.svg" width="380" height="290" alt="" class="machine "><span class="desc"><b>AI accelerator</b><span class="load" id="load-1">1 job</span></span>
+          <span class="lever" aria-hidden="true"></span>
+        </button>
+<button type="button" disabled role="switch" aria-checked="true" aria-label="On-site GPU online" class="terminal green" aria-describedby="load-2" data-dest="2">
+          <img src="./assets/gpu.svg" width="380" height="290" alt="" class="machine "><span class="desc"><b>On-site GPU</b><span class="load" id="load-2">1 job</span></span>
+          <span class="lever" aria-hidden="true"></span>
+        </button>
+<button type="button" disabled role="switch" aria-checked="true" aria-label="CPU cluster online" class="terminal yellow" aria-describedby="load-3" data-dest="3">
+          <img src="./assets/cluster.svg" width="380" height="290" alt="" class="machine "><span class="desc"><b>CPU cluster</b><span class="load" id="load-3">1 job</span></span>
+          <span class="lever" aria-hidden="true"></span>
+        </button>
+</div>
+      <div class="sr-only" data-routes>Training to Cloud GPU. Inference to AI accelerator. Fine-tuning to On-site GPU. Batch scoring to CPU cluster.</div>
+    </div>
+    <div class="bar wrap">
+      <div class="score" role="status"><span><strong>4/4</strong> jobs routed</span>
+      <p><span>Switch off a destination to see where the jobs go.</span> <a class="explain" href="#inspect" hidden>See why</a></p></div>
+      <a class="button" href="simulator/" data-sim>Open route simulator <svg width="22" height="22" class="icon i-arrow" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a>
+    </div>
+    <noscript><p class="wrap">This example shows every destination online. With the cloud GPU offline, training would move to the on-site GPU.</p></noscript>
+  </section>
+  <section class="wrap inspect" id="inspect">
+    <div class="heading"><h2>Follow a job</h2><div class="choices" role="group" aria-label="Job to inspect" hidden><button type="button" data-choice="0" aria-pressed="true">Training</button><button type="button" data-choice="1" aria-pressed="false">Inference</button><button type="button" data-choice="2" aria-pressed="false">Fine-tuning</button><button type="button" data-choice="3" aria-pressed="false">Batch scoring</button></div></div>
+    <div class="inspection">
+      <div class="plot">
+        <div class="instrument"><span>Example route</span><span class="readout">32 GB required</span></div>
+        <div class="device blue"><img src="assets/cloud.svg" width="380" height="290" alt="" class="machine "><div class="hold" hidden></div></div>
+        <strong class="selection">Training on the cloud GPU</strong>
+      </div>
+      <div class="checklist" aria-live="polite">
+        <h3>Why this route?</h3>
+        <p class="task">Training needs a compatible build and 32 GB of free memory. The cloud GPU is the first choice that fits.</p>
+        <ul class="results"><li class="blue"><strong>Cloud GPU</strong><span>Selected</span></li><li class="red"><strong>AI accelerator</strong><span>No compatible build</span></li><li class="green"><strong>On-site GPU</strong><span>Also fits</span></li><li class="yellow"><strong>CPU cluster</strong><span>No compatible build</span></li></ul>
+        <a class="textlink" href="routing/">How routing works</a>
+      </div>
+    </div>
+  </section>
+  <section class="continuity">
+    <div class="wrap">
+      <div><h2>What if work has already started?</h2>
+      <p>The map routes new jobs. For a training run in progress, a second GPU would also need a saved copy of the model and its learning state. Work since that checkpoint may need to run again.</p>
+      <a class="textlink" href="routing/placement/">Trace a provider outage</a></div>
+      <figure class="resume">
+      <figcaption>Example training run</figcaption>
+      <svg viewBox="0 0 570 304" role="img" aria-label="The cloud GPU stops two steps after a checkpoint. The on-site GPU repeats those steps and carries on.">
+       <defs><pattern id="redo" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><path d="M2 0V8" stroke="white" stroke-width="3"/></pattern></defs>
+       <path d="M0 101H386M250 101V212Q250 225 264 225H565" fill="none" stroke="white" stroke-width="5"/>
+       <path d="M250 51V275M377 50V148" stroke="#a8bcff" stroke-dasharray="3 5" stroke-width="2"/>
+       <rect x="24" y="76" width="37" height="50" rx="3" fill="white" stroke="white" stroke-width="2"/><path d="M32 114v-11m7 11v-20m7 20v-13m7 13V84" stroke="#164bf2" stroke-width="3"/><rect x="72" y="76" width="37" height="50" rx="3" fill="white" stroke="white" stroke-width="2"/><path d="M80 114v-11m7 11v-20m7 20v-13m7 13V84" stroke="#164bf2" stroke-width="3"/><rect x="120" y="76" width="37" height="50" rx="3" fill="white" stroke="white" stroke-width="2"/><path d="M128 114v-11m7 11v-20m7 20v-13m7 13V84" stroke="#164bf2" stroke-width="3"/><rect x="168" y="76" width="37" height="50" rx="3" fill="white" stroke="white" stroke-width="2"/><path d="M176 114v-11m7 11v-20m7 20v-13m7 13V84" stroke="#164bf2" stroke-width="3"/><rect x="216" y="76" width="37" height="50" rx="3" fill="white" stroke="white" stroke-width="2"/><path d="M224 114v-11m7 11v-20m7 20v-13m7 13V84" stroke="#164bf2" stroke-width="3"/><rect x="264" y="76" width="37" height="50" rx="3" fill="url(#redo)" stroke="white" stroke-width="2"/><rect x="312" y="76" width="37" height="50" rx="3" fill="url(#redo)" stroke="white" stroke-width="2"/><rect x="264" y="200" width="37" height="50" rx="3" fill="url(#redo)" stroke="white" stroke-width="2"/><rect x="312" y="200" width="37" height="50" rx="3" fill="url(#redo)" stroke="white" stroke-width="2"/><rect x="360" y="200" width="37" height="50" rx="3" fill="white" stroke="white" stroke-width="2"/><path d="M368 238v-11m7 11v-20m7 20v-13m7 13V208" stroke="#164bf2" stroke-width="3"/><rect x="408" y="200" width="37" height="50" rx="3" fill="white" stroke="white" stroke-width="2"/><path d="M416 238v-11m7 11v-20m7 20v-13m7 13V208" stroke="#164bf2" stroke-width="3"/><rect x="456" y="200" width="37" height="50" rx="3" fill="white" stroke="white" stroke-width="2"/><path d="M464 238v-11m7 11v-20m7 20v-13m7 13V208" stroke="#164bf2" stroke-width="3"/><rect x="504" y="200" width="37" height="50" rx="3" fill="white" stroke="white" stroke-width="2"/><path d="M512 238v-11m7 11v-20m7 20v-13m7 13V208" stroke="#164bf2" stroke-width="3"/>
+       <g fill="#164bf2" stroke="white" stroke-width="3"><circle cx="250" cy="101" r="10"/><circle cx="250" cy="225" r="10"/><circle cx="377" cy="101" r="17"/><path d="M369 93l16 16m-16 0 16-16M551 213l12 12-12 12" fill="none"/></g>
+       <g fill="white" font-size="19" font-weight="700"><text x="22" y="48">Cloud GPU</text><text x="250" y="39" text-anchor="middle">Checkpoint</text><text x="406" y="108">Offline</text><text x="22" y="231">On-site GPU</text><text x="260" y="286">Repeat</text><text x="426" y="286">Continue</text></g>
+      </svg>
+    </figure>
+    </div>
+  </section>
+  <aside class="wrap stage"><span class="status">In development</span><p>We’re working on ways to keep AI workloads independent of any one provider.</p><a href="about/" class="textlink">About Acentra</a></aside>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="footer-nav">
+      <a href="./" class="brand" aria-label="Acentra home"><svg viewBox="0 0 60 50" width="48" height="40" aria-hidden="true" fill="currentColor"><path d="M0 48 23.4 5.3Q25.8 1 30 1t6.6 4.3L60 48H46.6L30 16.9 13.4 48ZM20 48l10-19 10 19Z"/></svg>Acentra</a>
+      <nav aria-label="Footer"><a href="./" aria-current="page">Overview</a> <a href="./simulator/">Route simulator</a> <a href="./about/">About</a></nav>
+      <nav aria-label="Routing"><a href="./routing/">How routing works</a> <a href="./routing/workloads/">Job requirements</a> <a href="./routing/hardware/">Hardware options</a> <a href="./routing/placement/">Provider outages</a></nav>
+      <a class="top" href="#top">Back to top <svg width="22" height="22" class="icon i-up" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V3m-8 8 8-8 8 8"/></svg></a>
+    </div>
+    <div class="base"><a href="https://markovchainsgroup.com/">A Markov Chains company</a><span aria-hidden="true"></span></div>
+  </div>
+</footer>
+</body>
+</html>

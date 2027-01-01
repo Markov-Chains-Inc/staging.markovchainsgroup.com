@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 -165 260 605" fill="none">
+<defs>
+  <linearGradient id="steel">
+    <stop stop-color="#1a1b19"/><stop offset=".08" stop-color="#858681"/><stop offset=".22" stop-color="#dedfd9"/><stop offset=".34" stop-color="#fafbf8"/><stop offset=".45" stop-color="#9c9d98"/><stop offset=".78" stop-color="#353633"/><stop offset=".94" stop-color="#7c7d79"/><stop offset="1" stop-color="#242522"/>
+  </linearGradient>
+  <linearGradient id="gold">
+    <stop stop-color="#5c361c"/><stop offset=".15" stop-color="#b9843f"/><stop offset=".31" stop-color="#ffdf92"/><stop offset=".44" stop-color="#eeb866"/><stop offset=".7" stop-color="#975f20"/><stop offset=".85" stop-color="#6e340c"/><stop offset="1" stop-color="#d8a855"/>
+  </linearGradient>
+  <linearGradient id="case" x2=".65" y2="1"><stop stop-color="#666660"/><stop offset=".13" stop-color="#41423f"/><stop offset=".62" stop-color="#232421"/><stop offset="1" stop-color="#171714"/></linearGradient>
+  <linearGradient id="edge" x2="0" y2="1"><stop stop-color="#d4d5d0"/><stop offset=".08" stop-color="#5a5b56"/><stop offset=".43" stop-color="#30312d"/><stop offset=".96" stop-color="#0f100d"/><stop offset="1" stop-color="#4b4b48"/></linearGradient>
+  <radialGradient id="disc" cx=".42" cy=".4"><stop stop-color="#1b1c19"/><stop offset=".65" stop-color="#292a27"/><stop offset=".8" stop-color="#0c0d0a"/><stop offset="1" stop-color="#252623"/></radialGradient>
+  <g id="hex"><circle r="6.5" fill="#151513" stroke="#474844"/><circle r="4.5" fill="url(#steel)"/><path d="M-2.5 0-1.25-2.16H1.25L2.5 0 1.25 2.16H-1.25Z" fill="#181916"/></g>
+  <g id="fin"><rect width="69" height="4" fill="url(#steel)" rx="1"/><path d="M3 0h62" stroke="#cecfca" stroke-width=".8"/></g>
+  <pattern id="rib" width="22" height="5" patternUnits="userSpaceOnUse"><path d="M0 0H22" stroke="#171815" stroke-width="2"/></pattern>
+  <pattern id="vent" width="8" height="9" patternUnits="userSpaceOnUse"><rect x="1" y="1" width="5" height="7" fill="#090a08" stroke="#454640" stroke-width=".6" rx="1"/></pattern>
+  <path id="blade" d="M-10 -12Q-22 -26 -12 -48Q-3 -53 12 -48Q-2 -31 3 -12" fill="url(#case)" stroke="#373835" stroke-width=".8"/>
+  <path id="cable" d="M80 240C82 141 2 182 19 -6L32 -170"/>
+</defs>
+<use xlink:href="#cable" stroke="#141512" stroke-width="23"/>
+<use xlink:href="#cable" stroke="#4c4d49" stroke-width="22" stroke-dasharray="1 3"/>
+<use xlink:href="#cable" transform="translate(-5 0)" stroke="#e3e4e0" stroke-width="2" opacity=".35"/>
+<path d="M130 -170V214" stroke="#c92e04" stroke-width="11"/>
+<path d="M129 -170V214" stroke="#ff4a11" stroke-width="8"/>
+<path d="M127 -170V214" stroke="#ff9d64" stroke-width="2"/>
+<path d="M116 195H144V224H116Z" fill="url(#steel)"/>
+<path d="M110 200H150V211H110Z" fill="#121411"/>
+<rect x="105" y="210" width="50" height="14" fill="url(#steel)"/>
+<rect x="60" y="204" width="39" height="32" rx="4" fill="url(#steel)"/>
+<rect x="60" y="204" width="39" height="32" rx="4" fill="url(#rib)"/>
+<path d="M113 411H147V426L134 437H126L113 426Z" fill="url(#gold)" stroke="#4c391e"/>
+<path d="M128 439v-3h4v3" stroke="#f40"/>
+<path d="M111 410H149V424H111Z" fill="url(#gold)"/>
+<path d="M119 411H138V424H119Z" fill="#d8a561"/><path d="M138 411H149V424H138Z" fill="#80501a"/>
+<path d="M104 340H155V403H104Z" fill="url(#steel)"/>
+<g transform="translate(95 351)"><use xlink:href="#fin"/><use xlink:href="#fin" y="7"/><use xlink:href="#fin" y="14"/><use xlink:href="#fin" y="21"/><use xlink:href="#fin" y="28"/></g>
+<rect x="89" y="387" width="82" height="27" rx="3" fill="url(#edge)" stroke="#161714"/>
+<rect x="93" y="390" width="72" height="20" rx="2" fill="#252623"/>
+<use xlink:href="#hex" x="104" y="400"/><use xlink:href="#hex" x="153" y="400"/>
+<path d="M121 406 129 393 137 406Z" fill="none" stroke="#ffae35" stroke-width="1.5"/><path d="M129 397v4m0 1v1" stroke="#ffae35" stroke-width="1.4"/>
+<path d="M38 246H232V333L208 376 180 390 171 377 191 348H59L87 377 80 389 55 376 26 333V249Z" fill="url(#edge)" stroke="#080907" stroke-width="2"/>
+<path d="M28 256H231V328H28Z" fill="url(#vent)"/>
+<path d="M13 254H247V313H13Z" fill="url(#edge)" stroke="#090a08"/>
+<path d="M17 257H243V310H17Z" fill="url(#case)"/>
+<use xlink:href="#hex" x="28" y="268"/><use xlink:href="#hex" x="28" y="298"/><use xlink:href="#hex" x="232" y="268"/><use xlink:href="#hex" x="232" y="298"/>
+<path d="M39 240 58 218H201L221 240V336L197 358H63L39 336Z" fill="url(#case)" stroke="#181916" stroke-width="2"/>
+<path d="M42 242 60 221H199L218 242V335L196 355H65L42 335Z" stroke="#626460"/>
+<rect x="44" y="245" width="172" height="88" fill="url(#vent)"/>
+<path d="M46 240H214M46 337H214" stroke="#ff490e" stroke-width="3"/>
+<rect x="63" y="218" width="134" height="139" rx="9" fill="url(#edge)" stroke="#131412" stroke-width="1.6"/>
+<rect x="66" y="221" width="128" height="132" rx="7" fill="url(#case)" stroke="#5a5b57"/>
+<g transform="translate(130 287)">
+<circle r="57" fill="#080907" stroke="url(#steel)" stroke-width="2"/>
+<circle r="54" fill="#10110f" stroke="#21221f" stroke-width="3"/>
+<use xlink:href="#blade"/><use xlink:href="#blade" transform="rotate(45)"/><use xlink:href="#blade" transform="rotate(90)"/><use xlink:href="#blade" transform="rotate(135)"/><use xlink:href="#blade" transform="rotate(180)"/><use xlink:href="#blade" transform="rotate(225)"/><use xlink:href="#blade" transform="rotate(270)"/><use xlink:href="#blade" transform="rotate(315)"/>
+<g stroke="url(#steel)" stroke-width="2.2"><circle r="50"/><circle r="43"/><circle r="36"/><circle r="29"/><circle r="22"/></g>
+<path d="M-53-54 53 54M-53 54 53-54" stroke="#080906" stroke-width="6"/>
+<path d="M-53-55 53 53M-53 53 53-55" stroke="#a4a6a1" stroke-width="2"/>
+<circle r="20" fill="url(#disc)" stroke="#7a7b77"/>
+<path fill="#ff5115" d="M0-11 12-5 0 0-12-5ZM-12-3 0 2 12-3V1L0 6-12 1ZM-12 3 0 8 12 3V7L0 12-12 7Z"/>
+<use xlink:href="#hex" x="-52" y="-54"/><use xlink:href="#hex" x="-52" y="54"/><use xlink:href="#hex" x="52" y="-54"/><use xlink:href="#hex" x="52" y="54"/>
+</g>
+</svg>

@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mobilis — Driver assistance, retrofitted</title>
+  <meta name="description" content="Mobilis is developing an add-on for cars built without driver assistance. Compare example road cues in clear weather, rain and fog. You stay in control.">
+  <meta name="theme-color" content="#090c10">
+  <link rel="canonical" href="https://markovchainsgroup.com/mobilis/">
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&amp;family=Saira:wght@500;550&amp;display=swap">
+  <link rel="stylesheet" href="./assets/style.css">
+  <script defer src="./assets/main.js"></script>
+</head>
+<body id="top" class="home">
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="mast">
+    <div class="wrap header-inner">
+      <a class="brand" href="./" aria-label="Mobilis home"><img src="./assets/mobilis.svg" width="242" height="34" alt="Mobilis"></a>
+      <button class="menu" type="button" aria-expanded="false" aria-controls="navigation" hidden>Menu <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8H22M2 16H22"/></svg></button>
+      <nav id="navigation" aria-label="Primary">
+        <a href="./" aria-current="page">Overview</a>
+        <a href="./drive/">Drive view</a>
+        <a href="./retrofit/">The retrofit</a>
+        <a href="./assistance/">Driver cues</a>
+        <a href="./driver/">Your role</a>
+        <a href="./development/">Development</a>
+      </nav>
+    </div>
+  </header>
+  <main id="content">
+    <section class="panorama drive-scene" data-sky="rain" data-power="on" aria-labelledby="headline">
+      <div class="windshield" aria-hidden="true">
+      <div class="world">
+        <img class="dry" src="./assets/night.webp" width="3200" height="1600" alt="">
+        <img class="wet" src="./assets/wet.webp" width="3200" height="1600" fetchpriority="high" alt="">
+        <div class="target"><img class="lead" src="./assets/lead.webp" width="760" height="880" alt=""></div>
+        <img class="drops" src="./assets/glass.webp" width="1600" height="800" alt="">
+        <div class="mist"></div><div class="flare"></div>
+        <svg class="trace" viewBox="0 0 1600 800" fill="none">
+          <defs>
+            <linearGradient id="trace" x2="0" y2="1">
+              <stop stop-color="#ffb342" stop-opacity=".04"/><stop offset=".21" stop-color="#ffb342"/>
+              <stop offset=".78" stop-color="#ffb342"/><stop offset="1" stop-color="#ffb342" stop-opacity=".05"/>
+            </linearGradient>
+          </defs>
+          <path d="M725 484L404 668H1196L875 484Z" fill="url(#trace)" opacity=".105"/>
+          <path d="M734 478L397 666H410L735 478Z M866 478L1203 666H1190L865 478Z" fill="url(#trace)"/>
+          <path d="M734 478L401 664M866 478L1199 664" stroke="url(#trace)" stroke-width="2"/>
+        </svg>
+        <div class="target frame"><i></i><i></i><i></i><i></i></div>
+      </div>
+      <div class="cabin"><img src="./assets/wheel.svg" alt="" width="2300" height="430"><span class="digits">72<small>km/h</small></span></div>
+    </div>
+    <div class="hud">
+      <span class="gap-cue"><button type="button" data-adjust="-4" aria-label="Decrease following distance by four meters" hidden>−</button><b class="separation">28 m</b><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 14V9L5 8L7 4H17L19 8L21 9V14ZM6 11H8M16 11H18M5 17H19M7 21H17"/></svg><strong class="time">1.4 s</strong><button type="button" data-adjust="4" aria-label="Increase following distance by four meters" hidden>+</button></span>
+      <span class="lost"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9V4H8M16 4H21V9M21 15V20H16M8 20H3V15M2 2L22 22"/></svg>View obscured</span>
+
+    </div>
+      <div class="wrap hero">
+        <h1 id="headline">Driver assistance, retrofitted</h1>
+        <p>We’re developing an add-on for the car you already drive. It would show lane edges and the gap ahead. You stay in control.</p>
+      </div>
+      <div class="mirror" aria-hidden="true"><img alt="" src="./assets/mirror.webp" width="1200" height="300"></div>
+      <div class="wrap dash">
+        <div class="left-panel">
+          <div class="panel-line"><span class="example"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9V4H8M16 4H21V9M21 15V20H16M8 20H3V15M12 9A3 3 0 1 0 12 15A3 3 0 1 0 12 9"/></svg>Example drive</span></div>
+          <div class="switch weather" role="group" aria-label="Driving conditions" hidden><button type="button" data-weather="clear" aria-pressed="false"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 16A9 9 0 0 1 8 4A9 9 0 1 0 20 16Z"/></svg>Clear</button><button type="button" data-weather="rain" aria-pressed="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 14A4 4 0 0 1 6 6A6 6 0 0 1 17 8A3 3 0 0 1 18 14M7 18L6 20M12 16L10 21M16 18L15 20"/></svg>Rain</button><button type="button" data-weather="fog" aria-pressed="false"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 6H16M20 6H22M2 12H6M10 12H22M2 18H15M19 18H22"/></svg>Fog</button></div>
+        </div>
+        <div class="right-panel">
+          <div class="power-line"><span>Assistance</span><div class="switch assist" role="group" aria-label="Assistance" hidden><button type="button" data-assist="off" aria-pressed="false">Off</button><button type="button" data-assist="on" aria-pressed="true">On</button></div></div>
+          <a class="action" href="./drive/" data-drive>Open Drive view <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12H22M15 5L22 12L15 19"/></svg></a>
+        </div>
+      </div>
+      <p class="sr-only" id="drive-description" aria-live="polite">Example night drive in rain at 72 km/h. Amber lines mark the lane. The car ahead is 28 meters away, a time gap of 1.4 seconds.</p>
+    </section>
+    <section class="install">
+      <div class="wrap fit-grid">
+        <figure class="fitting" data-fit="added">
+        <div class="drawing">
+          <img src="./assets/profile.svg" width="960" height="400" alt="Side view of an ordinary sedan.">
+          <svg viewBox="0 0 960 400" fill="none" aria-hidden="true" class="fov">
+            <defs><linearGradient id="cone"><stop stop-color="#ffb342" stop-opacity=".45"/><stop offset="1" stop-color="#ffb342" stop-opacity="0"/></linearGradient></defs>
+            <path d="M554 156L960 106V265Z" fill="url(#cone)"/>
+            <path d="M554 156L960 106M554 156L960 265" stroke="url(#cone)" stroke-width="2"/>
+            <path d="M554 156L956 178" stroke="#ffb342" opacity=".55" stroke-dasharray="3 6"/>
+          </svg>
+          <svg viewBox="0 0 960 400" fill="none" aria-hidden="true" class="target-site">
+            <circle cx="554" cy="156" r="19" stroke="#ffb342" stroke-width="2"/>
+            <circle cx="554" cy="156" r="5" fill="#ffb342"/>
+            <path d="M551 134L487 30H343" stroke="#ffb342" stroke-width="1.8"/>
+            <path d="M348 23V37M355 23V37M362 23V37" stroke="#ffb342" stroke-width="2"/>
+          </svg>
+          <img class="unit" src="./assets/camera.svg" width="460" height="282" alt="Example of a camera that could sit inside the windshield near the mirror.">
+        </div>
+        <figcaption><span class="example"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9V4H8M16 4H21V9M21 15V20H16M8 20H3V15M12 9A3 3 0 1 0 12 15A3 3 0 1 0 12 9"/></svg>Example placement</span><div class="switch fit" role="group" aria-label="Compare a possible retrofit" hidden><button type="button" data-fit="original" aria-pressed="false">Original car</button><button type="button" data-fit="added" aria-pressed="true">With add-on</button></div></figcaption>
+      </figure>
+        <div class="fit-story">
+          <h2>A camera by the mirror</h2>
+          <p>One way to add these cues is a small camera inside the windshield. It would look for lane markings and the car ahead.</p>
+          <p>Your steering wheel, pedals and mirrors would stay right where they are.</p>
+          <a href="retrofit/" class="more">How the add-on could fit</a>
+        </div>
+      </div>
+    </section>
+    <section class="judgment">
+      <div class="wrap">
+        <div class="rear-view">
+        <div class="mirror" aria-hidden="true"><img alt="" src="./assets/mirror.webp" width="1200" height="300"></div>
+        <svg class="leader" viewBox="0 0 650 290" fill="none" aria-hidden="true">
+          <path d="M177 153V234L205 262H327" stroke="#ffb342" stroke-width="1.6"/>
+          <circle cx="177" cy="153" r="5" fill="#ffb342"/><circle cx="177" cy="153" r="13" stroke="#ffb342" stroke-width="1.5"/>
+        </svg>
+        <span>Car behind</span>
+      </div>
+        <div>
+          <h2>You decide when to move</h2>
+          <p>Look in the mirror. A car is coming up behind you. A forward camera could show your lane edges and still miss that car. Only you can decide whether to change lanes.</p>
+          <a href="driver/" class="more">See the driver’s view</a>
+        </div>
+      </div>
+    </section>
+    <aside class="status-band">
+      <div class="wrap"><div><h2><i></i>In development</h2><p>Mobilis is not available for road use.</p></div><a href="development/" class="more">What we’re exploring</a></div>
+    </aside>
+  </main>
+  <footer class="footer">
+    <div class="wrap">
+      <div class="foot-top">
+        <a class="brand" href="./" aria-label="Mobilis home"><img src="./assets/mobilis.svg" width="242" height="34" alt="Mobilis"></a>
+        <nav aria-label="Explore Mobilis">
+        <a href="./" aria-current="page">Overview</a>
+        <a href="./drive/">Drive view</a>
+        <a href="./retrofit/">The retrofit</a>
+        </nav>
+        <nav aria-label="Assistance examples">
+        <a href="./assistance/following-gap/">Following gap</a>
+        <a href="./assistance/lane-position/">Lane position</a>
+        <a href="./assistance/limited-view/">Limited view</a>
+        </nav>
+        <nav aria-label="About Mobilis">
+        <a href="./assistance/">Driver cues</a>
+        <a href="./driver/">Your role</a>
+        <a href="./development/">Development</a>
+        </nav>
+        <a class="top" href="#top">Back to top <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22V2M5 9L12 2L19 9"/></svg></a>
+      </div>
+      <div class="foot-base">
+        <span>Mobilis</span>
+        <a href="https://markovchainsgroup.com/">A Markov Chains company</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

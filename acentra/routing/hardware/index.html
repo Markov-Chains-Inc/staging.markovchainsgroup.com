@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Compare hardware options — Acentra</title>
+  <meta name="description" content="Compare four example destinations for AI workloads. Inspect software compatibility, location and working memory on each machine.">
+  <link rel="canonical" href="https://markovchainsgroup.com/acentra/routing/hardware/">
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500..800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/site.css">
+  <script src="../../assets/site.js" defer></script>
+</head>
+<body class="hardware">
+<a class="skip" href="#content">Skip to content</a>
+<header id="top" class="wrap">
+  <a href="../../" class="brand" aria-label="Acentra home"><svg viewBox="0 0 60 50" width="48" height="40" aria-hidden="true" fill="currentColor"><path d="M0 48 23.4 5.3Q25.8 1 30 1t6.6 4.3L60 48H46.6L30 16.9 13.4 48ZM20 48l10-19 10 19Z"/></svg>Acentra</a>
+  <button type="button" class="menu" aria-expanded="false" aria-controls="navigation" hidden><span>Menu</span><span aria-hidden="true"></span></button>
+  <nav id="navigation" aria-label="Main">
+    <a href="../../">Overview</a> <a href="../../routing/" aria-current="true">How routing works</a> <a href="../../simulator/">Route simulator</a> <a href="../../about/">About</a>
+  </nav>
+</header>
+<main id="content">
+<nav class="crumb wrap" aria-label="Breadcrumb"><a href="../"><svg width="22" height="22" class="icon i-back" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7-7-7 7 7 7"/></svg>How routing works</a><span>Hardware options</span></nav>
+<div class="wrap inner"><h1>Compare hardware</h1><p class="lead">Acentra would check each machine against the job. Start with its location, the software it runs and the memory it can offer.</p></div>
+  <div class="wrap machines">
+    <div class="choices" role="group" aria-label="Destination" hidden><button type="button" data-choice="0" aria-pressed="true">Cloud GPU</button><button type="button" data-choice="1" aria-pressed="false">AI accelerator</button><button type="button" data-choice="2" aria-pressed="false">On-site GPU</button><button type="button" data-choice="3" aria-pressed="false">CPU cluster</button></div>
+    <section class="equipment blue" id="machine-blue">
+      <figure class="drawing"><div class="instrument"><span>Example hardware</span><span>Off site</span></div>
+        <img src="../../assets/cloud.svg" width="380" height="290" alt="" class="machine ">
+        <figcaption><span class="gauge" style="--count:24"></span><strong>48 GB</strong> free</figcaption>
+      </figure>
+      <div class="equipment-copy"><h2>A GPU in the cloud</h2>
+        <p>A graphics processor can run many calculations in parallel. Training can use that parallelism to update a model’s weights.</p>
+        <h3>Before using this route</h3><p>Check that the provider has the right drivers and can load the model. Allow time for the training data to reach the machine.</p>
+      </div>
+    </section><section class="equipment red" id="machine-red">
+      <figure class="drawing"><div class="instrument"><span>Example hardware</span><span>Off site</span></div>
+        <img src="../../assets/accelerator.svg" width="380" height="290" alt="" class="machine ">
+        <figcaption><span class="gauge" style="--count:12"></span><strong>24 GB</strong> free</figcaption>
+      </figure>
+      <div class="equipment-copy"><h2>An AI accelerator</h2>
+        <p>A chip designed for specific AI operations can run a compatible model. This example uses an accelerator at a second cloud provider.</p>
+        <h3>Before using this route</h3><p>Verify that the compiler supports each operation and data type. One unsupported step can rule out the whole route.</p>
+      </div>
+    </section><section class="equipment green" id="machine-green">
+      <figure class="drawing"><div class="instrument"><span>Example hardware</span><span>On site</span></div>
+        <img src="../../assets/gpu.svg" width="380" height="290" alt="" class="machine ">
+        <figcaption><span class="gauge" style="--count:20"></span><strong>40 GB</strong> free</figcaption>
+      </figure>
+      <div class="equipment-copy"><h2>A GPU on site</h2>
+        <p>This GPU sits inside the team’s own environment. It can take a training run if the cloud GPU goes offline and enough memory is free.</p>
+        <h3>Before using this route</h3><p>Check where the model reads and writes data. A local GPU can still send logs or temporary files outside the site.</p>
+      </div>
+    </section><section class="equipment yellow" id="machine-yellow">
+      <figure class="drawing"><div class="instrument"><span>Example hardware</span><span>On site</span></div>
+        <img src="../../assets/cluster.svg" width="380" height="290" alt="" class="machine ">
+        <figcaption><span class="gauge" style="--count:8"></span><strong>16 GB</strong> free</figcaption>
+      </figure>
+      <div class="equipment-copy"><h2>A CPU cluster</h2>
+        <p>General-purpose processors can divide a large batch of independent records. This example reserves memory on a single worker.</p>
+        <h3>Before using this route</h3><p>Check that records can be scored separately. Memory on different machines cannot simply be added together for one job.</p>
+      </div>
+    </section>
+  </div>
+  <section class="wrap compatibility">
+    <h2>Which jobs would fit?</h2>
+    <p>Each example job gets the machine to itself. A route needs both a compatible build and enough memory on one worker.</p>
+    <div class="tablebox">
+      <table>
+        <thead><tr><th scope="col">Example job</th><th scope="col" class="blue"><span>Cloud GPU</span></th><th scope="col" class="red"><span>AI accelerator</span></th><th scope="col" class="green"><span>On-site GPU</span></th><th scope="col" class="yellow"><span>CPU cluster</span></th></tr></thead>
+        <tbody><tr><th scope="row">Training <span>32 GB</span></th><td class="blue"><span class="mobile-name">Cloud GPU</span><span class="fit"><svg width="22" height="22" class="icon i-check" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"/></svg>Fits</span></td><td class="red"><span class="mobile-name">AI accelerator</span><span class="fit">No build</span></td><td class="green"><span class="mobile-name">On-site GPU</span><span class="fit"><svg width="22" height="22" class="icon i-check" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"/></svg>Fits</span></td><td class="yellow"><span class="mobile-name">CPU cluster</span><span class="fit">No build</span></td></tr><tr><th scope="row">Inference <span>6 GB</span></th><td class="blue"><span class="mobile-name">Cloud GPU</span><span class="fit"><svg width="22" height="22" class="icon i-check" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"/></svg>Fits</span></td><td class="red"><span class="mobile-name">AI accelerator</span><span class="fit"><svg width="22" height="22" class="icon i-check" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"/></svg>Fits</span></td><td class="green"><span class="mobile-name">On-site GPU</span><span class="fit"><svg width="22" height="22" class="icon i-check" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"/></svg>Fits</span></td><td class="yellow"><span class="mobile-name">CPU cluster</span><span class="fit"><svg width="22" height="22" class="icon i-check" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"/></svg>Fits</span></td></tr><tr><th scope="row">Fine-tuning <span>8 GB</span></th><td class="blue"><span class="mobile-name">Cloud GPU</span><span class="fit"><svg width="22" height="22" class="icon i-check" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"/></svg>Fits</span></td><td class="red"><span class="mobile-name">AI accelerator</span><span class="fit"><svg width="22" height="22" class="icon i-check" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"/></svg>Fits</span></td><td class="green"><span class="mobile-name">On-site GPU</span><span class="fit"><svg width="22" height="22" class="icon i-check" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"/></svg>Fits</span></td><td class="yellow"><span class="mobile-name">CPU cluster</span><span class="fit">No build</span></td></tr><tr><th scope="row">Batch scoring <span>12 GB</span></th><td class="blue"><span class="mobile-name">Cloud GPU</span><span class="fit"><svg width="22" height="22" class="icon i-check" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"/></svg>Fits</span></td><td class="red"><span class="mobile-name">AI accelerator</span><span class="fit">No build</span></td><td class="green"><span class="mobile-name">On-site GPU</span><span class="fit"><svg width="22" height="22" class="icon i-check" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"/></svg>Fits</span></td><td class="yellow"><span class="mobile-name">CPU cluster</span><span class="fit"><svg width="22" height="22" class="icon i-check" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"/></svg>Fits</span></td></tr></tbody>
+      </table>
+    </div>
+    <p>Run the same jobs together in the <a href="../../simulator/">route simulator</a> to see how they compete for space.</p>
+  </section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="footer-nav">
+      <a href="../../" class="brand" aria-label="Acentra home"><svg viewBox="0 0 60 50" width="48" height="40" aria-hidden="true" fill="currentColor"><path d="M0 48 23.4 5.3Q25.8 1 30 1t6.6 4.3L60 48H46.6L30 16.9 13.4 48ZM20 48l10-19 10 19Z"/></svg>Acentra</a>
+      <nav aria-label="Footer"><a href="../../">Overview</a> <a href="../../simulator/">Route simulator</a> <a href="../../about/">About</a></nav>
+      <nav aria-label="Routing"><a href="../../routing/">How routing works</a> <a href="../../routing/workloads/">Job requirements</a> <a href="../../routing/hardware/" aria-current="page">Hardware options</a> <a href="../../routing/placement/">Provider outages</a></nav>
+      <a class="top" href="#top">Back to top <svg width="22" height="22" class="icon i-up" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V3m-8 8 8-8 8 8"/></svg></a>
+    </div>
+    <div class="base"><a href="https://markovchainsgroup.com/">A Markov Chains company</a><span aria-hidden="true"></span></div>
+  </div>
+</footer>
+</body>
+</html>

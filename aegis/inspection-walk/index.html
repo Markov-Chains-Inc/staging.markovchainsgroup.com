@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en" id="top">
+<head>
+  <meta charset="utf-8"><meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inspection walk — Aegis</title>
+  <meta name="description" content="Inspect a fictional project log. Collect findings, set a repair order and check which access paths close with each change.">
+  <link rel="canonical" href="https://markovchainsgroup.com/aegis/inspection-walk/">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="stylesheet" href="../assets/site.css">
+  <script src="../assets/site.js" defer></script>
+</head>
+<body class="inspection-walk">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head"><div class="wrap mast">
+  <a href="../" class="brand" aria-label="Aegis home"><img width="42" height="39" src="../assets/mark.svg" alt="">Aegis</a>
+  <button class="menu-toggle" type="button" hidden aria-expanded="false" aria-controls="nav">Menu <i></i></button>
+  <nav aria-label="Main" id="nav">
+    <a href="../">Overview</a>
+    <div class="subnav"><a href="../inspection-areas/">Inspection areas</a><button type="button" hidden class="sub-toggle" aria-expanded="false" aria-controls="area-menu" aria-label="Inspection area links"><svg width="14" height="8" viewBox="0 0 14 8" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M1 1l6 6 6-6"/></svg></button>
+      <div class="area-menu" id="area-menu" hidden><a href="../inspection-areas/software/">Software</a><a href="../inspection-areas/networks/">Networks</a><a href="../inspection-areas/data-access/">Data access</a></div>
+    </div>
+    <a href="../method/">Method</a><a href="../example-report/">Example report</a><a href="../about/">About</a>
+    <a href="../inspection-walk/" class="btn walk-btn" aria-current="page"><svg class="icon focus" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 8V3h5m8 0h5v5m0 8v5h-5m-8 0H3v-5M6 12h12m-6 6V6"/></svg> Inspection walk</a>
+  </nav>
+</div></header>
+<main id="main">
+<span id="software" hidden></span><span id="networks" hidden></span><span id="data-access" hidden></span><div class="wrap"><div class="crumb"><a href="../">Overview</a><i>/</i>Inspection walk</div><div class="heading"><h1>Inspection walk</h1><p>Inspect three points on a project log system. Collect the findings, decide what to fix first and test your repairs.</p></div></div>
+ <section class="wrap bench" aria-label="Interactive inspection">
+  <div class="station" id="station">
+   <div class="figline"><span>Example system</span><button type="button" id="restart" hidden><svg class="icon reset" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 4v6h6M3.5 10a8.5 8.5 0 1 1 1.5 7"/></svg> Restart</button></div>
+   <div class="board"><div class="plan mini">
+ <svg class="ink map" viewBox="0 0 1000 600" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Example system plan. Three access paths connect a project log, the private network and a shared export." stroke-linecap="round" stroke-linejoin="round"><use href="../assets/parts.svg#survey" transform="translate(0 0) scale(1)"/><g data-wire="0"><g class="route full" fill="none"><path d="M480 419 414 452 353 421.5" stroke="#111719" stroke-width="8"/><path class="signal" d="M480 419 414 452 353 421.5" stroke="#34ed88" stroke-width="6"/></g><g class="route cut" fill="none"><path d="M480 419 414 452" stroke="#111719" stroke-width="8"/><path class="signal" d="M480 419 414 452" stroke="#34ed88" stroke-width="6"/></g><g transform="translate(414 452)"><g class="stopper"><circle r="13" stroke="white" stroke-width="2" fill="#111516"/><path d="M-5 -5L5 5M5 -5L-5 5" stroke="#34ed88" stroke-width="2.5"/></g></g><path class="leader" d="M318 222V138L232 91" fill="none" stroke="#111516" stroke-width="1.6"/><g transform="translate(318 222)"><g class="pin"><circle r="16" fill="white" stroke="#101618" stroke-width="1.4"/><circle r="11" fill="#34ed88" stroke="#111516" stroke-width="1.6"/><circle r="4" fill="#111516"/></g></g></g><g data-wire="1"><g class="route full" fill="none"><path d="M594 352 660 319 587 282.5" stroke="#111719" stroke-width="8"/><path class="signal" d="M594 352 660 319 587 282.5" stroke="#34ed88" stroke-width="6"/></g><g class="route cut" fill="none"><path d="M594 352 660 319" stroke="#111719" stroke-width="8"/><path class="signal" d="M594 352 660 319" stroke="#34ed88" stroke-width="6"/></g><g transform="translate(660 319)"><g class="stopper"><circle r="13" stroke="white" stroke-width="2" fill="#111516"/><path d="M-5 -5L5 5M5 -5L-5 5" stroke="#34ed88" stroke-width="2.5"/></g></g><path class="leader" d="M624 147L744 87H799" fill="none" stroke="#111516" stroke-width="1.6"/><g transform="translate(624 147)"><g class="pin"><circle r="16" fill="white" stroke="#101618" stroke-width="1.4"/><circle r="11" fill="#34ed88" stroke="#111516" stroke-width="1.6"/><circle r="4" fill="#111516"/></g></g></g><g data-wire="2"><g class="route full" fill="none"><path d="M594 404 673 443.5 779 390.5" stroke="#111719" stroke-width="8"/><path class="signal" d="M594 404 673 443.5 779 390.5" stroke="#34ed88" stroke-width="6"/></g><g class="route cut" fill="none"><path d="M594 404 673 443.5" stroke="#111719" stroke-width="8"/><path class="signal" d="M594 404 673 443.5" stroke="#34ed88" stroke-width="6"/></g><g transform="translate(673 443.5)"><g class="stopper"><circle r="13" stroke="white" stroke-width="2" fill="#111516"/><path d="M-5 -5L5 5M5 -5L-5 5" stroke="#34ed88" stroke-width="2.5"/></g></g><path class="leader" d="M863 346V469L827 487V515" fill="none" stroke="#111516" stroke-width="1.6"/><g transform="translate(863 346)"><g class="pin"><circle r="16" fill="white" stroke="#101618" stroke-width="1.4"/><circle r="11" fill="#34ed88" stroke="#111516" stroke-width="1.6"/><circle r="4" fill="#111516"/></g></g></g></svg>
+ <div class="scan" aria-hidden="true"></div>
+ <button hidden type="button" data-point="0" aria-pressed="true" class="point p0"><b>01</b><span>Software</span></button><button hidden type="button" data-point="1" aria-pressed="false" class="point p1"><b>02</b><span>Networks</span></button><button hidden type="button" data-point="2" aria-pressed="false" class="point p2"><b>03</b><span>Data access</span></button>
+ </div></div>
+   <div class="tally"><span id="total">3 inspection points</span><span id="closed">0 paths closed</span></div>
+  </div>
+  <div class="desk" hidden>
+   <div class="phases"><span>Inspect</span><span>Order</span><span>Repair</span></div>
+   <div id="task" tabindex="-1"></div><span class="sr" role="status" id="walk-status"></span>
+  </div>
+ </section>
+ <noscript><section class="wrap fallback"><h2>Example repair order</h2>
+ <ol><li>Stop readers from changing decisions. Check that editors can still save updates.</li>
+ <li>Remove the former reviewer’s shared file permission. Check that the project team can open the export.</li>
+ <li>Close the guest connection to the private service. Keep staff connected.</li></ol>
+ <p>Turn on JavaScript to try a different order or follow the findings in the <a class="small-link" href="../example-report/">example report</a>.</p></section></noscript>
+ <section class="walk-notes wrap">
+  <div><h2>What comes first?</h2><p>In this example, people act on decisions in the log. A false approval could start work immediately. An old file permission exposes information. A guest connection alone tells us less about what a visitor can see.</p></div>
+  <div class="walk-links"><a href="../inspection-areas/software/"><b>01</b> Software <svg class="icon arrow" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a><a href="../inspection-areas/networks/"><b>02</b> Networks <svg class="icon arrow" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a><a href="../inspection-areas/data-access/"><b>03</b> Data access <svg class="icon arrow" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a></div>
+ </section>
+</main>
+<footer><div class="wrap">
+  <div class="foot-grid"><div><a href="../" class="brand" aria-label="Aegis home"><img width="42" height="39" src="../assets/mark.svg" alt="">Aegis</a><p>Defensive cybersecurity</p></div>
+    <nav aria-label="Aegis"><a href="../">Overview</a><a href="../inspection-walk/" aria-current="page">Inspection walk</a><a href="../example-report/">Example report</a><a href="../method/">Method</a><a href="../about/">About</a></nav>
+    <nav aria-label="Inspection areas"><a href="../inspection-areas/">Inspection areas</a><a href="../inspection-areas/software/">Software</a><a href="../inspection-areas/networks/">Networks</a><a href="../inspection-areas/data-access/">Data access</a></nav>
+    <a class="back" href="#top">Back to top <svg class="icon arrow" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a>
+  </div>
+  <div class="foot-end"><a href="https://markovchainsgroup.com/">A Markov Chains company <svg class="icon arrow" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a></div>
+</div></footer>
+</body>
+</html>

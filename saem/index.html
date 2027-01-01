@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Saem — An AI tutor that listens to learners</title>
+  <meta name="description" content="Saem is an AI tutor in development. Try a scripted pizza lesson and see how a learner’s answer changes the explanation.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="canonical" href="https://markovchainsgroup.com/saem/">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/site.js" defer></script>
+</head>
+<body class="home">
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="mast">
+    <a class="brand" href="./" aria-label="Saem home"><img src="assets/saem.svg" alt="Saem" width="150" height="43"></a>
+    <button class="menu" aria-controls="primary" aria-expanded="false" hidden><span></span>Menu</button>
+    <nav aria-label="Main" id="primary"><div><a href="./" aria-current="page">Home</a><a href="how-it-works/">How it works</a></div><div><a href="examples/">Example lessons</a><a href="families/">For families</a></div></nav>
+  </header>
+  <main id="main">
+    <section class="picnic">
+      <div class="garden" aria-hidden="true"></div>
+      <div class="welcome">
+        <h1>A tutor who <span class="marked">listens<svg viewBox="0 0 300 20" preserveAspectRatio="none" aria-hidden="true"><path d="M4 13Q91-6 292 10Q300 11 295 15Q142 9 7 20Q0 20 4 13" fill="#ffe14d"/></svg></span><svg class="rays" viewBox="0 0 60 63" aria-hidden="true"><path d="M8 8L26 25M41 6L42 18M5 40L21 44" stroke="currentColor" stroke-width="7" stroke-linecap="round"/></svg></h1>
+        <p>We’re building an AI tutor that uses each learner’s answer to find a clearer way to explain.</p>
+      </div>
+      <div class="exchange" aria-label="Scripted example lesson">
+        <div class="prompt">
+          <p class="scripted"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5Q6 3 12 6Q17 3 22 5V19Q17 17 12 20Q6 17 2 19ZM12 6V20"/></svg> Scripted example</p>
+          <h2>Which slice is bigger?</h2>
+        </div>
+        <div class="dialogue" aria-live="polite" aria-atomic="true">
+          <p class="bubble pupil"><span class="sr">Learner</span><span>I think a quarter. Four is bigger than two!</span></p>
+          <p class="bubble tutor"><span class="sr">Saem</span><span>Four counts the pieces. More slices, less pizza in each!</span></p>
+        </div>
+        <img class="child" src="assets/learner.svg" alt="">
+        <div class="host"><svg class="stars" viewBox="0 0 320 250" fill="none" aria-hidden="true"><path d="M54 77Q40 33 24 44Q10 58 54 77M45 89Q10 68 9 84Q8 98 45 89M248 61C260 5 299 32 248 61M263 76Q298 50 302 66Q307 82 263 76" fill="#00c8d2"/><path d="M51 203Q49 182 70 178Q52 176 50 155Q48 174 30 178Q49 180 51 203M286 114Q288 92 301 92Q286 91 286 70Q284 91 269 92Q283 92 286 114" fill="#ffcd1e"/><circle cx="32" cy="33" r="5" fill="white"/><circle cx="288" cy="190" r="8" fill="white"/></svg><img src="assets/drop.svg" alt=""><i></i></div>
+        <div class="pair"><label class="pie" for="try-half">
+   <span class="toppings">
+    <img src="assets/pizza.svg" alt="">
+    <svg viewBox="-110 -110 220 220" aria-hidden="true">
+      <path class="fade" d="M0 0L0.00 110.00A110 110 0 1 1 0 -110Z"/>
+      <path class="cut-shadow" d="M0 0L0.00 -110.00M0 0L0.00 110.00"/><path class="cuts" d="M0 0L0.00 -110.00M0 0L0.00 110.00"/>
+    </svg>
+   </span>
+   <span class="portion">1/2</span>
+  </label><label class="pie" for="try-quarter">
+   <span class="toppings">
+    <img src="assets/pizza.svg" alt="">
+    <svg viewBox="-110 -110 220 220" aria-hidden="true">
+      <path class="fade" d="M0 0L110.00 -0.00A110 110 0 1 1 0 -110Z"/>
+      <path class="cut-shadow" d="M0 0L0.00 -110.00M0 0L110.00 -0.00M0 0L0.00 110.00M0 0L-110.00 0.00"/><path class="cuts" d="M0 0L0.00 -110.00M0 0L110.00 -0.00M0 0L0.00 110.00M0 0L-110.00 0.00"/>
+    </svg>
+   </span>
+   <span class="portion">1/4</span>
+  </label></div>
+        <div class="reply">
+          <div class="choose" hidden>Try a reply<svg viewBox="0 0 50 25" aria-hidden="true"><path d="M2 5Q26-2 41 18M29 17L43 21L46 6" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.7"/></svg></div>
+          <div class="answers" role="group" aria-label="Choose a reply" hidden><button id="try-half" aria-label="One half" aria-pressed="false">One half</button><button id="try-quarter" aria-label="One quarter" aria-pressed="true">One quarter</button><button aria-pressed="false">I’m not sure</button></div>
+          <a class="action" href="examples/fractions/#quarter">Continue the lesson <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12H20M13 5L20 12L13 19"/></svg></a>
+        </div>
+        <img class="drink" src="assets/lemonade.svg" alt=""><img class="pencil" src="assets/pencil.svg" alt="">
+      </div>
+    </section>
+    <section class="another wrap">
+      <div class="why">
+        <h2>Let’s try it with <span class="marked">paper<svg viewBox="0 0 300 20" preserveAspectRatio="none" aria-hidden="true"><path d="M4 13Q91-6 292 10Q300 11 295 15Q142 9 7 20Q0 20 4 13" fill="#ffe14d"/></svg></span>.</h2>
+        <p>“Four is bigger than two” makes sense when you’re counting. For fractions, Saem could draw two strips of the same length.</p>
+        <p>Fold one in half and the other into quarters. How many quarters fit under one half?</p>
+        <a class="inline" href="how-it-works/">How Saem would teach</a>
+      </div>
+      <div class="desk">
+        <div class="notebook">
+          <div class="rings"></div>
+          <div class="note-title"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5Q6 3 12 6Q17 3 22 5V19Q17 17 12 20Q6 17 2 19ZM12 6V20"/></svg> Example · Paper folds</div>
+          <div class="strips" role="img" aria-label="Two equal strips of paper. One half is the same length as two quarters.">
+    <div class="halves"><span>1/2</span><span>1/2</span></div>
+    <div class="quarters"><span>1/4</span><span>1/4</span><span>1/4</span><span>1/4</span></div>
+  </div>
+          <p aria-live="polite">Two quarters fit exactly under one half.</p>
+          <button class="outline align" aria-pressed="false" hidden>Compare the folds</button>
+        </div>
+        <img class="pencil" src="assets/pencil.svg" alt="">
+      </div>
+    </section>
+    <section class="understood">
+      <div class="wrap">
+        <div class="retell">
+          <p class="bubble pupil">Oh! Two quarters make a half. So one quarter is smaller!</p>
+          <img class="aha" src="assets/learner.svg#aha" alt=""><svg class="rays" viewBox="0 0 60 63" aria-hidden="true"><path d="M8 8L26 25M41 6L42 18M5 40L21 44" stroke="currentColor" stroke-width="7" stroke-linecap="round"/></svg>
+        </div>
+        <div>
+          <h2>Now it’s your turn to explain.</h2>
+          <p>Could you show someone why a third is bigger than a sixth? Try a new pair of pizzas or pick a different question.</p>
+          <div class="topics"><a href="examples/fractions/#thirds"><img src="assets/slice.svg" alt=""> Compare new slices</a><a href="examples/sky/"><img src="assets/weather.svg" alt=""> Why is the sky blue?</a><a href="examples/clues/"><img src="assets/boots.svg" alt=""> Did it rain?</a></div>
+        </div>
+      </div>
+    </section>
+    <aside class="stage wrap">
+      <p><strong>Saem is in development.</strong> These example lessons use scripted replies.</p>
+      <a class="inline" href="families/">For families</a>
+    </aside>
+  </main>
+  <footer>
+    <div class="wrap">
+      <div class="foot-top">
+        <a class="brand" href="./" aria-label="Saem home"><img src="assets/saem.svg" alt="Saem" width="150" height="43"></a>
+        <nav aria-label="Footer"><a href="./" aria-current="page">Home</a><a href="how-it-works/">How it works</a><a href="examples/">Example lessons</a><a href="families/">For families</a></nav>
+      </div>
+      <div class="foot-base">
+        <p><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10V7A5 5 0 0 1 17 7V10M5 10H19V21H5ZM12 14V17"/></svg> We collect no data from children.</p>
+        <a href="https://markovchainsgroup.com/">A Markov Chains company</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

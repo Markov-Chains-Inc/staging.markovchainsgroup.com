@@ -1,0 +1,67 @@
+<?xml version="1.0"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-12 0 307 286" fill="none" stroke="#161614" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M-10.08 173.98 197.6 266.02 282.3 211.02 74.62 118.98Z" fill="#171715"/>
+  <path d="M-10.08 169.98 197.6 262.02 282.3 207.02 74.62 114.98Z" fill="#bcbdb6"/>
+  <path d="M15 171 191 249 191 233 15 155Z" fill="#fe4716"/>
+  <path d="M191 249 257.22 206 257.22 190 191 233Z" fill="#b52708"/>
+  <path d="M15 155 191 233 257.22 190 81.22 112Z" fill="#ff764a"/>
+  <g transform="matrix(.88 .39 .77 -.5 15 155)">
+    <circle cx="27" cy="43" r="11" fill="#711502"/>
+  </g>
+  <clipPath id="hole27">
+    <g transform="matrix(.88 .39 .77 -.5 15 155)">
+      <circle cx="27" cy="43" r="11" fill="#711502"/>
+    </g>
+  </clipPath>
+  <g clip-path="url(#hole27)">
+    <g transform="matrix(.88 .39 .77 -.5 15 171)">
+      <circle cx="27" cy="43" r="11" fill="#ebebe8"/>
+    </g>
+  </g>
+  <g transform="matrix(.88 .39 .77 -.5 15 155)">
+    <circle cx="173" cy="43" r="11" fill="#711502"/>
+  </g>
+  <clipPath id="hole173">
+    <g transform="matrix(.88 .39 .77 -.5 15 155)">
+      <circle cx="173" cy="43" r="11" fill="#711502"/>
+    </g>
+  </clipPath>
+  <g clip-path="url(#hole173)">
+    <g transform="matrix(.88 .39 .77 -.5 15 171)">
+      <circle cx="173" cy="43" r="11" fill="#ebebe8"/>
+    </g>
+  </g>
+  <path d="M88.59 164.9 158.99 196.1 194.74 189.23 125.22 158.42Z" fill="#0000001c" stroke="none"/>
+  <path d="M88.59 164.9 158.99 196.1 158.99 143.1 88.59 111.9Z" fill="#fe4716"/>
+  <path d="M158.99 196.1 183.63 180.1 183.63 127.1 158.99 143.1Z" fill="#b52708"/>
+  <path d="M88.59 111.9 158.99 143.1 183.63 127.1 113.23 95.9Z" fill="#ff764a"/>
+  <g stroke-width=".95" stroke="#7f1703">
+    <path d="M15 168 191 246 257.22 203"/>
+    <path d="M15 165 191 243 257.22 200"/>
+    <path d="M15 162 191 240 257.22 197"/>
+    <path d="M15 159 191 237 257.22 194"/>
+    <path d="M15 156 191 234 257.22 191"/>
+    <path d="M88.59 161.9 158.99 193.1 183.63 177.1"/>
+    <path d="M88.59 157.9 158.99 189.1 183.63 173.1"/>
+    <path d="M88.59 153.9 158.99 185.1 183.63 169.1"/>
+    <path d="M88.59 149.9 158.99 181.1 183.63 165.1"/>
+    <path d="M88.59 145.9 158.99 177.1 183.63 161.1"/>
+    <path d="M88.59 141.9 158.99 173.1 183.63 157.1"/>
+    <path d="M88.59 137.9 158.99 169.1 183.63 153.1"/>
+    <path d="M88.59 133.9 158.99 165.1 183.63 149.1"/>
+    <path d="M88.59 129.9 158.99 161.1 183.63 145.1"/>
+    <path d="M88.59 125.9 158.99 157.1 183.63 141.1"/>
+    <path d="M88.59 121.9 158.99 153.1 183.63 137.1"/>
+    <path d="M88.59 117.9 158.99 149.1 183.63 133.1"/>
+    <path d="M88.59 113.9 158.99 145.1 183.63 129.1"/>
+  </g>
+  <g transform="translate(139 116)">
+    <path d="M-8 -47v-60h16v60" fill="#c7c7c1"/>
+    <path d="M-4 -107v44" stroke="#fb4413" stroke-width="6"/>
+    <path d="M-29 -32V-61l54 -6 6 7v30l-52 5Z" fill="#333330"/>
+    <path d="M-26 -59h52v27h-52Z" fill="#171715"/>
+    <path d="M-17 -32H17V-22L5 -8H-5L-17 -22Z" fill="#adada7"/>
+    <path d="M-11 -32H8V-22L2 -8H-3L-11 -22Z" fill="#ebebe8" stroke="none"/>
+    <path d="M0 -8V4L-23 -6" stroke="#ff4919" stroke-width="3"/>
+  </g>
+</svg>

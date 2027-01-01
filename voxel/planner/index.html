@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Print planner — Voxel</title>
+  <meta name="description" content="Try three example 3D prints. Change build orientation and layer height to compare layer count, support placement and the finish on a curve.">
+  <link rel="canonical" href="https://markovchainsgroup.com/voxel/planner/">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="stylesheet" href="../assets/site.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" media="print" onload="this.media='all'">
+  <script defer src="../assets/layers.js"></script>
+  <script defer src="../assets/printer.js"></script>
+  <script defer src="../assets/site.js"></script>
+</head>
+<body class="planner">
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast">
+  <div class="wrap">
+  <a class="logo" href="../" aria-label="Voxel home"><img src="../assets/voxel.svg" width="178" height="48" alt="Voxel"></a>
+  <button class="toggle" aria-expanded="false" aria-controls="navigation">Menu <span></span></button>
+  <nav id="navigation" aria-label="Main">
+    <a href="../">Overview</a>
+    <a href="../planner/" aria-current="page">Print planner</a>
+    <a href="../process/">Making a part</a>
+    <a href="../materials/">Materials</a>
+    <a href="../about/">About Voxel</a>
+  </nav>
+  </div>
+</header>
+<main id="main">
+
+
+<section class="studio wrap">
+  <div class="sheet-title">
+    <h1>Print planner</h1>
+    <p class="lead">Choose a part, set it on the bed and inspect the layers.</p>
+  </div>
+  <div class="bench">
+    <div class="settings">
+      <div class="parts"><p class="micro">Example part <span class="part-name">Helical gear</span></p><div class="switches js" role="group" aria-label="Example parts"><button aria-pressed="true"><svg viewBox="0 0 64 64" aria-hidden="true" fill="var(--paper)" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M53.00 43.08 58.78 44.71 57.33 47.67 50.70 47.78 48.90 49.24 51.66 52.25 47.01 54.22 41.51 52.36 38.34 53.01 37.03 56.26 30.95 56.49 28.69 53.37 25.36 52.96 20.47 55.21 15.29 53.60 17.13 50.42 14.92 49.11 8.32 49.49 6.02 46.67 11.25 44.63 11.00 42.92 5.22 41.29 6.67 38.33 13.30 38.22 15.10 36.76 12.34 33.75 16.99 31.78 22.49 33.64 25.66 32.99 26.97 29.74 33.05 29.51 35.31 32.63 38.64 33.04 43.53 30.79 48.71 32.40 46.87 35.58 49.08 36.89 55.68 36.51 57.98 39.33 52.75 41.37Z"/><path d="M18.37 13.01 17.04 9.76 26.97 29.74 25.66 32.99Z"/><path d="M53.08 12.56 49.84 15.46 52.75 41.37 57.98 39.33Z"/><path d="M11.58 18.55 6.69 16.30 12.34 33.75 15.10 36.76Z"/><path d="M58.97 20.37 52.94 21.76 50.70 47.78 57.33 47.67Z"/><path d="M52.94 21.76 52.42 23.45 48.90 49.24 50.70 47.78Z"/><path d="M6.00 24.64 5.03 21.63 6.67 38.33 5.22 41.29Z"/><path d="M52.42 23.45 57.31 25.70 51.66 52.25 48.90 49.24Z"/><path d="M12.60 25.02 6.00 24.64 5.22 41.29 11.00 42.92Z"/><path d="M14.16 26.54 12.60 25.02 11.00 42.92 11.25 44.63Z"/><path d="M57.31 25.70 54.56 28.41 47.01 54.22 51.66 52.25Z"/><path d="M10.92 29.44 14.16 26.54 11.25 44.63 6.02 46.67Z"/><path d="M54.56 28.41 48.05 27.77 41.51 52.36 47.01 54.22Z"/><path d="M48.05 27.77 45.63 28.99 38.34 53.01 41.51 52.36Z"/><path d="M24.08 30.72 21.02 29.95 14.92 49.11 17.13 50.42Z"/><path d="M15.25 31.59 10.92 29.44 6.02 46.67 8.32 49.49Z"/><path d="M45.63 28.99 46.96 32.24 37.03 56.26 38.34 53.01Z"/><path d="M21.02 29.95 15.25 31.59 8.32 49.49 14.92 49.11Z"/><path d="M37.03 31.19 33.64 31.47 25.36 52.96 28.69 53.37Z"/><path d="M24.87 34.02 24.08 30.72 17.13 50.42 15.29 53.60Z"/><path d="M41.54 33.63 37.03 31.19 28.69 53.37 30.95 56.49Z"/><path d="M46.96 32.24 41.54 33.63 30.95 56.49 37.03 56.26Z"/><path d="M33.64 31.47 30.89 34.49 20.47 55.21 25.36 52.96Z"/><path d="M30.89 34.49 24.87 34.02 15.29 53.60 20.47 55.21Z"/><path d="M51.40 16.98 58.00 17.36 58.97 20.37 52.94 21.76 52.42 23.45 57.31 25.70 54.56 28.41 48.05 27.77 45.63 28.99 46.96 32.24 41.54 33.63 37.03 31.19 33.64 31.47 30.89 34.49 24.87 34.02 24.08 30.72 21.02 29.95 15.25 31.59 10.92 29.44 14.16 26.54 12.60 25.02 6.00 24.64 5.03 21.63 11.06 20.24 11.58 18.55 6.69 16.30 9.44 13.59 15.95 14.23 18.37 13.01 17.04 9.76 22.46 8.37 26.97 10.81 30.36 10.53 33.11 7.51 39.13 7.98 39.92 11.28 42.98 12.05 48.75 10.41 53.08 12.56 49.84 15.46Z"/><ellipse cx="32.00" cy="21.00" rx="8.00" ry="4.00"/><ellipse cx="47.00" cy="21.00" rx="1.90" ry="0.95"/><ellipse cx="36.64" cy="28.13" rx="1.90" ry="0.95"/><ellipse cx="19.86" cy="25.41" rx="1.90" ry="0.95"/><ellipse cx="19.86" cy="16.59" rx="1.90" ry="0.95"/><ellipse cx="36.64" cy="13.87" rx="1.90" ry="0.95"/></svg><span>Gear</span></button><button aria-pressed="false"><svg viewBox="0 0 64 64" aria-hidden="true" fill="var(--paper)" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M20 12C31 29 4 33 16 51Q32 63 48 51C60 33 33 29 44 12Z"/><path fill="none" d="M20 16C34 30 8 34 19 53"/><path fill="none" d="M24 16C36 30 14 34 24 55"/><path fill="none" d="M28 16C38 30 20 34 29 56"/><path fill="none" d="M32 16C40 30 26 34 34 56"/><path fill="none" d="M36 16C42 30 32 34 39 55"/><path fill="none" d="M40 16C44 30 38 34 44 53"/><ellipse cx="32.00" cy="12.00" rx="13.00" ry="6.50"/><ellipse cx="32.00" cy="12.00" rx="9.00" ry="4.50"/></svg><span>Vessel</span></button><button aria-pressed="false"><svg viewBox="0 0 64 64" aria-hidden="true" fill="var(--paper)" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M6 39v7a26 13 0 0 0 52 0v-7"/><ellipse cx="32.00" cy="39.00" rx="26.00" ry="13.00"/><ellipse cx="53.00" cy="39.00" rx="1.50" ry="0.75"/><ellipse cx="42.50" cy="48.09" rx="1.50" ry="0.75"/><ellipse cx="21.50" cy="48.09" rx="1.50" ry="0.75"/><ellipse cx="11.00" cy="39.00" rx="1.50" ry="0.75"/><path d="M17 16v21a15 7.5 0 0 0 30 0V16"/><ellipse cx="32.00" cy="16.00" rx="15.00" ry="7.50"/><ellipse cx="32.00" cy="16.00" rx="10.00" ry="5.00"/></svg><span>Flange</span></button></div></div>
+      <div class="js"><h2>Orientation</h2>
+        <div class="flip options" role="group" aria-label="Orientation"><button aria-pressed="true">Hub up</button><button aria-pressed="false">Hub down</button></div>
+      </div>
+      <div class="js"><h2>Layer height</h2>
+        <div class="pitch options" role="group" aria-label="Layer height"><button data-mm="0.10" aria-pressed="false">0.10 mm</button><button data-mm="0.20" aria-pressed="true">0.20 mm</button><button data-mm="0.30" aria-pressed="false">0.30 mm</button></div>
+      </div>
+      <div class="readings" aria-live="polite" aria-atomic="true">
+        <p class="formula">36 mm ÷ 0.20 mm</p>
+        <p><b class="count">180</b> layers</p>
+        <p class="support-info">With the broad face down, each tooth starts on the bed. The hub grows from the top face.</p>
+      </div>
+    </div>
+    <div class="viewport">
+      <div class="work">
+        <span class="micro caption">Example <span class="part-name">Helical gear</span></span>
+        <div class="object">
+    <div class="shadow"></div>
+    <img class="fallback" src="../assets/helical-gear.webp" width="1000" height="1000" alt="Example of a vermilion helical gear in fine printed layers">
+    <canvas class="print" role="img" aria-label="Helical gear built up in layers"></canvas>
+  </div>
+        <div class="gauge js"><span>28.8 mm</span></div>
+        <span class="rib-key" aria-hidden="true">Support</span>
+    <svg class="axis" viewBox="0 0 92 86" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.4" d="M43 16v34l-30 16m30-16 31 16"/><circle cx="43" cy="50" r="3" fill="currentColor"/><path d="M40 22l3-7 3 7M19 66l-7 1 4-6m55 0 5 6-8-1" stroke="currentColor" fill="none" stroke-width="1.4"/><text x="39" y="11">Z</text><text x="77" y="76">X</text><text x="2" y="76">Y</text></svg>
+      </div>
+      <div class="transport js"><button class="play" aria-label="Play print" title="Play print"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.5 3.5 20 12 6.5 20.5Z"/><path d="M5 4h5v16H5zM14 4h5v16h-5z"/></svg></button>
+<label class="level"><input id="layers" type="range" min="0" max="180" value="144" aria-label="Print layer"></label>
+<div class="meter"><span>Layer</span> <b>144</b> / <span class="total">180</span></div></div>
+    </div>
+  </div>
+</section>
+<section class="details wrap">
+  <h2>What changes on the part?</h2>
+  <div class="inspection">
+    <div>
+      <h3>Support <span class="support-label">None</span></h3>
+      <div class="cut"><img src="../assets/helical-gear.webp" alt="A finished helical gear"></div>
+      <p class="micro">Example &nbsp;/&nbsp; <span class="view-name">finished gear</span></p>
+      <p class="advice">Try the hub against the bed. Now the wider teeth have nothing beneath them.</p>
+      <button class="text-link js" id="opposite">Compare hub down</button>
+    </div>
+    <div>
+      <h3>Surface steps <span class="roughness">0.20 mm</span></h3>
+      <div class="texture">
+        <svg viewBox="0 0 480 245" role="img" aria-label="Enlarged steps of printed filament on a sloping face beside the smooth model profile">
+        <defs><linearGradient id="bead" x2="0" y2="1"><stop stop-color="#b72200"/><stop offset=".18" stop-color="#ff6b32"/><stop offset=".4" stop-color="#ff4712"/><stop offset=".74" stop-color="#ef3804"/><stop offset="1" stop-color="#a42000"/></linearGradient></defs>
+        <g class="strands"><path d="M0 235H450L84 15H0Z" fill="#fa400e"/></g>
+        <path d="M78 12 446 233" fill="none" stroke="#151513" stroke-width="2.5" stroke-dasharray="7 6"/>
+        </svg>
+      </div>
+      <p class="micro">Example &nbsp;/&nbsp; Enlarged slope, dashed model line</p>
+      <p class="finish-text">At 0.20 mm, steps on a slope are twice as tall as at 0.10 mm. The print takes half as many layers.</p>
+      <a class="text-link" href="../process/slicing/">Inspect a curved surface</a>
+    </div>
+  </div>
+  <p class="note">The examples use equal layer heights. The support sketches show likely contact areas. Actual supports and finish depend on the slicer, <a href="../materials/">filament</a> and machine settings.</p>
+</section>
+
+</main>
+<footer class="wrap">
+  <div class="footmark"><a class="logo" href="../" aria-label="Voxel home"><img src="../assets/voxel.svg" width="178" height="48" alt="Voxel"></a>
+    <a class="markov" href="https://markovchainsgroup.com/">A Markov Chains company</a></div>
+  <nav aria-label="Footer">
+    <a href="../">Overview</a>
+    <a href="../planner/" aria-current="page">Print planner</a>
+    <a href="../process/">Making a part</a>
+    <a href="../materials/">Materials</a>
+    <a href="../about/">About Voxel</a>
+  </nav>
+</footer>
+</body>
+</html>

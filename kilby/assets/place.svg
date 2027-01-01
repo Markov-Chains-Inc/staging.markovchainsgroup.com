@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 376 215">
+<defs><pattern id="etch" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><path stroke="#103f35" stroke-width="1.3" d="M1 0V4"/></pattern>
+</defs>
+<path fill="#a7b5a0" stroke="#103f35" stroke-width="2.5" d="M142 59H240V134H142Z" />
+<path fill="url(#etch)" stroke="none" stroke-width="1" d="M142 59H240V134H142Z" />
+<path fill="#f8f3e6" stroke="#103f35" stroke-width="3.5" d="M36 36H104V100H36ZM273 118H341V182H273Z" />
+<path fill="none" stroke="#103f35" stroke-width="3" d="M46 57H67V78H92M56 86V63M284 153H305V129M316 129V157H332M286 170H332" />
+<path fill="none" stroke="#103f35" stroke-width="2.4" d="M104 68L273 157" stroke-dasharray="6 5"/>
+<circle cx="104" cy="68" r="7" fill="#f8f3e6" stroke="#d34a25" stroke-width="4"/>
+<circle cx="273" cy="157" r="7" fill="#f8f3e6" stroke="#d34a25" stroke-width="4"/>
+</svg>

@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>In development — Mobilis</title>
+  <meta name="description" content="Explore open design questions for retrofit driver assistance, from camera fit to worn lane markings. Mobilis is not available for road use.">
+  <meta name="theme-color" content="#090c10">
+  <link rel="canonical" href="https://markovchainsgroup.com/mobilis/development/">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&amp;family=Saira:wght@500;550&amp;display=swap">
+  <link rel="stylesheet" href="../assets/style.css">
+  <script defer src="../assets/main.js"></script>
+</head>
+<body id="top" class="development">
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="mast">
+    <div class="wrap header-inner">
+      <a class="brand" href="../" aria-label="Mobilis home"><img src="../assets/mobilis.svg" width="242" height="34" alt="Mobilis"></a>
+      <button class="menu" type="button" aria-expanded="false" aria-controls="navigation" hidden>Menu <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8H22M2 16H22"/></svg></button>
+      <nav id="navigation" aria-label="Primary">
+        <a href="../">Overview</a>
+        <a href="../drive/">Drive view</a>
+        <a href="../retrofit/">The retrofit</a>
+        <a href="../assistance/">Driver cues</a>
+        <a href="../driver/">Your role</a>
+        <a href="../development/" aria-current="page">Development</a>
+      </nav>
+    </div>
+  </header>
+  <main id="content">
+    <section class="wrap workbench">
+      <div class="opening"><h1>In development</h1>
+        <p>We’re exploring how to add driver assistance to existing cars. Mobilis is not available for road use.</p>
+      </div>
+      <div class="study">
+        <h2>When should a cue disappear?</h2>
+        <figure class="bend" data-phase="lost">
+        <div class="test-road tar">
+          <svg viewBox="0 0 1080 438" fill="none" aria-hidden="true">
+            <defs>
+              <linearGradient id="pavement" x2="0" y2="1"><stop stop-color="#0b1016"/><stop offset=".45" stop-color="#243041"/><stop offset="1" stop-color="#10151e"/></linearGradient>
+              <pattern id="specks" width="6" height="7" patternUnits="userSpaceOnUse"><path d="M.5 0V1M3.5 4V5" stroke="#607180" opacity=".4"/></pattern>
+              <path id="turn" d="M-24 279H395C805 279 774 97 1120 97"/>
+              <g id="worn">
+                <path d="M-4 191H380 M781 79Q906 5 1100 9" stroke="#e2e7eb" stroke-dasharray="42 29" stroke-width="8"/>
+                <path d="M416 191H468M521 188L545 186M632 154L661 145M677 141L706 126" stroke="#cfd7e7" opacity=".53" stroke-width="4" stroke-dasharray="8 7 3 2 12 4"/>
+              </g>
+            </defs>
+            <use href="#turn" stroke="#0a0f14" stroke-width="307"/>
+            <use href="#turn" stroke="url(#pavement)" stroke-width="293"/>
+            <use href="#turn" stroke="url(#specks)" stroke-width="293"/>
+            <use href="#turn" stroke="#090c10" stroke-width="268"/>
+            <use href="#turn" stroke="url(#pavement)" stroke-width="255"/>
+            <use href="#turn" stroke="url(#specks)" stroke-width="255"/>
+            <use href="#turn" stroke="#647285" stroke-opacity=".55" stroke-width="1.5" stroke-dasharray="5 7"/>
+            <path d="M-10 367H410C849 367 787 185 1120 185" stroke="#d5dce3" stroke-width="8" stroke-dasharray="43 28"/>
+            <use href="#worn"/>
+            <path class="first" d="M0 201H375M0 356H375" stroke="#ffb342" stroke-width="4"/>
+            <path class="last" d="M811 71Q927 15 1100 19M847 230Q915 173 1100 175" stroke="#ffb342" stroke-width="4"/>
+            <path d="M402 119V421M785 14V334" stroke="#bbd1eb" stroke-width="1.6" stroke-dasharray="6 9" opacity=".65"/>
+            <path class="guess" d="M574 278H1100" stroke="#ffb342" stroke-width="3" stroke-dasharray="13 13"/>
+            <g class="test-car">
+              <path d="M10 33L275 69L275 -69L10 -33Z" fill="#adcbdf" opacity=".12"/>
+              <image href="../assets/vehicle.svg" x="-47" y="-94" width="94" height="188" transform="rotate(90)"/>
+            </g>
+          </svg>
+        </div>
+        <figcaption><span class="example"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9V4H8M16 4H21V9M21 15V20H16M8 20H3V15M12 9A3 3 0 1 0 12 15A3 3 0 1 0 12 9"/></svg>Example marking loss</span><div class="switch phase" role="group" aria-label="Position along the bend" hidden><button type="button" data-phase="entry" aria-pressed="false">Approach</button><button type="button" data-phase="lost" aria-pressed="true">Worn paint</button><button type="button" data-phase="exit" aria-pressed="false">Curve</button></div></figcaption>
+        <p id="test-note" aria-live="polite">One marking fades. Extending the last reading straight ahead would miss the bend.</p>
+      </figure>
+      </div>
+    </section>
+    <section class="section lab">
+      <div class="wrap">
+        <div class="lens">
+          <img src="../assets/camera.svg" width="460" height="282" alt="Illustration of one possible forward camera design.">
+          <span class="example"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9V4H8M16 4H21V9M21 15V20H16M8 20H3V15M12 9A3 3 0 1 0 12 15A3 3 0 1 0 12 9"/></svg>Example concept</span>
+        </div>
+        <div>
+          <h2>What we’d test</h2>
+          <p>We haven’t settled on the hardware, the display or which cars could support the add-on.</p>
+          <div class="questions">
+      <details open><summary>Could the same view work across cars?<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4V20M4 12H20"/></svg></summary><p>We would compare windshields of different shapes and look at how the view changes as the <a href="../retrofit/">camera position</a> shifts.</p></details>
+      <details><summary>What could look like a lane edge?<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4V20M4 12H20"/></svg></summary><p>A repair seam might resemble a painted line. We’d compare similar scenes with and without paint to look for false cues as well as missing ones.</p></details>
+      <details><summary>Would drivers notice a lost view?<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4V20M4 12H20"/></svg></summary><p>We’d compare a quiet display with one that explicitly says the view is obscured. Could a driver tell the difference at a glance? The <a href="../drive/" data-fog>fog example</a> shows one possible message.</p></details>
+    </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="wrap">
+      <div class="foot-top">
+        <a class="brand" href="../" aria-label="Mobilis home"><img src="../assets/mobilis.svg" width="242" height="34" alt="Mobilis"></a>
+        <nav aria-label="Explore Mobilis">
+        <a href="../">Overview</a>
+        <a href="../drive/">Drive view</a>
+        <a href="../retrofit/">The retrofit</a>
+        </nav>
+        <nav aria-label="Assistance examples">
+        <a href="../assistance/following-gap/">Following gap</a>
+        <a href="../assistance/lane-position/">Lane position</a>
+        <a href="../assistance/limited-view/">Limited view</a>
+        </nav>
+        <nav aria-label="About Mobilis">
+        <a href="../assistance/">Driver cues</a>
+        <a href="../driver/">Your role</a>
+        <a href="../development/" aria-current="page">Development</a>
+        </nav>
+        <a class="top" href="#top">Back to top <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22V2M5 9L12 2L19 9"/></svg></a>
+      </div>
+      <div class="foot-base">
+        <span>Mobilis</span>
+        <a href="https://markovchainsgroup.com/">A Markov Chains company</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

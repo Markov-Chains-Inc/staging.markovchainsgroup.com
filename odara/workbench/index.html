@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dial workbench · Odara</title>
+  <meta name="description" content="Change the diameter, height, turning arc and settings of an example dial. Compare its grip, travel at the rim and clearance on the panel.">
+  <meta name="theme-color" content="#f8dce6">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="canonical" href="https://markovchainsgroup.com/odara/workbench/">
+  <link rel="stylesheet" href="../assets/site.css">
+  <script src="../assets/site.js" defer></script>
+  <script src="../assets/drawing.js" defer></script>
+  <script src="../assets/dial.js" defer></script>
+</head>
+<body class="workbench">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="mast wrap">
+    <a href="../" class="brand" aria-label="Odara home"><img src="../assets/odara.svg" width="327" height="78" alt="Odara"></a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="nav" hidden>Menu <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M1 8H23M1 16H23"/></svg></button>
+    <nav id="nav" aria-label="Main">
+      <a href="../">Home</a>
+      <a href="../workbench/" aria-current="page">Workbench</a>
+      <a href="../studies/">Studies</a>
+      <a href="../plan/">The plan</a>
+    </nav>
+  </header>
+  <main id="main">
+    <div class="bench-head wrap">
+      <h1>Workbench</h1>
+      <p>Shape the grip and turn the dial. See how far your fingers travel and how much room the panel leaves.</p>
+    </div>
+    <section class="instrument wrap" aria-label="Example dial workbench">
+      <div class="bench-bar">
+        <div class="fig"><i>Example</i> Rotary dial</div>
+        <button type="button" class="text-link" id="reset" data-js hidden>Reset example</button>
+      </div>
+      <div class="instruments">
+        <div class="shape">
+          <div class="plate">
+        <div class="drawing" role="img" aria-label="Rotary dial with a ridged grip, shown as a marker sketch and a section through the shell and shaft.">
+          <noscript><img src="../assets/section.svg" alt="" width="900" height="600"></noscript>
+        </div>
+        <div class="reveal" data-js hidden>
+          <input id="reveal" type="range" value="50" min="0" max="100" aria-label="Reveal the sketch or engineering drawing">
+          <span class="seam"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="m16 13-7 7 7 7m8-14 7 7-7 7" fill="none" stroke="currentColor" stroke-width="2"/></svg></span>
+        </div>
+      </div>
+          <p class="help" data-js hidden>Drag across the grip to reveal the section.</p>
+          <div class="tune"><div class="adjust" data-js hidden>
+          <div class="value-line"><label for="diameter">Dial diameter</label> <output for="diameter" data-read="diameter">36 mm</output></div>
+          <input type="range" id="diameter" min="24" max="44" step="1" value="36">
+        </div> <div class="adjust" data-js hidden>
+          <div class="value-line"><label for="height">Grip height</label> <output for="height" data-read="height">12 mm</output></div>
+          <input type="range" id="height" min="8" max="16" step="1" value="12">
+        </div></div>
+          <p class="reading" aria-live="polite"><strong data-read="clearance">2 mm</strong> <span data-read="clearLabel">free on each side</span></p>
+        </div>
+        <div class="spin">
+          <div class="turn">
+        <div class="wheel" role="img" aria-label="Dial with equally spaced marks and a pointer.">
+          <noscript><img src="../assets/face-36.svg" width="560" height="560" alt=""></noscript>
+        </div>
+        <div class="stepper" data-js hidden>
+          <button type="button" aria-label="Previous setting" data-step="-1">−</button>
+          <span data-read="setting">Setting 3 of 9</span>
+          <button type="button" aria-label="Next setting" data-step="1">+</button>
+        </div>
+      </div>
+          <p class="help" data-js hidden>Drag the pointer, tap a mark or use the arrow keys.</p>
+          <div class="tune"><div class="adjust" data-js hidden>
+          <div class="value-line"><label for="sweep">Turning arc</label> <output for="sweep" data-read="sweep">240°</output></div>
+          <input type="range" id="sweep" min="90" max="300" step="15" value="240">
+        </div> <div class="adjust" data-js hidden>
+          <div class="value-line"><label for="count">Settings</label> <output for="count" data-read="count">9</output></div>
+          <input type="range" id="count" min="5" max="21" step="1" value="9">
+        </div></div>
+          <p class="reading" aria-live="polite"><strong data-read="travel">9.4 mm</strong> at the rim per step <span class="degrees" data-read="angle">30°</span></p>
+        </div>
+      </div>
+      <noscript><p>This example has a 36 mm diameter, a 12 mm grip and nine settings over 240°. Each step turns the dial 30°. JavaScript enables the linked drawings and adjustments.</p></noscript>
+    </section>
+
+    <section class="paper clearance">
+      <div class="wrap spread">
+        <figure class="fit-art">
+        <div class="elevation" role="img" aria-label="Front view of the grip between two fixed edges.">
+          <noscript><img src="../assets/elevation.svg" width="780" height="428" alt=""></noscript>
+        </div>
+        <figcaption>Example · Front view of the panel</figcaption>
+      </figure>
+        <div class="story">
+          <h2>Check the <em>fit</em></h2>
+          <p>The panel has a 40 mm opening. Its edges stand 9 mm high, and the grip starts 1 mm above the panel.</p>
+          <p data-read="result">The 36 mm dial leaves 2 mm on each side.</p>
+          <div class="adjust" data-js hidden>
+          <div class="value-line"><label for="width">Dial diameter</label> <output for="width" data-read="width">36 mm</output></div>
+          <input type="range" id="width" min="24" max="44" step="1" value="36">
+        </div>
+          <p class="rise" data-read="rise">The grip stands 4 mm above the edges.</p>
+          <p class="help">A gap on paper still needs a physical check. Variation in the parts or a shaft that sits off centre can make a tight grip rub.</p>
+        </div>
+      </div>
+    </section>
+    <section class="dark comparison">
+      <div class="wrap">
+        <h2>Compare <em>versions</em></h2>
+        <div class="compare-layout">
+          <div class="versions">
+            <p class="help" data-js hidden>Keep a version, then adjust the drawing above. Both sets of measurements stay here for comparison.</p>
+            <table>
+              <caption>Example · Rotary dial</caption>
+              <thead><tr><td></td><th scope="col">Kept</th><th scope="col">Current</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Diameter</th><td data-kept="diameter">36 mm</td><td data-read="diameter">36 mm</td></tr>
+                <tr><th scope="row">Height</th><td data-kept="height">12 mm</td><td data-read="height">12 mm</td></tr>
+                <tr><th scope="row">Side gap</th><td data-kept="gap">2 mm</td><td data-read="gap">2 mm</td></tr>
+                <tr><th scope="row">Settings</th><td data-kept="count">9</td><td data-read="count">9</td></tr>
+                <tr><th scope="row">Turning arc</th><td data-kept="sweep">240°</td><td data-read="sweep">240°</td></tr>
+                <tr><th scope="row">Step angle</th><td data-kept="angle">30°</td><td data-read="angle">30°</td></tr>
+                <tr><th scope="row">Rim travel</th><td data-kept="travel">9.4 mm</td><td data-read="travel">9.4 mm</td></tr>
+              </tbody>
+            </table>
+            <div class="pair" data-js hidden><button id="keep">Keep current</button><button id="restore">Restore kept</button></div>
+            <p class="help" id="feedback" role="status"></p>
+          </div>
+          <div class="story">
+            <h3>Keep the step, slim the grip</h3>
+            <p>Try a narrower dial with a wider arc. Can you keep the same travel at the rim and gain space on the panel?</p>
+            <p data-read="math">Nine settings leave eight gaps. Divide 240° by eight for the angle of one step. The rim travels that fraction of a full circle.</p>
+            <p class="help">Both end stops count as settings. A negative gap means overlap. The example assumes equal steps and a centred shaft.</p>
+            <a href="../studies/dial/" class="text-link">Study the pointer and its stops</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <div class="endmark"><a href="../" class="brand" aria-label="Odara home"><img src="../assets/odara.svg" width="327" height="78" alt="Odara"></a>
+      <a class="group-link" href="https://markovchainsgroup.com/">A Markov Chains company</a>
+    </div>
+    <nav aria-label="Footer">
+      <a href="../">Home</a>
+      <a href="../workbench/" aria-current="page">Workbench</a>
+      <a href="../studies/">Studies</a>
+      <a href="../plan/">The plan</a>
+    </nav>
+  </footer>
+</body>
+</html>

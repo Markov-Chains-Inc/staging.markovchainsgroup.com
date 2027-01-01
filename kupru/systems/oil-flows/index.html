@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Oil flows and storage balances | Kupru</title>
+  <meta name="description" content="Follow an illustrative oil inventory through a storage tank. Compare the balance with the physical reading and check the effect of a late record.">
+  <meta name="theme-color" content="#10100f">
+  <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chivo:wght@400;500&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Newsreader:opsz,wght@60,400&amp;display=swap">
+  <link rel="stylesheet" href="../../assets/site.css">
+  <script src="../../assets/main.js" defer></script>
+  <script src="../../assets/examples.js" defer></script>
+<link rel="canonical" href="https://markovchainsgroup.com/kupru/systems/oil-flows/">
+</head>
+<body id="top" class="inner">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="mast">
+    <a class="brand" href="../../" aria-label="Kupru home"><img src="../../assets/kupru.svg" width="144" height="36" alt="Kupru"></a>
+    <button type="button" class="toggle" aria-expanded="false" aria-controls="nav"><span>Menu</span><i aria-hidden="true"></i></button>
+    <nav id="nav" aria-label="Main"><a href="../../">Overview</a><a href="../../systems/" aria-current="true">Data systems</a><a href="../../log-explorer/">Log explorer</a><a href="../../company/">Company</a></nav>
+  </header>
+  <main id="main"><nav class="trail shell" aria-label="Breadcrumb"><a href="../../">Surface</a><span aria-hidden="true">/</span><a href="../../systems/">Data systems</a><span aria-hidden="true">/</span><span aria-current="page">Oil flows</span></nav>
+
+    <div class="lead shell flow-lead">
+      <h1>Oil flows</h1>
+      <p>How much oil crossed a storage boundary? We plan to compare movement records with tank readings and make any difference visible.</p>
+    </div>
+    <section class="balance shell" aria-labelledby="balance-title">
+      <div class="balance-head"><h2 id="balance-title">A day in storage</h2><span class="example">Example / Cubic metres</span></div>
+      <div class="movement">
+        <dl><div><dt>Opening stock</dt><dd>600 m³</dd></div><div><dt>Received</dt><dd>400 m³</dd></div></dl>
+        <svg class="sankey" viewBox="0 0 720 332" preserveAspectRatio="none" fill="none" aria-hidden="true"><g stroke="#7b7366" stroke-width=".6" opacity=".42"><path d="M0 0v330M60 0v330M120 0v330M180 0v330M240 0v330M300 0v330M360 0v330M420 0v330M480 0v330M540 0v330M600 0v330M660 0v330M720 0v330M0 0h720M0 30h720M0 60h720M0 90h720M0 120h720M0 150h720M0 180h720M0 210h720M0 240h720M0 270h720M0 300h720M0 330h720"/></g><path d="M0 23.0 C180 23.0 220 53.0 360 53.0 S530 15.0 720 15.0" stroke="#edad7b" stroke-width="1.8" opacity="0.75"/><path d="M0 28.6 C180 28.6 220 58.6 360 58.6 S530 20.6 720 20.6" stroke="#edad7b" stroke-width="1.8" opacity="0.94"/><path d="M0 34.2 C180 34.2 220 64.2 360 64.2 S530 26.2 720 26.2" stroke="#edad7b" stroke-width="1.8" opacity="0.95"/><path d="M0 39.8 C180 39.8 220 69.8 360 69.8 S530 31.8 720 31.8" stroke="#edad7b" stroke-width="1.8" opacity="0.78"/><path d="M0 45.4 C180 45.4 220 75.4 360 75.4 S530 37.4 720 37.4" stroke="#edad7b" stroke-width="1.8" opacity="0.58"/><path d="M0 51.0 C180 51.0 220 81.0 360 81.0 S530 43.0 720 43.0" stroke="#edad7b" stroke-width="1.8" opacity="0.54"/><path d="M0 56.6 C180 56.6 220 86.6 360 86.6 S530 48.6 720 48.6" stroke="#edad7b" stroke-width="1.8" opacity="0.69"/><path d="M0 62.2 C180 62.2 220 92.2 360 92.2 S530 54.2 720 54.2" stroke="#edad7b" stroke-width="1.8" opacity="0.89"/><path d="M0 67.8 C180 67.8 220 97.8 360 97.8 S530 59.8 720 59.8" stroke="#edad7b" stroke-width="1.8" opacity="0.97"/><path d="M0 73.4 C180 73.4 220 103.4 360 103.4 S530 65.4 720 65.4" stroke="#edad7b" stroke-width="1.8" opacity="0.84"/><path d="M0 79.0 C180 79.0 220 109.0 360 109.0 S530 71.0 720 71.0" stroke="#edad7b" stroke-width="1.8" opacity="0.63"/><path d="M0 84.6 C180 84.6 220 114.6 360 114.6 S530 76.6 720 76.6" stroke="#edad7b" stroke-width="1.8" opacity="0.53"/><path d="M0 90.2 C180 90.2 220 120.2 360 120.2 S530 120.2 720 120.2" stroke="#e18651" stroke-width="1.8" opacity="0.63"/><path d="M0 95.8 C180 95.8 220 125.8 360 125.8 S530 125.8 720 125.8" stroke="#e18651" stroke-width="1.8" opacity="0.84"/><path d="M0 101.4 C180 101.4 220 131.4 360 131.4 S530 131.4 720 131.4" stroke="#e18651" stroke-width="1.8" opacity="0.97"/><path d="M0 107.0 C180 107.0 220 137.0 360 137.0 S530 137.0 720 137.0" stroke="#e18651" stroke-width="1.8" opacity="0.89"/><path d="M0 112.6 C180 112.6 220 142.6 360 142.6 S530 142.6 720 142.6" stroke="#e18651" stroke-width="1.8" opacity="0.69"/><path d="M0 118.2 C180 118.2 220 148.2 360 148.2 S530 148.2 720 148.2" stroke="#e18651" stroke-width="1.8" opacity="0.54"/><path d="M0 123.8 C180 123.8 220 153.8 360 153.8 S530 153.8 720 153.8" stroke="#e18651" stroke-width="1.8" opacity="0.58"/><path d="M0 129.4 C180 129.4 220 159.4 360 159.4 S530 159.4 720 159.4" stroke="#e18651" stroke-width="1.8" opacity="0.78"/><path d="M0 135.0 C180 135.0 220 165.0 360 165.0 S530 165.0 720 165.0" stroke="#e18651" stroke-width="1.8" opacity="0.95"/><path d="M0 140.6 C180 140.6 220 170.6 360 170.6 S530 170.6 720 170.6" stroke="#e18651" stroke-width="1.8" opacity="0.93"/><path d="M0 146.2 C180 146.2 220 176.2 360 176.2 S530 176.2 720 176.2" stroke="#e18651" stroke-width="1.8" opacity="0.75"/><path d="M0 151.8 C180 151.8 220 181.8 360 181.8 S530 181.8 720 181.8" stroke="#e18651" stroke-width="1.8" opacity="0.56"/><path d="M0 219.4 C180 219.4 220 187.4 360 187.4 S530 187.4 720 187.4" stroke="#e18651" stroke-width="1.8" opacity="0.55"/><path d="M0 225.0 C180 225.0 220 193.0 360 193.0 S530 193.0 720 193.0" stroke="#e18651" stroke-width="1.8" opacity="0.72"/><path d="M0 230.6 C180 230.6 220 198.6 360 198.6 S530 198.6 720 198.6" stroke="#e18651" stroke-width="1.8" opacity="0.92"/><path d="M0 236.2 C180 236.2 220 204.2 360 204.2 S530 204.2 720 204.2" stroke="#e18651" stroke-width="1.8" opacity="0.96"/><path d="M0 241.8 C180 241.8 220 209.8 360 209.8 S530 209.8 720 209.8" stroke="#e18651" stroke-width="1.8" opacity="0.81"/><path d="M0 247.4 C180 247.4 220 215.4 360 215.4 S530 215.4 720 215.4" stroke="#e18651" stroke-width="1.8" opacity="0.60"/><path d="M0 253.0 C180 253.0 220 221.0 360 221.0 S530 221.0 720 221.0" stroke="#e18651" stroke-width="1.8" opacity="0.53"/><path d="M0 258.6 C180 258.6 220 226.6 360 226.6 S530 226.6 720 226.6" stroke="#e18651" stroke-width="1.8" opacity="0.66"/><path d="M0 264.2 C180 264.2 220 232.2 360 232.2 S530 232.2 720 232.2" stroke="#e18651" stroke-width="1.8" opacity="0.87"/><path d="M0 269.8 C180 269.8 220 237.8 360 237.8 S530 237.8 720 237.8" stroke="#e18651" stroke-width="1.8" opacity="0.97"/><path d="M0 275.4 C180 275.4 220 243.4 360 243.4 S530 243.4 720 243.4" stroke="#e18651" stroke-width="1.8" opacity="0.87"/><path d="M0 281.0 C180 281.0 220 249.0 360 249.0 S530 249.0 720 249.0" stroke="#e18651" stroke-width="1.8" opacity="0.66"/><path d="M0 286.6 C180 286.6 220 254.6 360 254.6 S530 254.6 720 254.6" stroke="#e18651" stroke-width="1.8" opacity="0.53"/><path d="M0 292.2 C180 292.2 220 260.2 360 260.2 S530 260.2 720 260.2" stroke="#e18651" stroke-width="1.8" opacity="0.61"/><path class="late" d="M0 297.8 C180 297.8 220 265.8 360 265.8 S530 305.8 720 305.8" stroke="#fff3dc" stroke-width="1.8" opacity="0.82"/><path class="late" d="M0 303.4 C180 303.4 220 271.4 360 271.4 S530 311.4 720 311.4" stroke="#fff3dc" stroke-width="1.8" opacity="0.96"/><path d="M360 41v250" stroke="#c8b29b" stroke-dasharray="5 7"/></svg>
+        <dl><div><dt>Closing stock</dt><dd>300 m³</dd></div><div><dt>Dispatched</dt><dd id="shipped">650 m³</dd></div><div id="missing"><dt>Unexplained</dt><dd>50 m³</dd></div></dl>
+      </div>
+      <div class="reconcile">
+        <div aria-live="polite" aria-atomic="true">
+          <p id="equation" class="reading">600 + 400 − 650 − 300 = 50 m³</p>
+          <p id="finding">The tank holds 50 m³ less than the records suggest. A delivery slip for that amount arrived after the reporting cutoff.</p>
+        </div>
+        <button class="button enhanced" type="button" id="delivery">Include late delivery</button>
+      </div>
+    </section>
+    <section class="checks shell">
+      <h2>What could explain a gap?</h2>
+      <details open>
+        <summary>Reporting time</summary>
+        <p>A truck might leave before a shift ends and enter the register after it closes. In this example, including the delivery brings dispatches to 700 m³ and accounts for the change in stock.</p>
+      </details>
+      <details>
+        <summary>Measurement conditions</summary>
+        <p>Oil expands as it warms. The example assumes every reading uses the same reference conditions. Field records need a comparable volume basis before the figures can be added together.</p>
+      </details>
+      <details>
+        <summary>Storage boundaries</summary>
+        <p>A transfer between two tanks leaves one tank but stays inside the facility. Decide which boundary the balance covers before counting the movements. A discrepancy alone cannot establish a physical loss.</p>
+      </details>
+    </section>
+  </main>
+  <footer class="foot">
+    <div class="shell">
+      <div class="foot-main">
+        <div><a class="brand" href="../../" aria-label="Kupru home"><img src="../../assets/kupru.svg" width="144" height="36" alt="Kupru"></a><span class="status">In development</span></div>
+        <nav aria-label="Systems"><a href="../../systems/">Data systems</a><a href="../../systems/well-logs/">Well logs</a><a href="../../systems/reservoir-volumes/">Reservoir volumes</a><a href="../../systems/oil-flows/" aria-current="page">Oil flows</a></nav>
+        <nav aria-label="More about Kupru"><a href="../../">Overview</a><a href="../../log-explorer/">Log explorer</a><a href="../../company/">Company</a></nav>
+        <a class="surface" href="#top">Back to surface <svg class="arrow up" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M2 10h15m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.6"/></svg></a>
+      </div>
+      <div class="colophon"><span>© Kupru</span><a href="https://markovchainsgroup.com/">A Markov Chains company</a></div>
+    </div>
+  </footer>
+</body>
+</html>

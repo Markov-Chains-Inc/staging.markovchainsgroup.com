@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 550" fill="none" stroke-linecap="round">
+ <defs>
+  <g id="leaf">
+   <path d="M0 0C-53-23-59-94-35-137C-7-125 39-77 0 0" fill="currentColor"/>
+   <path d="M1-3Q-7-64-29-119M-24-93L-8-78M-31-63L-5-44L9-82M-4-31L12-58" stroke="#053745" stroke-width="3" opacity=".25"/>
+   <path d="M-37-117Q-51-80-36-40" stroke="#fff" stroke-width="4" opacity=".34"/>
+  </g>
+  <g id="stick">
+   <path d="M35 0Q44-142-55-192" stroke="currentColor" stroke-width="5"/>
+   <path fill="currentColor" d="M-35-178C-107-199-71-244-35-178M-10-157C-96-155-76-196-10-157M-16-159C-54-241 2-219-16-159M9-128C-71-107-49-168 9-128M10-124C2-198 53-168 10-124M24-95C-69-101-19-157 24-95M27-79C20-161 86-132 27-79M31-53C-50-47-19-103 31-53M32-32C41-117 109-75 32-32"/>
+  </g>
+  <g id="flower">
+   <path fill="#fffdf1" d="M-6-6C-40-42 12-47 5-11C19-49 50-7 12-3C49 0 27 42 7 8C5 47-36 29-9 6C-46 22-46-20-6-6"/>
+   <circle r="12" fill="#ffb71a"/><circle cx="-2" cy="-3" r="9" fill="#ffe659"/>
+  </g>
+  <g id="bud">
+   <path d="M1 0Q-11-62 8-139" stroke="#008a7a" stroke-width="5"/>
+   <path d="M4-109L10-148" stroke="#ed9b1f" stroke-width="19"/>
+   <path d="M3-128L7-149" stroke="#ffe356" stroke-width="10"/>
+  </g>
+ </defs>
+ <use href="#stick" transform="translate(7 20)rotate(135)scale(.8)" color="#82dfaf"/>
+ <use href="#leaf" transform="translate(-5 66)rotate(113)scale(.73 .93)" color="#44d5a4"/>
+ <use href="#leaf" transform="translate(-14 39)rotate(167)scale(1.08)" color="#009f94"/>
+ <use href="#leaf" transform="translate(-34 100)rotate(142)scale(.65 .84)" color="#18b6a0"/>
+ <use href="#stick" transform="translate(15 431)rotate(37)scale(.95)" color="#42c995"/>
+ <use href="#bud" transform="translate(68 426)rotate(11)scale(.89)"/>
+ <use href="#bud" transform="translate(32 420)rotate(-3)scale(1.11)"/>
+ <use href="#leaf" transform="translate(17 421)rotate(14)scale(1.03)" color="#009686"/>
+ <use href="#leaf" transform="translate(47 434)rotate(58)scale(.8 1.05)" color="#02ab8a"/>
+ <use href="#leaf" transform="translate(9 465)rotate(79)scale(1 .93)" color="#007a76"/>
+ <use href="#leaf" transform="translate(16 473)rotate(33)scale(.86 .95)" color="#21c59a"/>
+ <use href="#leaf" transform="translate(0 478)rotate(3)" color="#006d71"/>
+ <use href="#flower" transform="translate(48 400) rotate(15) scale(.61)"/>
+ <use href="#flower" transform="translate(74 422) scale(.46)"/>
+</svg>

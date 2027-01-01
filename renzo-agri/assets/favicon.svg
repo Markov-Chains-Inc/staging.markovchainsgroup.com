@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 55" fill="none">
+  <title>Renzo Agri</title>
+  <path d="M17 22a13 13 0 1 1 26 0Q29 19 17 22Z" fill="#bd8338"/>
+  <g stroke="#414d2e" stroke-width="3.3" stroke-linecap="round">
+    <path d="M4 20q31-2 48 18M4 26Q27 25 47 44M6 32q18 0 34 16M10 39q11 1 21 11M32 24q9-5 24-4M40 28q7-3 16-2M47 32h7"/>
+  </g>
+</svg>

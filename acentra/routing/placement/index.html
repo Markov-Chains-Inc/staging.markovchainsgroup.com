@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Plan for provider outages — Acentra</title>
+  <meta name="description" content="Take a cloud GPU offline and trace a training job to a second machine. See when the job needs to wait and what a checkpoint can preserve.">
+  <link rel="canonical" href="https://markovchainsgroup.com/acentra/routing/placement/">
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500..800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/site.css">
+  <script src="../../assets/site.js" defer></script>
+</head>
+<body class="placement">
+<a class="skip" href="#content">Skip to content</a>
+<header id="top" class="wrap">
+  <a href="../../" class="brand" aria-label="Acentra home"><svg viewBox="0 0 60 50" width="48" height="40" aria-hidden="true" fill="currentColor"><path d="M0 48 23.4 5.3Q25.8 1 30 1t6.6 4.3L60 48H46.6L30 16.9 13.4 48ZM20 48l10-19 10 19Z"/></svg>Acentra</a>
+  <button type="button" class="menu" aria-expanded="false" aria-controls="navigation" hidden><span>Menu</span><span aria-hidden="true"></span></button>
+  <nav id="navigation" aria-label="Main">
+    <a href="../../">Overview</a> <a href="../../routing/" aria-current="true">How routing works</a> <a href="../../simulator/">Route simulator</a> <a href="../../about/">About</a>
+  </nav>
+</header>
+<main id="content">
+<nav class="crumb wrap" aria-label="Breadcrumb"><a href="../"><svg width="22" height="22" class="icon i-back" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7-7-7 7 7 7"/></svg>How routing works</a><span>Provider outages</span></nav>
+<div class="wrap inner"><h1>Recover a training run</h1><p class="lead">The cloud GPU has gone offline. A compatible GPU can pick up from the last checkpoint. Change the save interval or move the outage to see how much work needs to run again.</p></div>
+  <section class="wrap replay">
+    <div class="replay-top"><span class="sample">Example training run</span><div class="interval"><span>Save every</span><div class="choices" role="group" aria-label="Checkpoint interval" hidden><button type="button" data-choice="0" aria-pressed="false">2 steps</button><button type="button" data-choice="1" aria-pressed="true">4 steps</button><button type="button" data-choice="2" aria-pressed="false">6 steps</button></div><noscript>4 steps</noscript></div></div>
+    <div class="timeline">
+      <div class="lane blue">
+        <div><img src="../../assets/cloud.svg" width="380" height="290" alt="" class="machine "><strong>Cloud GPU</strong></div>
+        <div class="cells" aria-label="Cloud steps"><span class="done ">1</span><span class="done ">2</span><span class="done ">3</span><span class="done save">4</span><span class="done ">5</span><span class="done ">6</span><span class="done ">7</span><span class="done save">8</span><span class="lost ">9</span><span class="lost ">10</span><span class="blank ">11</span><span class="blank ">12</span></div>
+      </div>
+      <div class="lane green">
+        <div><img src="../../assets/gpu.svg" width="380" height="290" alt="" class="machine "><strong>On-site GPU</strong></div>
+        <div class="cells" aria-label="On-site steps"><span class="blank ">1</span><span class="blank ">2</span><span class="blank ">3</span><span class="blank ">4</span><span class="blank ">5</span><span class="blank ">6</span><span class="blank ">7</span><span class="blank ">8</span><span class="redo ">9</span><span class="redo ">10</span><span class="next ">11</span><span class="next ">12</span></div>
+      </div>
+    </div>
+    <div class="step-key"><span>Saved</span><span>Repeat</span><span>Remaining</span></div>
+    <div class="restart">
+      <div class="outage"><span>Offline after step</span><div class="stepper">
+        <button type="button" aria-label="Move outage one step earlier" hidden><svg width="22" height="22" class="icon i-minus" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16"/></svg></button>
+        <strong>10</strong>
+        <button type="button" aria-label="Move outage one step later" hidden><svg width="22" height="22" class="icon i-plus" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></button>
+      </div></div>
+      <div class="cost" role="status"><h2>2 steps to repeat</h2><p>The last checkpoint is at step 8. The on-site GPU starts at step 9.</p></div>
+    </div>
+  </section>
+  <section class="wrap before">
+    <div><h2>Before switching GPUs</h2>
+    <p>The example assumes that the second worker can restore the checkpoint. A new placement alone cannot guarantee that.</p>
+    <div class="answers"><details><summary>What needs to be saved?<svg width="22" height="22" class="icon i-plus" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></summary><p>For training, save the model weights, the optimizer’s state and the position in the data. Depending on the run, restoring the random generator state can matter too.</p></details><details><summary>Can the second machine use that state?<svg width="22" height="22" class="icon i-plus" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></summary><p>The runtime needs to read the format and support the same operations. Confirm that the checkpoint is complete and that the destination is allowed to read it.</p></details><details><summary>What if neither GPU is available?<svg width="22" height="22" class="icon i-plus" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></summary><p>The example training job has no build for the other chips. It would have to wait until a suitable machine returns. Keep the checkpoint accessible until the resumed run is verified.</p></details></div>
+    </div>
+    <aside><div class="spare"><img src="../../assets/gpu.svg" width="380" height="290" alt="" class="machine "></div>
+    <h3>Will the job fit?</h3><p>Try a new placement with the cloud GPU offline. Add another training job to find the memory limit.</p>
+    <a class="textlink" href="../../simulator/?off=0">Simulate the outage</a></aside>
+  </section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="footer-nav">
+      <a href="../../" class="brand" aria-label="Acentra home"><svg viewBox="0 0 60 50" width="48" height="40" aria-hidden="true" fill="currentColor"><path d="M0 48 23.4 5.3Q25.8 1 30 1t6.6 4.3L60 48H46.6L30 16.9 13.4 48ZM20 48l10-19 10 19Z"/></svg>Acentra</a>
+      <nav aria-label="Footer"><a href="../../">Overview</a> <a href="../../simulator/">Route simulator</a> <a href="../../about/">About</a></nav>
+      <nav aria-label="Routing"><a href="../../routing/">How routing works</a> <a href="../../routing/workloads/">Job requirements</a> <a href="../../routing/hardware/">Hardware options</a> <a href="../../routing/placement/" aria-current="page">Provider outages</a></nav>
+      <a class="top" href="#top">Back to top <svg width="22" height="22" class="icon i-up" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V3m-8 8 8-8 8 8"/></svg></a>
+    </div>
+    <div class="base"><a href="https://markovchainsgroup.com/">A Markov Chains company</a><span aria-hidden="true"></span></div>
+  </div>
+</footer>
+</body>
+</html>

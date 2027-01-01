@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en" id="top">
+<head>
+<meta charset="utf-8"><meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Layout on silicon — Kilby</title>
+<meta name="description" content="Place a pair of terminals, route a wire around a reserved area and inspect the spacing in an example chip layout.">
+<meta name="theme-color" content="#f8f3e6">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,72,500;0,72,600;1,72,500&amp;family=Source+Sans+3:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="../../assets/kilby.css">
+<script defer src="../../assets/kilby.js"></script>
+<link rel="canonical" href="https://markovchainsgroup.com/kilby/handbook/layout/">
+</head>
+<body class="layout" data-root="../../">
+<a class="skip" href="#content">Skip to content</a>
+<header class="mast">
+<div class="wrap">
+<a class="brand" href="../../" aria-label="Kilby home"><img src="../../assets/logo.svg" alt="Kilby"></a>
+<button class="menu-switch" hidden aria-expanded="false" aria-controls="navigation">Menu <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M2 7H22M2 16H22"/></svg></button>
+<nav id="navigation" aria-label="Main"><a href="../../">Overview</a>
+<a href="../../explorer/">Plan explorer</a>
+<a href="../../handbook/" aria-current="true">Design views</a>
+<a href="../../about/">About Kilby</a>
+</nav>
+</div></header>
+<main id="content">
+<div class="opener wrap"><a class="back" href="../../handbook/"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M21 12H3M10 5L3 12L10 19"/></svg> Design views</a>
+<h1>Layout on silicon</h1>
+<p>A sound store and a detector need a path between them. The layout gives each block a place and each wire a route.</p></div>
+<section class="wrap layout-grid" aria-label="Placing and connecting blocks">
+<figure class="plate ">
+<div class="graph"><img src="../../assets/layers.svg" alt="An exploded set of routing layers. Metal paths meet at the marked points."></div>
+<figcaption><span class="caption"><b>Fig. 01</b> Example wiring layers</span></figcaption></figure>
+<div class="routing">
+<h2>One connection</h2>
+<div class="options " data-ui hidden role="group" aria-label="Layout step">
+<button data-route="0" aria-pressed="true">Place</button>
+<button data-route="1" aria-pressed="false">Route</button>
+<button data-route="2" aria-pressed="false">Check</button></div>
+<div class="detail-image"><img class="route-art" src="../../assets/place.svg" alt="Two terminals and an obstacle in a direct path."></div>
+<p data-value="routeText" aria-live="polite">Place the terminals on opposite sides of a reserved area. The dotted line shows the connection we need.</p>
+<noscript>Route the wire around the obstacle. Check that the gap between wires meets the spacing rules.</noscript>
+</div></section>
+<section class="paper-band">
+<div class="wrap split wafer-detail">
+<div>
+<h2>Repeat the layout</h2>
+<p>The pattern for each layer repeats across a silicon wafer. After fabrication the individual dies can be separated and put into packages.</p><a href="../../handbook/anatomy/" class="line-link">Look inside the package</a></div>
+<figure>
+<div class="wafer"><img src="../../assets/wafer-sheet.svg" alt="Silicon wafer with one die picked out in brick orange."><img class="surface" src="../../assets/hearing0.svg" alt="Enlarged view of the die."></div>
+<figcaption><span class="caption"><b>Fig. 02</b> Example die on a wafer</span></figcaption></figure>
+</div></section>
+<div class="wrap return"><a class="back" href="../../handbook/"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M21 12H3M10 5L3 12L10 19"/></svg> Design views</a><a href="../../explorer/" class="line-link">Open the plan explorer</a></div></main>
+<footer>
+<div class="wrap">
+<div class="foot"><a class="brand" href="../../" aria-label="Kilby home"><img src="../../assets/logo.svg" alt="Kilby"></a>
+<nav aria-label="Footer"><a href="../../">Overview</a>
+<a href="../../explorer/">Plan explorer</a>
+<a href="../../handbook/" aria-current="true">Design views</a>
+<a href="../../about/">About Kilby</a>
+</nav>
+<nav aria-label="Design details"><a href="../../handbook/anatomy/">Chip connections</a>
+<a href="../../handbook/logic/">Decision logic</a>
+<a href="../../handbook/layout/" aria-current="page">Layout on silicon</a>
+<a href="../../logic-lab/">Logic lab</a>
+</nav>
+<a href="#top" class="up">Back to top <svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M12 21V3M5 10L12 3L19 10"/></svg></a></div>
+<div class="foot-base"><a href="https://markovchainsgroup.com/">A Markov Chains company</a><span aria-hidden="true"></span></div>
+</div></footer>
+</body>
+</html>

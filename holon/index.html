@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Holon — A planned marketplace for distributed computing</title>
+  <meta name="description" content="Holon would connect people who need computing power with people whose machines have some to spare. Try both sides of an example render.">
+  <meta name="theme-color" content="#f1eff8">
+  <link rel="canonical" href="https://markovchainsgroup.com/holon/">
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;450;500;550;600;650;700&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="./assets/site.css">
+  <script defer src="./assets/site.js"></script>
+</head>
+<body class="home">
+  <a class="skip" href="#main">Skip to content</a>
+  <header id="top">
+    <div class="wrap head">
+      <a href="./" class="mark" aria-current="page" aria-label="Holon home"><img src="./assets/holon.svg" width="148" height="38" alt="Holon"></a>
+      <button class="menu interactive" aria-controls="primary" aria-expanded="false">Menu <svg class="icon menu" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M2 8h20M2 16h20"/></svg></button>
+      <nav id="primary" aria-label="Main">
+        <a href="./" class="home-link" aria-current="page">Overview</a>
+        <a href="./marketplace/" class="market-link">Marketplace</a>
+        <div class="roles">
+          <a href="./marketplace/need/" class="need-link"><svg class="icon need" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M12 2v12m-5-5 5 5 5-5M4 14v6h16v-6"/></svg>I need compute</a>
+          <a href="./marketplace/have/" class="have-link"><svg class="icon have" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M12 15V3M7 8l5-5 5 5M4 14v6h16v-6"/></svg>I have compute</a>
+        </div>
+        <a href="./how-it-works/" class="maker-link" data-carry>Match maker</a>
+        <a href="./plan/" class="plan-link">The plan</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="neighbourhood" aria-label="Example animation job" data-active="studio">
+      <div class="canvas">
+        <div class="wrap opening">
+          <h1>Big jobs for idle computers</h1>
+          <p>Holon would let you split a big job across other people’s computers or earn by sharing yours when it’s idle.</p>
+        </div>
+        <div class="blocks" role="group" aria-label="Select a workspace to see its part in the example">
+          <svg class="routes wide" aria-hidden="true" viewBox="0 0 1360 580" fill="none" stroke-linejoin="round">
+            <g data-line="desk"><path d="M293 449 482 543.5 690 439.5"/><path d="M293 449 482 543.5 690 439.5"/><path d="M293 449 482 543.5 690 439.5" class="packet"/></g><g data-line="lab"><path d="M621 405 690 439.5"/><path d="M621 405 690 439.5"/><path d="M621 405 690 439.5" class="packet"/></g><g data-line="studio"><path d="M1043 264 1004 283.5 938 250.5 739 350 739 415 690 439.5"/><path d="M1043 264 1004 283.5 938 250.5 739 350 739 415 690 439.5"/><path d="M1043 264 1004 283.5 938 250.5 739 350 739 415 690 439.5" class="packet"/></g><g data-line="office"><path d="M849 493 823 506 690 439.5"/><path d="M849 493 823 506 690 439.5"/><path d="M849 493 823 506 690 439.5" class="packet"/></g>
+            <g transform="translate(690 439.5) scale(1.25)" stroke="#191822" stroke-width="1.6">
+              <path d="M0 -13 23 -1V5L0 17 -23 5V-1Z" fill="#ff691e"/>
+              <path d="M0 -13 23 -1 0 11 -23 -1Z" fill="#fff7ee"/>
+              <path d="M0 -8 14 -1 0 6 -14 -1Z" fill="#ff691e"/>
+            </g>
+          </svg>
+          <svg class="routes short" aria-hidden="true" viewBox="0 0 360 320" fill="none" stroke-linejoin="round">
+            <g data-line="desk"><path d="M94 94 180 150"/><path d="M94 94 180 150"/><path d="M94 94 180 150" class="packet"/></g><g data-line="lab"><path d="M266 94 180 150"/><path d="M266 94 180 150"/><path d="M266 94 180 150" class="packet"/></g><g data-line="studio"><path d="M98 191 180 150"/><path d="M98 191 180 150"/><path d="M98 191 180 150" class="packet"/></g><g data-line="office"><path d="M262 191 180 150"/><path d="M262 191 180 150"/><path d="M262 191 180 150" class="packet"/></g>
+            <g transform="translate(180 150) scale(0.78)" stroke="#191822" stroke-width="1.6">
+              <path d="M0 -13 23 -1V5L0 17 -23 5V-1Z" fill="#ff691e"/>
+              <path d="M0 -13 23 -1 0 11 -23 -1Z" fill="#fff7ee"/>
+              <path d="M0 -8 14 -1 0 6 -14 -1Z" fill="#ff691e"/>
+            </g>
+          </svg>
+          <button class="place desk" data-room="desk" aria-pressed="false" disabled>
+              <img class="desk-image" src="./assets/desk.svg" alt="">
+              <span>Animator <svg class="icon more" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M5 12h14M12 5v14"/></svg><svg class="icon check" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M4 12l5 5 11-11"/></svg></span>
+            </button><button class="place lab" data-room="lab" aria-pressed="false" disabled>
+              <img class="lab-image" src="./assets/lab.svg" alt="">
+              <span>Lab <svg class="icon more" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M5 12h14M12 5v14"/></svg><svg class="icon check" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M4 12l5 5 11-11"/></svg></span>
+            </button><button class="place studio" data-room="studio" aria-pressed="true" disabled>
+              <img class="studio-image" src="./assets/studio.svg" alt="">
+              <span>Studio <svg class="icon more" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M5 12h14M12 5v14"/></svg><svg class="icon check" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M4 12l5 5 11-11"/></svg></span>
+            </button><button class="place office" data-room="office" aria-pressed="false" disabled>
+              <img class="office-image" src="./assets/office.svg" alt="">
+              <span>Office <svg class="icon more" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M5 12h14M12 5v14"/></svg><svg class="icon check" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M4 12l5 5 11-11"/></svg></span>
+            </button>
+          <div class="map-key"><span>Example</span><span class="wide">Select a workspace</span></div>
+          <button class="pause-map interactive" aria-label="Pause transfers"><svg class="icon pause" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M8 5v14M16 5v14"/></svg><svg class="icon play" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M6 4v16l13-8Z"/></svg></button>
+        </div>
+      </div>
+      <div class="ticker">
+        <div class="wrap">
+          <div class="source"><svg class="icon need" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M12 2v12m-5-5 5 5 5-5M4 14v6h16v-6"/></svg><div><span>Animator needs</span><strong>12 frames rendered</strong></div></div>
+          <div class="reading" role="status" aria-atomic="true">
+            <div><span id="place-label">Studio shares</span><strong id="place-value">4 cores · 12 GB</strong></div>
+            <div><span id="result-label">Studio returns</span><strong id="result-value">4 frames</strong></div>
+          </div>
+          <a href="./how-it-works/?machine=studio" class="button" data-carry>Try the match maker<svg class="icon right" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+        </div>
+      </div>
+    </section>
+    <section class="wrap split-story">
+      <div>
+        <h2>One animation, split three ways</h2>
+        <p>An animator can render each frame separately. While the studio is empty, its computer could take four frames. A lab and an office could share the rest.</p>
+        <p>Each owner would choose how much of their computer to offer and when they need it back.</p>
+        <div class="branches">
+          <a href="./marketplace/need/" class="need-link"><svg class="icon need" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M12 2v12m-5-5 5 5 5-5M4 14v6h16v-6"/></svg>Plan a job</a>
+          <a href="./marketplace/have/" class="have-link"><svg class="icon have" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M12 15V3M7 8l5-5 5 5M4 14v6h16v-6"/></svg>Set a machine’s limits</a>
+        </div>
+      </div>
+      <figure class="board">
+            <div class="film-row" data-lane="lab"><div class="where"><img class="lab-image" src="./assets/lab.svg" alt=""><b>Lab</b></div>
+              <div class="film"><div><span class="frame" style="--x:5.0%;--y:12.0%;--r:-9.0deg"><img class="plane-image" src="./assets/plane.svg" alt=""></span><span>01</span></div><div><span class="frame" style="--x:6.07%;--y:6.0%;--r:-7.79deg"><img class="plane-image" src="./assets/plane.svg" alt=""></span><span>02</span></div><div><span class="frame" style="--x:9.0%;--y:1.61%;--r:-4.5deg"><img class="plane-image" src="./assets/plane.svg" alt=""></span><span>03</span></div><div><span class="frame" style="--x:21.0%;--y:12.0%;--r:9.0deg"><img class="plane-image" src="./assets/plane.svg" alt=""></span><span>07</span></div><div><span class="frame" style="--x:19.93%;--y:18.0%;--r:7.79deg"><img class="plane-image" src="./assets/plane.svg" alt=""></span><span>08</span></div><div><span class="frame" style="--x:17.0%;--y:22.39%;--r:4.5deg"><img class="plane-image" src="./assets/plane.svg" alt=""></span><span>09</span></div></div>
+            </div>
+            <div class="film-row" data-lane="studio"><div class="where"><img class="studio-image" src="./assets/studio.svg" alt=""><b>Studio</b></div>
+              <div class="film"><div><span class="frame" style="--x:13.0%;--y:0.0%;--r:-0.0deg"><img class="plane-image" src="./assets/plane.svg" alt=""></span><span>04</span></div><div><span class="frame" style="--x:17.0%;--y:1.61%;--r:4.5deg"><img class="plane-image" src="./assets/plane.svg" alt=""></span><span>05</span></div><div><span class="frame" style="--x:13.0%;--y:24.0%;--r:0.0deg"><img class="plane-image" src="./assets/plane.svg" alt=""></span><span>10</span></div><div><span class="frame" style="--x:9.0%;--y:22.39%;--r:-4.5deg"><img class="plane-image" src="./assets/plane.svg" alt=""></span><span>11</span></div></div>
+            </div>
+            <div class="film-row" data-lane="office"><div class="where"><img class="office-image" src="./assets/office.svg" alt=""><b>Office</b></div>
+              <div class="film"><div><span class="frame" style="--x:19.93%;--y:6.0%;--r:7.79deg"><img class="plane-image" src="./assets/plane.svg" alt=""></span><span>06</span></div><div><span class="frame" style="--x:6.07%;--y:18.0%;--r:-7.79deg"><img class="plane-image" src="./assets/plane.svg" alt=""></span><span>12</span></div></div>
+            </div>
+            <figcaption>Example · Frames assigned to each computer</figcaption>
+          </figure>
+    </section>
+    <section class="outcome">
+      <div class="wrap">
+        <div class="player">
+            <div class="movie" role="img" aria-label="Example animation of an orange plane above the city"><span class="frame" style="--x:5.0%;--y:12.0%;--r:-9.0deg"><img class="plane-image" src="./assets/plane.svg" alt=""></span></div>
+            <div class="transport interactive">
+              <button class="playback" aria-label="Play animation"><svg class="icon play" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M6 4v16l13-8Z"/></svg><svg class="icon pause" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M8 5v14M16 5v14"/></svg></button>
+              <button class="previous" aria-label="Previous frame"><svg class="icon prev" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M18 5v14L8 12Z M5 5v14"/></svg></button>
+              <button class="following" aria-label="Next frame"><svg class="icon skip" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M6 5v14l10-7Z M19 5v14"/></svg></button>
+              <input type="range" min="1" max="12" value="1" aria-label="Frame number">
+              <output>01 / 12</output>
+            </div>
+          </div>
+        <div>
+          <h2>Back in sequence</h2>
+          <p>Frames can arrive out of order. The animator would check for gaps, then put the results together by frame number.</p>
+          <p>If a computer leaves early, another could pick up its unfinished frames.</p>
+          <a href="./how-it-works/?machine=studio" class="text-link" data-carry>Try an interruption</a>
+        </div>
+      </div>
+    </section>
+    <div class="wrap stage">
+      <p>Holon is a planned marketplace for distributed computing. Work on the product has not started.</p><a href="./plan/" class="plan-link">Read the plan</a>
+    </div>
+  </main>
+  <footer>
+    <div class="wrap">
+      <div class="footlinks">
+        <a href="./" class="mark" aria-current="page" aria-label="Holon home"><img src="./assets/holon.svg" width="148" height="38" alt="Holon"></a>
+        <nav aria-label="Footer">
+          <div><a href="./marketplace/" class="market-link">Marketplace</a><a href="./marketplace/need/" class="need-link">I need compute</a><a href="./marketplace/have/" class="have-link">I have compute</a></div>
+          <div><a href="./" class="home-link" aria-current="page">Overview</a><a href="./how-it-works/" class="maker-link" data-carry>Match maker</a><a href="./plan/" class="plan-link">The plan</a></div>
+        </nav>
+        <a href="#top">Back to top <svg class="icon up" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M12 5v15M5 12l7-7 7 7"/></svg></a>
+      </div>
+      <a class="company" href="https://markovchainsgroup.com/">A Markov Chains company <svg class="icon exit" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19 19 5M7 5h12v12"/></svg></a>
+    </div>
+  </footer>
+</body>
+</html>

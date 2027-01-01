@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 228" width="500" height="228">
+  <defs>
+    <pattern id="shade" width="3" height="3" patternUnits="userSpaceOnUse">
+      <path fill="#211f28" d="M0 0h1v1H0z"/>
+    </pattern>
+    <pattern id="mesh" width="5" height="5" patternUnits="userSpaceOnUse">
+      <circle cx="2.5" cy="2.5" r=".85" fill="#272338"/>
+    </pattern>
+    <path id="cut" d="m-46 -22q0 -4.4 4 -6.7l38 -21.9q4 -2.3 8 0l38 21.9q4 2.3 4 6.7v44q0 4.4 -4 6.7L4 50.6q-4 2.3 -8 0l-38 -21.9q-4 -2.3 -4 -6.7Z" stroke-linejoin="round"/>
+    <path id="seam" d="M-45 -26 -4 -2.3Q0 0 4 -2.3L45 -26M0 -1V51.5" fill="none"/>
+    <g id="citrus" stroke="#191822" stroke-width="2.15">
+      <use href="#cut" fill="#ff752c"/>
+      <path stroke="none" d="M-45 -26 -4 -50.2Q0 -52.7 4 -50.2L45 -26 0 -1Z" fill="#ff9b58"/>
+      <path stroke="none" d="M0 -1 45 -26 46 -22V22Q46 26.4 42 28.7L4 50.6 0 51.8Z" fill="#f45617"/>
+      <path stroke="none" d="M1 0 45 -25V23L41 28 1 51Z" fill="url(#shade)" opacity=".17"/>
+      <path stroke="#fff" d="m-42 -22 38 22q4 2.5 8 0l38 -22M-43 -19v40M-40 -28l36 -20.7q4 -2.3 8 0L40 -28" fill="none" opacity=".54" stroke-linecap="round" stroke-width="1.65"/>
+      <use href="#seam"/>
+      <use href="#cut" fill="none"/>
+    </g>
+    <g id="violet" stroke="#191822" stroke-width="2.15">
+      <use href="#cut" fill="#c2b8eb"/>
+      <path stroke="none" d="M-45 -26 -4 -50.2Q0 -52.7 4 -50.2L45 -26 0 -1Z" fill="#dfd9fa"/>
+      <path stroke="none" d="M0 -1 45 -26 46 -22V22Q46 26.4 42 28.7L4 50.6 0 51.8Z" fill="#988bc7"/>
+      <path stroke="none" d="M1 0 45 -25V23L41 28 1 51Z" fill="url(#shade)" opacity=".32"/>
+      <path stroke="#fff" d="m-42 -22 38 22q4 2.5 8 0l38 -22M-43 -19v40M-40 -28l36 -20.7q4 -2.3 8 0L40 -28" fill="none" opacity=".54" stroke-linecap="round" stroke-width="1.65"/>
+      <use href="#seam"/>
+      <use href="#cut" fill="none"/>
+    </g>
+    <g id="milk" stroke="#191822" stroke-width="2.15">
+      <use href="#cut" fill="#f6f4fb"/>
+      <path stroke="none" d="M-45 -26 -4 -50.2Q0 -52.7 4 -50.2L45 -26 0 -1Z" fill="#fffefe"/>
+      <path stroke="none" d="M0 -1 45 -26 46 -22V22Q46 26.4 42 28.7L4 50.6 0 51.8Z" fill="#d7d3e3"/>
+      <path stroke="none" d="M1 0 45 -25V23L41 28 1 51Z" fill="url(#shade)" opacity=".32"/>
+      <path stroke="#fff" d="m-42 -22 38 22q4 2.5 8 0l38 -22M-43 -19v40M-40 -28l36 -20.7q4 -2.3 8 0L40 -28" fill="none" opacity=".54" stroke-linecap="round" stroke-width="1.65"/>
+      <use href="#seam"/>
+      <use href="#cut" fill="none"/>
+    </g>
+    <g id="graphite" stroke="#191822" stroke-width="2.15">
+      <use href="#cut" fill="#34313f"/>
+      <path stroke="none" d="M-45 -26 -4 -50.2Q0 -52.7 4 -50.2L45 -26 0 -1Z" fill="#565363"/>
+      <path stroke="none" d="M0 -1 45 -26 46 -22V22Q46 26.4 42 28.7L4 50.6 0 51.8Z" fill="#24222f"/>
+      <path stroke="none" d="M1 0 45 -25V23L41 28 1 51Z" fill="url(#shade)" opacity=".32"/>
+      <path stroke="#9995aa" d="m-42 -22 38 22q4 2.5 8 0l38 -22M-43 -19v40M-40 -28l36 -20.7q4 -2.3 8 0L40 -28" fill="none" opacity=".54" stroke-linecap="round" stroke-width="1.65"/>
+      <use href="#seam"/>
+      <use href="#cut" fill="none"/>
+    </g>
+  </defs>
+  <g fill="none" stroke-linecap="round">
+    <path d="M51 114L170 114" stroke="#191822" stroke-width="2"/>
+    <path d="M115 106l8 8-8 8" stroke="#191822" stroke-width="2"/>
+    <path d="M183 114L302 114" stroke="#191822" stroke-width="2"/>
+    <path d="M247 106l8 8-8 8" stroke="#191822" stroke-width="2"/>
+    <path d="M315 114L434 114" stroke="#191822" stroke-width="2"/>
+    <path d="M379 106l8 8-8 8" stroke="#191822" stroke-width="2"/>
+  </g>
+  <g transform="translate(51 110) scale(0.83)">
+    <path fill="#292249" opacity=".09" transform="translate(0 13)" d="M-0 1l49 27.44 -49 27.44 -49 -27.44Z"/>
+    <path fill="url(#mesh)" opacity=".52" transform="translate(0 13)" d="M-0 1l49 27.44 -49 27.44 -49 -27.44Z"/>
+    <use href="#citrus" transform="translate(0 0) scale(1)"/>
+  </g>
+  <g transform="translate(183 110) scale(0.83)">
+    <path fill="#292249" opacity=".09" transform="translate(0 13)" d="M-0 1l49 27.44 -49 27.44 -49 -27.44Z"/>
+    <path fill="url(#mesh)" opacity=".52" transform="translate(0 13)" d="M-0 1l49 27.44 -49 27.44 -49 -27.44Z"/>
+    <use href="#milk" transform="translate(0 0) scale(1)"/>
+  </g>
+  <g transform="translate(315 110) scale(0.83)">
+    <path fill="#292249" opacity=".09" transform="translate(0 13)" d="M-0 1l49 27.44 -49 27.44 -49 -27.44Z"/>
+    <path fill="url(#mesh)" opacity=".52" transform="translate(0 13)" d="M-0 1l49 27.44 -49 27.44 -49 -27.44Z"/>
+    <use href="#violet" transform="translate(0 0) scale(1)"/>
+  </g>
+  <g transform="translate(447 110) scale(0.83)">
+    <path fill="#292249" opacity=".09" transform="translate(0 13)" d="M-0 1l49 27.44 -49 27.44 -49 -27.44Z"/>
+    <path fill="url(#mesh)" opacity=".52" transform="translate(0 13)" d="M-0 1l49 27.44 -49 27.44 -49 -27.44Z"/>
+    <use href="#graphite" transform="translate(0 0) scale(1)"/>
+  </g>
+</svg>

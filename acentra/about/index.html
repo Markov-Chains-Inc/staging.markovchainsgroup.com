@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About Acentra — In development</title>
+  <meta name="description" content="Acentra is in development. Learn why we want to give AI teams more than one way to run a workload and what could limit a move.">
+  <link rel="canonical" href="https://markovchainsgroup.com/acentra/about/">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500..800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/site.css">
+  <script src="../assets/site.js" defer></script>
+</head>
+<body class="about">
+<a class="skip" href="#content">Skip to content</a>
+<header id="top" class="wrap">
+  <a href="../" class="brand" aria-label="Acentra home"><svg viewBox="0 0 60 50" width="48" height="40" aria-hidden="true" fill="currentColor"><path d="M0 48 23.4 5.3Q25.8 1 30 1t6.6 4.3L60 48H46.6L30 16.9 13.4 48ZM20 48l10-19 10 19Z"/></svg>Acentra</a>
+  <button type="button" class="menu" aria-expanded="false" aria-controls="navigation" hidden><span>Menu</span><span aria-hidden="true"></span></button>
+  <nav id="navigation" aria-label="Main">
+    <a href="../">Overview</a> <a href="../routing/">How routing works</a> <a href="../simulator/">Route simulator</a> <a href="../about/" aria-current="page">About</a>
+  </nav>
+</header>
+<main id="content">
+
+<section class="company">
+    <div class="wrap">
+      <div class="purpose"><h1>About Acentra</h1>
+        <span class="status">In development</span>
+        <p class="lead">We want AI teams to be able to change chips or cloud providers without rebuilding the job around a new machine.</p>
+      </div>
+      <img src="../assets/interchange.svg" width="800" height="512" alt="Four colored routes converge on an exploded view of the Acentra interchange.">
+    </div>
+  </section>
+  <section class="wrap principles">
+    <h2>What should stay the same?</h2>
+    <p>A model can depend on a particular driver, storage service or chip. When capacity runs out, those dependencies decide whether a second machine is useful. We plan to make them visible before a job starts.</p>
+    <dl>
+      <div class="blue"><dt>The job</dt><dd>Describe the inputs, software and expected output separately from the hardware. A second route needs to do the same work.</dd></div>
+      <div class="red"><dt>The data rules</dt><dd>A shortage of machines should never change where a team allows its data to go. If no route qualifies, we would explain the reason to wait.</dd></div>
+      <div class="green"><dt>The test for success</dt><dd>Different chips can produce slightly different results. We would ask teams to define what counts as a match and check each build against the same examples.</dd></div>
+    </dl>
+  </section>
+  <aside class="logic"><div class="wrap"><h2>Where the work stands</h2><p>We’re exploring how to describe a job once and check it against different machines. The <a href="../simulator/">route simulator</a> illustrates that decision. It runs in your browser with example data and sends no work to hardware.</p></div></aside>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="footer-nav">
+      <a href="../" class="brand" aria-label="Acentra home"><svg viewBox="0 0 60 50" width="48" height="40" aria-hidden="true" fill="currentColor"><path d="M0 48 23.4 5.3Q25.8 1 30 1t6.6 4.3L60 48H46.6L30 16.9 13.4 48ZM20 48l10-19 10 19Z"/></svg>Acentra</a>
+      <nav aria-label="Footer"><a href="../">Overview</a> <a href="../simulator/">Route simulator</a> <a href="../about/" aria-current="page">About</a></nav>
+      <nav aria-label="Routing"><a href="../routing/">How routing works</a> <a href="../routing/workloads/">Job requirements</a> <a href="../routing/hardware/">Hardware options</a> <a href="../routing/placement/">Provider outages</a></nav>
+      <a class="top" href="#top">Back to top <svg width="22" height="22" class="icon i-up" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V3m-8 8 8-8 8 8"/></svg></a>
+    </div>
+    <div class="base"><a href="https://markovchainsgroup.com/">A Markov Chains company</a><span aria-hidden="true"></span></div>
+  </div>
+</footer>
+</body>
+</html>

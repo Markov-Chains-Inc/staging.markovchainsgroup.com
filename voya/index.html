@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Voya — WanderVox audio-guided walking tours</title>
+  <meta name="description" content="Voya is developing WanderVox audio tours for travellers. Play an illustrated walk from the harbour steps to the bell tower.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/site.js" defer></script>
+  <link rel="canonical" href="https://markovchainsgroup.com/voya/">
+</head>
+<body class="site">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap bar">
+      <a class="brand" href="./" aria-label="Voya home"><img width="168" height="52" alt="Voya" src="assets/voya.svg"></a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="navigation" type="button" hidden>Menu <svg class="i i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path  d="M3 8h18M3 16h18"/></svg><svg class="i i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path  d="M5 5l14 14M5 19 19 5"/></svg></button>
+      <nav id="navigation" aria-label="Main">
+        <a href="./" aria-current="page">WanderVox</a>
+        <a href="walks/">Sample walks</a>
+        <a href="how-it-works/">How it works</a>
+        <a href="about/">About Voya</a>
+      </nav>
+      <span class="stage">In development</span>
+    </div>
+  </header>
+  <main id="main">
+    <section class="player front" data-track="preview" aria-label="Harbour steps preview">
+      <div class="hero">
+        <div class="intro">
+          <h1>Press play<br>on the <span class="swoop">city.<svg aria-hidden="true" viewBox="0 0 272 33" fill="currentColor"><path d="M2 19C61 -3 210 -7 268 16Q274 20 266 21C179 7 78 12 7 26Q-2 27 2 19"/><path d="M52 29Q110 12 221 18Q230 19 57 32Q48 33 52 29"/></svg></span></h1>
+          <p>With <strong>WanderVox</strong> audio tours, travellers will hear a city’s stories as they walk.</p>
+          <audio controls preload="metadata" aria-label="Harbour steps preview example audio" src="assets/preview.mp3"></audio>
+        <div class="deck" hidden>
+          <button class="listen" type="button"><svg class="i i-play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path fill="currentColor" d="M6 4l13 8-13 8Z"/></svg><svg class="i i-pause" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path stroke-width="5" d="M8 5v14M16 5v14"/></svg><span>Play sample</span></button>
+          <div class="seek"><div class="wave" aria-hidden="true"></div><input type="range" min="0" max="30" step="0.1" value="0" aria-label="Playback position for Harbour steps preview"></div>
+          <span class="clock">0:30</span>
+        </div>
+        </div>
+        <div class="panorama">
+          <img width="1440" height="590" class="shore" src="assets/quay.svg" alt="A traveller in coral headphones walks past sailboats towards the striped awnings and a bell tower on the hill." fetchpriority="high">
+          <svg class="trail" aria-hidden="true" viewBox="0 0 1440 590">
+            <path d="M461 594C555 543 664 540 759 537S1110 484 1289 501" stroke="#fff" fill="none" stroke-width="9" stroke-linecap="round"/>
+            <path d="M461 594C555 543 664 540 759 537S1110 484 1289 501" stroke="#ed492f" fill="none" stroke-width="5" stroke-dasharray="6 14" stroke-linecap="round"/>
+            <g class="trail-wave" stroke="#ff513f" stroke-width="5" stroke-linecap="round"></g>
+          </svg>
+          <div class="walker"><svg class="traveller" viewBox="0 0 200 326" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="jacket" x2=".8" y2=".3"><stop stop-color="#ffd53f" /><stop offset="1" stop-color="#ff971e" /></linearGradient>
+<linearGradient id="headset" x2="0.7" y2="1"><stop stop-color="#ff8154" /><stop offset="1" stop-color="#fb3c39" /></linearGradient>
+</defs><ellipse cx="85" cy="303" rx="82" ry="7" fill="#b55542" opacity=".47"/><g class="stride"><g transform="translate(90 173)"><g class="leg far" transform="rotate(-27)"><path d="M-17-7Q1-15 16-4L13 21 9 65Q6 78-10 69L-19 21Z" fill="#10213f" />
+<path d="M-19 13L-9 40L-11 63L-18 28M-5 6L11 14L11 11Z" fill="#194464" />
+<g transform="translate(0 65)"><g class="knee"><path d="M-8 37H8L8 70L-6 68Z" fill="#ee814c" />
+<path d="M-7 50H8L7 66L-6 65Z" fill="#fff9d3" />
+<rect x="-7" y="54" width="15" height="3" fill="#f84f3e"/>
+<path d="M-10-5Q0-14 10-6L11 18L8 48H-8L-14 18Z" fill="#10213f" />
+<path d="M-11 0L-12 23L-7 44L-8 9Z" fill="#194464" />
+<rect x="-10" y="40" width="21" height="8" fill="#194464"/>
+<g transform="translate(0 63)"><g class="shoe"><path d="M-7-3Q0 1 7-3Q11 2 24 4Q31 5 30 11L-9 12Z" fill="#ff513e" />
+<path d="M-9 8H20L30 6L31 11L25 14H-10Z" fill="#fffbe2" />
+<rect x="-7" y="1" width="7" height="4" fill="#c7382e"/>
+<path d="M10 1L7 5M14 3L12 6" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</g></g></g></g></g><g class="leg near" transform="rotate(26)"><path d="M-17-7Q1-15 16-4L13 21 9 65Q6 78-10 69L-19 21Z" fill="#224972" />
+<path d="M-19 13L-9 40L-11 63L-18 28M-5 6L11 14L11 11Z" fill="#112f55" />
+<g transform="translate(0 65)"><g class="knee"><path d="M-8 37H8L8 70L-6 68Z" fill="#ee814c" />
+<path d="M-7 50H8L7 66L-6 65Z" fill="#fff9d3" />
+<rect x="-7" y="54" width="15" height="3" fill="#f84f3e"/>
+<path d="M-10-5Q0-14 10-6L11 18L8 48H-8L-14 18Z" fill="#224972" />
+<path d="M-11 0L-12 23L-7 44L-8 9Z" fill="#112f55" />
+<rect x="-10" y="40" width="21" height="8" fill="#112f55"/>
+<g transform="translate(0 63)"><g class="shoe"><path d="M-7-3Q0 1 7-3Q11 2 24 4Q31 5 30 11L-9 12Z" fill="#ff513e" />
+<path d="M-9 8H20L30 6L31 11L25 14H-10Z" fill="#fffbe2" />
+<rect x="-7" y="1" width="7" height="4" fill="#c7382e"/>
+<path d="M10 1L7 5M14 3L12 6" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</g></g></g></g></g></g><g transform="translate(112 106)"><g class="arm far" transform="rotate(23)"><path d="M-6 13L10 18L9 52L11 67Q13 78 8 82Q0 86-3 76L-4 70L-9 53Z" fill="#f98c53" />
+<path d="M-13 3Q-11-11 4-10Q13-9 14 12L12 56L-10 59L-14 36Z" fill="#ef7027" />
+<path d="M-13 18Q-13 1-1-6L-9 29M14 36L11 49L1 48" fill="#ffec85" />
+<path d="M-10 56L11 53L12 63L-8 65Z" fill="#ffac27" />
+</g></g><g transform="translate(310 -16) scale(-.247 .247)"><path fill="#19223c" d="M838 179C835 128 873 75 929 92C968 95 999 135 975 175C958 213 918 223 861 207Z" />
+<path d="M858 148C871 86 961 61 974 125M904 104C976 93 1004 164 967 178M952 105C1017 140 966 208 934 205M866 141C816 66 936 73 937 113M921 92Q964 77 980 115" fill="none" stroke="#19223c" stroke-width="4" stroke-linecap="round" />
+<path d="M879 159Q891 94 950 101Q909 107 879 159M904 173Q971 159 963 122Q984 167 904 173M888 121Q904 91 935 97Q911 100 888 121" fill="#3b344a" />
+<path d="M861 155Q907 151 919 204L902 214Q884 167 848 170Z" fill="#ff7850" />
+<path d="M710 237C699 160 785 111 865 154C939 180 954 301 876 352Q867 377 900 418L794 486L765 324Z" fill="#171f37" />
+
+<path fill="#c35a3b" d="M779 324L862 316Q855 388 905 414L815 513L747 454Q798 418 779 324Z" />
+<path fill="#ff9660" d="M742 194Q687 222 713 273Q711 291 687 313Q684 320 701 325L699 336L704 341L700 349Q709 355 710 365Q711 389 746 380L772 371Q786 422 756 445L790 450Q812 408 834 337L838 253Z" />
+<path d="M772 371L818 335L780 406Z" fill="#9c3d32" />
+<path d="M777 355Q763 368 729 374Q737 379 758 375L771 371L804 349Z" fill="#e9774e" />
+<path d="M735 204Q700 228 713 273Q710 297 687 313Q701 309 714 296L721 278Q715 242 752 221Z" fill="#ffc169" />
+<path d="M749 220Q716 254 752 328Q769 333 789 314L778 221Z" fill="#ef764a" />
+<path d="M702 325Q710 318 714 323Q708 322 702 325" fill="#ad4937" />
+<path d="M698 336Q706 338 718 334Q718 341 704 344L699 349Q714 353 718 334Q707 332 698 336Z" fill="#ca3f38" />
+<path d="M698 340Q710 343 720 333Q715 343 703 343Z" fill="#7b3533" />
+<path d="M712 280Q721 286 733 272Q724 287 714 283M710 276L718 282L717 284Z" fill="#15233d" />
+<path d="M714 258Q725 249 740 262Q729 245 715 254Z" fill="#291f32" />
+<ellipse cx="743" cy="305" rx="15" ry="10" fill="#ff7351" />
+<path d="M728 299l1 1m6 -4l1 1m2 7l1 1m-14 -1l1 1" stroke="#c55b40" stroke-width="2" stroke-linecap="round" />
+
+<path d="M716 239Q661 208 724 167Q775 116 839 154Q909 176 901 268L863 341Q813 390 781 326Q746 303 752 222Q744 238 716 239" fill="#162138" />
+<path d="M782 153C710 137 717 205 665 184C674 198 689 199 704 191C663 222 716 238 684 266Q714 256 703 225Q768 232 782 153" fill="#162138" />
+<path d="M749 211Q728 284 760 314Q780 333 757 362Q793 340 769 302Q752 252 772 209Z" fill="#162138" />
+<path d="M756 222Q721 221 721 245Q732 221 756 227M772 208C770 259 775 287 802 315L844 251Z" fill="#162138" />
+<path d="M769 327C753 372 804 358 787 386C808 367 764 357 769 327M879 310C865 375 933 348 927 412C944 345 877 360 890 292M887 336C899 378 954 357 955 333Q930 368 897 328" fill="#172139" />
+<path d="M811 149C719 113 702 206 663 156M774 174C724 238 660 196 641 228M698 199C667 234 724 238 669 274M754 219Q728 248 749 293T749 363M918 256C949 187 896 153 879 146M897 310C882 355 986 332 962 388M906 330C960 365 990 318 1008 336" fill="none" stroke="#172139" stroke-width="3" stroke-linecap="round" />
+<path d="M700 205Q711 204 738 175Q760 152 784 155Q754 166 739 191Q719 211 700 205M718 215Q749 200 771 177Q752 214 718 215M842 170Q919 193 903 264Q898 201 842 170M865 285Q919 268 916 216Q936 268 865 285M886 290Q918 279 921 253Q921 285 886 290" fill="#343249" />
+
+<path d="M780 150C796 114 865 150 871 189C888 219 876 262 856 289L823 271Q867 155 780 150" fill="#e32c35" />
+<path d="M772 150Q819 120 853 175Q886 216 835 288L809 264Q868 154 772 150Z" fill="url(#headset)" />
+<path d="M779 147Q865 129 847 236Q858 140 779 147Z" fill="#ffe0a2" />
+<path d="M772 147Q765 147 755 156Q824 145 819 222Q829 145 772 147" fill="#ff613e" />
+<g transform="rotate(18 815 291)">
+<rect x="760" y="237" width="82" height="116" rx="40" fill="#a02c36" />
+<rect x="767" y="234" width="80" height="116" rx="40" fill="#f53a32" />
+<rect x="778" y="233" width="82" height="113" rx="41" fill="#ffab69" />
+<rect x="780" y="233" width="83" height="114" rx="41" fill="url(#headset)" />
+<ellipse cx="827" cy="290" rx="34" ry="47" fill="#ff644e" />
+<path fill="none" stroke="#fff7df" stroke-width="5.5" stroke-linecap="round" d="M812 286v7m8 -16v23m8 -19v23m8 -28v22m8 -13v8" />
+</g>
+<path d="M771 343C754 387 799 373 789 352" fill="none" stroke="#ffce42" stroke-width="5" />
+<path d="M771 343C758 376 785 377 788 364" fill="none" stroke="#fff7b0" stroke-width="2" />
+
+</g>
+<path d="M97 75L110 76L117 88L85 96Z" fill="#c55b40"/>
+<path d="M75 100Q103 71 124 100L138 121L142 151L128 172Q92 186 62 172Z" fill="url(#jacket)"/>
+<path d="M125 123L114 153L135 148L121 155L128 164L64 173L80 117Z" fill="#f47825"/>
+<path d="M68 166Q109 173 134 161L136 175Q110 185 62 179Z" fill="#ffbc2e"/>
+<path d="M125 91L128 109L143 124M134 131L134 147" fill="none" stroke="#fff6ae" stroke-width="2"/>
+<path d="M78 114Q102 78 121 110Q125 125 78 155L70 150Z" fill="#123654"/>
+<path d="M77 111Q103 77 122 107Q113 99 98 122Z" fill="#198581"/>
+<path d="M74 81Q58 60 47 82L38 99L64 98Q57 66 67 86" fill="#123654"/>
+<path d="M71 88Q31 74 23 108L12 155Q9 176 34 181L64 183L86 107Z" fill="#132d49"/>
+<path d="M72 90Q35 78 28 108L16 155Q11 173 35 179L63 180L82 110Z" fill="#0d958e"/>
+<path d="M69 91Q35 85 29 113Q37 80 69 91M66 102L53 163L41 174L58 176Z" fill="#5bcb9a"/>
+<path d="M23 123Q38 117 53 133L42 177L11 168Z" fill="#144764"/>
+<path d="M24 127Q38 125 50 137L42 175L12 168Z" fill="#117071"/>
+<path d="M20 141L32 143L29 156L16 151Z" fill="#ffa224"/>
+<path d="M59 104L68 108L63 119L54 115Z" fill="#ffcc50"/>
+<path d="M49 84Q78 66 111 80L126 93L93 103L70 126L49 116Z" fill="#f67526"/>
+<path d="M42 91Q66 63 112 78L126 90Q106 85 77 109L46 111Z" fill="url(#jacket)"/>
+<path d="M42 91Q68 61 114 78Q66 74 42 91M64 103L93 88L69 103Z" fill="#fff6a2"/><g transform="translate(99 106)"><g class="arm near" transform="rotate(-32)"><path d="M-6 13L10 18L9 52L11 67Q13 78 8 82Q0 86-3 76L-4 70L-9 53Z" fill="#f98c53" />
+<path d="M-13 3Q-11-11 4-10Q13-9 14 12L12 56L-10 59L-14 36Z" fill="url(#jacket)" />
+<path d="M-13 18Q-13 1-1-6L-9 29M14 36L11 49L1 48" fill="#ffec85" />
+<path d="M-10 56L11 53L12 63L-8 65Z" fill="#ffac27" />
+</g></g></g></svg></div>
+          <button class="pin" data-place="0" type="button" aria-label="Go to stop 1, Tide steps" aria-pressed="true" hidden><b>1</b><span>Tide steps</span></button>
+<button class="pin" data-place="1" type="button" aria-label="Go to stop 2, Sail loft" aria-pressed="false" hidden><b>2</b><span>Sail loft</span></button>
+<button class="pin" data-place="2" type="button" aria-label="Go to stop 3, Bell tower" aria-pressed="false" hidden><b>3</b><span>Bell tower</span></button>
+
+        </div>
+      </div>
+      <div class="wrap dock">
+        <div class="location">
+          <div class="meta"><svg class="i i-phones" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path  d="M3 16v-4a9 9 0 0 1 18 0v4M3 15q0-2 2-2h2v8H5q-2 0-2-2Zm18 0q0-2-2-2h-2v8h2q2 0 2-2Z"/></svg> Example walk · <span class="counter">Stop 1 of 3</span></div>
+          <h2>Harbour steps</h2>
+        </div>
+        <div class="arrows" hidden><button type="button" aria-label="Previous stop" data-jump="-1"><svg class="i i-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path  d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-jump="1" aria-label="Next stop"><svg class="i i-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path  d="M9 5l7 7-7 7"/></svg></button></div>
+        <div class="excerpt">
+          <div><strong class="stop-name" aria-live="polite">Tide steps</strong><button class="narrate" type="button" hidden aria-label="Device narration" aria-pressed="true"><svg class="i i-voice" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path  d="M3 9h4l5-5v16l-5-5H3zm13-1q4 4 0 8m2.8-11q6.2 7 0 14"/></svg><span>Voice on</span></button><span class="effects" hidden>Sound effects &amp; text</span></div>
+          <div class="caption"><p>See the dark step by the water? This morning, a boat could have tied up right there.</p><em>Water laps against stone. A gull calls.</em></div>
+        </div>
+        <a class="action" href="walks/harbour/" data-continue>Full walk · 2:00 <svg class="i i-next" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path  d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
+      </div>
+      <p class="error wrap" role="status"></p>
+      <div class="wrap fallback"><ol class="script">
+        <li data-at="0" data-stop="0"><time datetime="PT0S">0:00</time><div><span>See the dark step by the water? This morning, a boat could have tied up right there.</span><em>Water laps against stone. A gull calls.</em></div></li>
+        <li data-at="10" data-stop="1"><time datetime="PT10S">0:10</time><div><span>Under the striped awning, a sailmaker is stitching a red triangle onto a white sail.</span><em>Canvas flaps. A tool taps the bench.</em></div></li>
+        <li data-at="20" data-stop="2"><time datetime="PT20S">0:20</time><div><span>Up here by the bell, the whole harbour fits inside an arch. Look down at the white sails.</span><em>A bell rings above the water.</em></div></li>
+      </ol></div>
+    </section>
+    <section class="story">
+      <div class="wrap split">
+        <div class="big-art">
+          <img src="assets/loft.svg" class="" width="1040" height="680" alt="A red patch on a white sail, with a needle and spools of thread on the workbench." loading="lazy">
+        </div>
+        <div>
+          <h2>One torn sail.<br>Three stops.</h2>
+          <p>Follow a sail from the water’s edge to the repair bench. Then climb the tower and see how small a sail looks from up there.</p>
+          <nav class="chapters" aria-label="Join the example walk at a stop">
+            <a href="walks/harbour/?t=0"><b>1</b>Tide steps<span>0:00</span><svg class="i i-next" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path  d="M3 12h17m-7-7 7 7-7 7"/></svg></a><a href="walks/harbour/?t=40"><b>2</b>Sail loft<span>0:40</span><svg class="i i-next" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path  d="M3 12h17m-7-7 7 7-7 7"/></svg></a><a href="walks/harbour/?t=80"><b>3</b>Bell tower<span>1:20</span><svg class="i i-next" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path  d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
+          </nav>
+        </div>
+      </div>
+    </section>
+    <section class="pace wrap split">
+      <div>
+        <h2>Take the long way.</h2>
+        <p>A market stall catches your eye. Pause the story, linger over the oranges, then pick up at the next stop. That’s how we want a WanderVox walk to feel.</p>
+        <a class="action" href="how-it-works/" >How it works <svg class="i i-next" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path  d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
+      </div>
+      <a class="market-peek big-art" href="walks/market/"><img src="assets/market.svg" class="" width="1040" height="680" alt="A street market filled with fruit under striped awnings." loading="lazy"><span><svg class="i i-phones" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path  d="M3 16v-4a9 9 0 0 1 18 0v4M3 15q0-2 2-2h2v8H5q-2 0-2-2Zm18 0q0-2-2-2h-2v8h2q2 0 2-2Z"/></svg> Morning market <svg class="i i-next" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path  d="M3 12h17m-7-7 7 7-7 7"/></svg></span></a>
+    </section>
+<section class="night">
+      <img src="assets/bridge.svg" class="" width="1040" height="680" alt="A yellow ferry under a row of moonlit arches." loading="lazy">
+      <div class="wrap"><div>
+        <h2>Stay for the <br>last ferry.</h2>
+        <p>After dark, the shops fall quiet. Follow the sound of footsteps to the river.</p>
+        <a class="action" href="walks/bridge/" >Take the night walk <svg class="i i-next" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path  d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
+        <a class="more" href="walks/" >All sample walks <svg class="i i-next" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path  d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
+      </div></div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <div class="footer-top">
+      <a class="brand" href="./" aria-label="Voya home"><img width="168" height="52" alt="Voya" src="assets/voya.svg"></a>
+      <nav aria-label="Footer">
+        <a href="./" aria-current="page">WanderVox</a>
+        <a href="walks/">Sample walks</a>
+        <a href="how-it-works/">How it works</a>
+        <a href="about/">About Voya</a>
+      </nav>
+    </div>
+    <div class="footer-end">
+      <span><svg class="i i-sound" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path  d="M3 10v4m4.5-9v14M12 8v11m4.5-16v15M21 9v5"/></svg> WanderVox by Voya</span>
+      <a href="https://markovchainsgroup.com/">A Markov Chains company <svg class="i i-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path  d="M5 19 19 5M6 5h13v13"/></svg></a>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en" id="top">
+<head>
+  <meta charset="utf-8"><meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Network boundaries — Aegis</title>
+  <meta name="description" content="Compare guest and staff connections before and after a change to an example network boundary.">
+  <link rel="canonical" href="https://markovchainsgroup.com/aegis/inspection-areas/networks/">
+  <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg">
+  <link rel="stylesheet" href="../../assets/site.css">
+  <script src="../../assets/site.js" defer></script>
+</head>
+<body class="networks">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head"><div class="wrap mast">
+  <a href="../../" class="brand" aria-label="Aegis home"><img width="42" height="39" src="../../assets/mark.svg" alt="">Aegis</a>
+  <button class="menu-toggle" type="button" hidden aria-expanded="false" aria-controls="nav">Menu <i></i></button>
+  <nav aria-label="Main" id="nav">
+    <a href="../../">Overview</a>
+    <div class="subnav"><a href="../../inspection-areas/" aria-current="true">Inspection areas</a><button type="button" hidden class="sub-toggle" aria-expanded="false" aria-controls="area-menu" aria-label="Inspection area links"><svg width="14" height="8" viewBox="0 0 14 8" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M1 1l6 6 6-6"/></svg></button>
+      <div class="area-menu" id="area-menu" hidden><a href="../../inspection-areas/software/">Software</a><a href="../../inspection-areas/networks/" aria-current="page">Networks</a><a href="../../inspection-areas/data-access/">Data access</a></div>
+    </div>
+    <a href="../../method/">Method</a><a href="../../example-report/">Example report</a><a href="../../about/">About</a>
+    <a href="../../inspection-walk/" class="btn walk-btn"><svg class="icon focus" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 8V3h5m8 0h5v5m0 8v5h-5m-8 0H3v-5M6 12h12m-6 6V6"/></svg> Inspection walk</a>
+  </nav>
+</div></header>
+<main id="main">
+<div class="wrap"><div class="crumb"><a href="../../">Overview</a><i>/</i><a href="../../inspection-areas/">Inspection areas</a><i>/</i>Networks</div><div class="heading"><h1>Networks</h1><p>Guests need internet access. Only staff should reach the private project service. See which connection the network rule should close.</p></div></div>
+ <figure class="wrap network-test">
+  <div class="operation"><span class="micro">Example network</span><div hidden class="choice repair-switch" role="group" aria-label="Show system state"><button type="button" aria-pressed="true">Before</button><button type="button" aria-pressed="false">After repair</button></div></div>
+  <div class="grid network-art"><div class="topology">
+ <svg class="ink wide-map" viewBox="0 0 1030 394" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Guest and staff devices connect through one switch to a private service." stroke-linecap="round" stroke-linejoin="round"><g stroke="#849198" stroke-width=".9" fill="none" transform="translate(516 192)">
+ <path d="M-490 0H490M0 -176V176M-490 245.0L490 -245.0M-490 -245.0L490 245.0" stroke-dasharray="6 6"/>
+ <path d="M-490 -141H490M-490 141H490M-496 -147l12 12m-12 270l12 12M484 -147l12 12m-12 270l12 12M-490 -155V155M490 -155V155"/>
+ </g><g class="route full" fill="none"><path d="M176 144 258 185 335 185H420L492 221" stroke="#111719" stroke-width="9"/><path class="signal" d="M176 144 258 185 335 185H420L492 221" stroke="#34ed88" stroke-width="7"/></g><g class="route cut" fill="none"><path d="M176 144 258 185 335 185H339" stroke="#111719" stroke-width="9"/><path class="signal" d="M176 144 258 185 335 185H339" stroke="#34ed88" stroke-width="7"/></g><g transform="translate(339 185)"><g class="stopper"><circle r="13" stroke="white" stroke-width="2" fill="#111516"/><path d="M-5 -5L5 5M5 -5L-5 5" stroke="#34ed88" stroke-width="2.5"/></g></g><g class="route keep" fill="none"><path d="M177 318 305 254H412L477 222" stroke="#111719" stroke-width="9"/><path class="signal" d="M177 318 305 254H412L477 222" stroke="#34ed88" stroke-width="7"/></g><g class="route keep" fill="none"><path d="M560 214H733L842 213" stroke="#111719" stroke-width="9"/><path class="signal" d="M560 214H733L842 213" stroke="#34ed88" stroke-width="7"/></g><use href="../../assets/parts.svg#laptop" transform="translate(19 144) scale(0.58)"/><use href="../../assets/parts.svg#laptop" transform="translate(19 321) scale(0.58)"/><use href="../../assets/parts.svg#rack" transform="translate(822 201) scale(0.74)"/><use href="../../assets/parts.svg#aux" transform="translate(750 238) scale(0.71)"/><use href="../../assets/parts.svg#hub" transform="translate(448 209) scale(0.78)"/></svg>
+ <svg class="ink tall-map" viewBox="0 0 380 406" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Guest and staff devices connect through one switch to the same service." stroke-linecap="round" stroke-linejoin="round"><g stroke="#849198" stroke-width=".9" fill="none" transform="translate(190 212)">
+ <path d="M-175 0H175M0 -189V189M-175 87.5L175 -87.5M-175 -87.5L175 87.5" stroke-dasharray="6 6"/>
+ <path d="M-175 -154H175M-175 154H175M-181 -160l12 12m-12 296l12 12M169 -160l12 12m-12 296l12 12M-175 -168V168M175 -168V168"/>
+ </g><g class="route full" fill="none"><path d="M85 126V155L175 200" stroke="#111719" stroke-width="7"/><path class="signal" d="M85 126V155L175 200" stroke="#34ed88" stroke-width="5"/></g><g class="route cut" fill="none"><path d="M85 126V155L110 167.5" stroke="#111719" stroke-width="7"/><path class="signal" d="M85 126V155L110 167.5" stroke="#34ed88" stroke-width="5"/></g><g transform="translate(110 167.5)"><g class="stopper"><circle r="13" stroke="white" stroke-width="2" fill="#111516"/><path d="M-5 -5L5 5M5 -5L-5 5" stroke="#34ed88" stroke-width="2.5"/></g></g><g class="route keep" fill="none"><path d="M295 126V155L202 201" stroke="#111719" stroke-width="7"/><path class="signal" d="M295 126V155L202 201" stroke="#34ed88" stroke-width="5"/></g><g class="route keep" fill="none"><path d="M189 213V280" stroke="#111719" stroke-width="7"/><path class="signal" d="M189 213V280" stroke="#34ed88" stroke-width="5"/></g><use href="../../assets/parts.svg#laptop" transform="translate(20 99) scale(0.43)"/><use href="../../assets/parts.svg#laptop" transform="translate(230 99) scale(0.43)"/><use href="../../assets/parts.svg#hub" transform="translate(139 190) scale(0.5)"/><use href="../../assets/parts.svg#rack" transform="translate(148 357) scale(0.42)"/></svg>
+ <span>Guest</span><span>Staff</span><span>Network switch</span><span>Private service</span>
+ </div></div>
+  <figcaption aria-live="polite"><span id="connection">Guest path open</span><p id="network-note">Both devices can reach the service. There’s no evidence here that a guest can read an entry.</p></figcaption>
+ </figure>
+ <section class="wrap context"><div><h2>Narrow the rule.</h2><a href="../../method/" class="link">How we would check the scope <svg class="icon arrow" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a></div><div><p>We’d propose limiting the private service to staff networks. After the change we’d check that guest traffic to the service stops, while staff access and guest internet access both remain available. Other locations would need separate checks.</p><a href="../../inspection-walk/#networks" class="btn">Inspect this point <svg class="icon arrow" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a></div></section>
+ <nav class="wrap turn" aria-label="More inspection areas"><a href="../../inspection-areas/"><svg class="icon arrow" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h18m-8-8 8 8-8 8"/></svg> All areas</a><a href="../../inspection-areas/data-access/">Next &nbsp; / &nbsp; Data access <svg class="icon arrow" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a></nav>
+</main>
+<footer><div class="wrap">
+  <div class="foot-grid"><div><a href="../../" class="brand" aria-label="Aegis home"><img width="42" height="39" src="../../assets/mark.svg" alt="">Aegis</a><p>Defensive cybersecurity</p></div>
+    <nav aria-label="Aegis"><a href="../../">Overview</a><a href="../../inspection-walk/">Inspection walk</a><a href="../../example-report/">Example report</a><a href="../../method/">Method</a><a href="../../about/">About</a></nav>
+    <nav aria-label="Inspection areas"><a href="../../inspection-areas/" aria-current="true">Inspection areas</a><a href="../../inspection-areas/software/">Software</a><a href="../../inspection-areas/networks/" aria-current="page">Networks</a><a href="../../inspection-areas/data-access/">Data access</a></nav>
+    <a class="back" href="#top">Back to top <svg class="icon arrow" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a>
+  </div>
+  <div class="foot-end"><a href="https://markovchainsgroup.com/">A Markov Chains company <svg class="icon arrow" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a></div>
+</div></footer>
+</body>
+</html>

@@ -1,0 +1,341 @@
+:root {
+  --paper: #edf1f5;
+  --ink: #0d1217;
+  --quiet: #465462;
+  --rule: #bdc7d1;
+  --blue: #1f45e0;
+  --gap: clamp(28px, 5vw, 80px);
+  --space: clamp(64px, 7.2vw, 116px);
+  --ease: cubic-bezier(.2,.65,.3,1);
+}
+
+* { box-sizing: border-box; margin: 0 }
+[hidden] { display: none !important }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100% }
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font: 400 18px/1.5 "Schibsted Grotesk", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+h1, h2, h3, strong { font-weight: 500 }
+h1, h2, h3 { line-height: 1.05; text-wrap: balance }
+h1 {
+  font-size: min(6.12vw, 103px);
+  line-height: 1.005;
+  letter-spacing: -.057em;
+}
+h1 span { color: var(--blue) }
+h2 { font-size: clamp(40px, 4vw, 68px); letter-spacing: -.05em }
+p { text-wrap: pretty }
+ul { list-style: none; padding: 0 }
+a { color: inherit; text-decoration: none }
+button { border: none; padding: 0; color: inherit; background: none; font: inherit; cursor: pointer }
+a, button { transition: color .2s, background-color .2s }
+svg { display: block; flex: none }
+.symbols { position: absolute }
+.wrap { width: min(87.5%, 1460px); margin-inline: auto }
+:focus-visible { outline: 2px solid var(--blue); outline-offset: 5px }
+.sr-only, .skip:not(:focus) {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.skip:focus { position: absolute; top: 12px; left: 12px; background: white; padding: 12px 20px; z-index: 3 }
+
+/* Navigation */
+.top, .foot, .brand, .top nav, .back, .action {
+  display: flex;
+  align-items: center;
+}
+.top, .foot { justify-content: space-between }
+.top { padding-block: clamp(19px, 1.84vw, 30px); border-bottom: 1px solid var(--rule) }
+.brand { gap: .45em; font-size: clamp(21px, 1.6vw, 26px); font-weight: 600; letter-spacing: -.035em; line-height: 1.2 }
+.brand svg { width: 1.43em; height: 1.43em; margin-left: -.13em }
+.top nav { gap: clamp(28px, 3vw, 52px) }
+.top nav, .back { font-size: clamp(16px, 1.19vw, 19px); font-weight: 500; letter-spacing: -.012em }
+.top nav a, .back { padding-block: 10px; position: relative }
+.top nav a::after {
+  content: "";
+  position: absolute;
+  bottom: 5px;
+  left: 0;
+  width: 100%;
+  height: 1.5px;
+  background: currentColor;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform .25s var(--ease);
+}
+.top nav a:is(:hover,:focus-visible), .back:is(:hover,:focus-visible) { color: var(--blue) }
+.top nav a:is(:hover,:focus-visible)::after { transform: scaleX(1) }
+
+/* The chain */
+.hero, .about, .principle {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--gap);
+  align-items: center;
+}
+.hero { padding-block: clamp(56px, 5.3vw, 88px) clamp(68px, 6.6vw, 112px) }
+.say p, .profile p, .principle div p {
+  font-size: clamp(18px, 1.47vw, 24px);
+  line-height: 1.5;
+  letter-spacing: -.014em;
+  color: var(--quiet);
+}
+.say p {
+  margin-top: clamp(24px, 2.1vw, 34px);
+  font-size: clamp(19px, 1.58vw, 26px);
+  line-height: 1.42;
+  max-width: 22em;
+  text-wrap: balance;
+}
+.machine { position: relative; isolation: isolate }
+.machine::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: -5% -6% 10%;
+  background: radial-gradient(#a8b6c7 .9px, transparent 1.1px) center / clamp(16px, 1.52vw, 25px) clamp(16px, 1.52vw, 25px);
+  mask-image: radial-gradient(ellipse closest-side, #000 50%, transparent 100%);
+  opacity: .66;
+}
+#chain { width: 100%; overflow: visible }
+.arcs path, #trail { fill: none; stroke-width: 1.6; stroke: #637387 }
+#tip path { fill: #637387 }
+#trail { stroke: var(--blue); stroke-width: 3.2 }
+#dot { fill: var(--blue) }
+.nodes circle {
+  fill: var(--paper);
+  stroke: var(--ink);
+  stroke-width: 1.7;
+}
+.nodes text {
+  text-anchor: middle;
+  transform: translateY(.33em);
+  font-size: 21px;
+  letter-spacing: -.022em;
+  font-weight: 500;
+  fill: var(--ink);
+}
+.nodes circle.ring { fill: none; stroke: var(--blue); stroke-width: 1.4; opacity: 0; transition: opacity .3s }
+.nodes .at .ring { opacity: .42 }
+.nodes .at circle:not(.ring) { fill: var(--blue); stroke: var(--blue) }
+.nodes .at text { fill: white }
+.run {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(20px, 2vw, 36px);
+  padding-top: clamp(18px, 1.5vw, 28px);
+}
+.action {
+  min-height: 50px;
+  padding: 12px 23px;
+  gap: 1.1em;
+  justify-content: space-between;
+  width: fit-content;
+  background: var(--ink);
+  color: white;
+  border-radius: 100px;
+  font-size: clamp(16px, 1.2vw, 19px);
+  font-weight: 500;
+  letter-spacing: -.01em;
+  white-space: nowrap;
+}
+.action svg, .back svg, .group svg { transition: transform .24s var(--ease) }
+#step { min-width: 10.1em }
+#step:not(.restart) path, #step.restart use { display: none }
+#log { min-width: 8.9em; font-size: clamp(15px, 1.15vw, 18px); color: var(--quiet); letter-spacing: -.01em }
+#log strong { color: var(--ink) }
+.action:is(:hover,:focus-visible) { background: var(--blue) }
+.action:not(.restart):is(:hover,:focus-visible) svg { transform: translateX(3px) }
+.action.restart:is(:hover,:focus-visible) svg { transform: rotate(-35deg) }
+.action:active { background: var(--ink) }
+
+/* About */
+.about, .companies { padding-block: var(--space); border-top: 1px solid var(--rule) }
+.profile p { max-width: 26em; margin-top: 1.4em }
+.profile p + p { margin-top: .85em }
+.about { align-items: start }
+.profile p:first-child { margin-top: .3em }
+.profile a { color: var(--blue); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .2em }
+.profile a:is(:hover,:focus-visible) { text-decoration-thickness: 2px }
+.external use { transform-origin: center; transform: rotate(-45deg) }
+
+/* Directory */
+.directory-head { display: flex; align-items: baseline; gap: 16px }
+.directory-head p { color: var(--quiet); font-size: clamp(16px, 1.22vw, 20px); letter-spacing: -.01em }
+.directory-head { justify-content: space-between; margin-bottom: clamp(40px, 4vw, 70px) }
+.group {
+  display: grid;
+  grid-template-columns: 23% 1fr;
+  border-top: 1px solid var(--ink);
+  padding-bottom: clamp(28px, 3vw, 48px);
+  --row: clamp(20px, 1.67vw, 28px);
+  --name: clamp(21px, 1.72vw, 28px);
+}
+.group:last-child { padding-bottom: 0 }
+.group h3 {
+  margin-top: var(--row);
+  padding-right: 20px;
+  font-size: clamp(17px, 1.35vw, 22px);
+  line-height: calc(1.25 * var(--name));
+  letter-spacing: -.018em;
+}
+.group li + li { border-top: 1px solid var(--rule) }
+.group a {
+  display: grid;
+  grid-template-columns: 25% 1fr 1.2em;
+  align-items: center;
+  gap: clamp(16px, 1.45vw, 26px);
+  padding-block: var(--row);
+  position: relative;
+  font-size: clamp(16px, 1.22vw, 20px);
+  line-height: 1.4;
+  letter-spacing: -.01em;
+}
+.group a::before {
+  content: "";
+  position: absolute;
+  inset: 0 -12px;
+  z-index: -1;
+  background: rgb(31 69 224 / 5%);
+  opacity: 0;
+  transition: opacity .2s;
+}
+.group strong { font-size: var(--name); line-height: 1.25; letter-spacing: -.032em }
+.group span { color: var(--quiet); text-wrap: pretty }
+.group a:is(:hover,:focus-visible) { color: var(--blue) }
+.group a:is(:hover,:focus-visible)::before { opacity: 1 }
+.group a:focus-visible { outline: none }
+.group a:focus-visible::before { outline: 2px solid var(--blue); outline-offset: -3px; transition: none }
+.group a:is(:hover,:focus-visible) svg { transform: translateX(4px) }
+.external a:is(:hover,:focus-visible) svg { transform: translate(3px,-3px) }
+
+/* Approach and colophon */
+.approach { background: var(--blue); color: white; padding-block: var(--space) }
+.principle { margin-top: clamp(52px, 5vw, 84px) }
+.principle h3 { font-size: clamp(32px, 3vw, 50px); letter-spacing: -.043em; line-height: 1.12 }
+.principle div p { color: inherit; margin-top: 1.25em; font-size: clamp(17px, 1.33vw, 22px) }
+.formula { font: 400 min(8vw,132px)/1 "STIX Two Text", Georgia, serif; white-space: nowrap }
+.formula sub { font-size: .5em; line-height: 0; vertical-align: -.42em; margin-left: -.1em }
+.foot { gap: 24px; padding-block: clamp(40px, 4vw, 68px) }
+.foot p { display: flex; gap: 2em; font-size: clamp(14px, 1.07vw, 17px); color: var(--quiet) }
+.back { gap: .6em }
+.back svg { transform: rotate(-90deg) }
+.back:is(:hover,:focus-visible) svg { transform: translateY(-3px) rotate(-90deg) }
+
+/* Existing company detail pages share this stylesheet. */
+.one { padding-block: clamp(56px,10vw,136px) }
+.one h1 { font-size: clamp(52px,10vw,148px); overflow-wrap: anywhere }
+.lede { margin-top: 28px; font-size: clamp(19px,1.7vw,23px); line-height: 1.45; color: var(--quiet); max-width: 24em }
+.facts { display: grid; grid-template-columns: 1fr 1fr; gap: 24px var(--gap); margin-top: clamp(44px,6vw,80px); padding-top: 24px; border-top: 1px solid; font-size: 20px }
+.peers { margin-top: clamp(56px,7vw,96px) }
+.peers h2 { font-size: 22px; letter-spacing: -.01em }
+.peers ul { display: flex; flex-wrap: wrap; gap: 4px 28px; margin: 14px 0 22px }
+.peers li a { display: block; padding: 8px 0; font-size: 20px }
+.one a { text-decoration: underline; text-underline-offset: 4px }
+.one a:is(:hover,:focus-visible) { color: var(--blue) }
+/* The error page */
+.error { min-height: 100vh; min-height: 100svh; display: flex; flex-direction: column }
+.nf { flex: 1; display: grid; align-content: center; justify-items: start; gap: clamp(24px,3vw,44px); padding-block: var(--space) }
+.nf p { color: var(--blue); font-weight: 500 }
+.nf svg { transform: rotate(180deg) }
+.nf .action:is(:hover,:focus-visible) svg { transform: translateX(-3px) rotate(180deg) }
+.error .foot { border-top: 1px solid var(--rule) }
+
+/* Smaller screens */
+@media (max-width: 1160px) {
+  :root { --gap: 4vw }
+  .wrap { width: 90% }
+  .group { grid-template-columns: 1fr; padding-block: 22px }
+  .group h3 { margin: 0; font-size: 19px; padding-bottom: 14px }
+  .group a { grid-template-columns: 24% 1fr 20px }
+  .foot p { display: block }
+  .foot p span { display: block }
+}
+@media (max-width: 940px) {
+  .hero { grid-template-columns: 1fr 1.05fr; gap: 3vw }
+  .say p { font-size: 17px }
+  .nodes text { font-size: 23px }
+  .arcs path { stroke-width: 2 }
+  .run { gap: 16px }
+  .action { min-height: 46px; font-size: 15px; padding: 11px 18px; gap: .7em }
+  #log { font-size: 14px }
+  .group a { grid-template-columns: 27% 1fr 20px }
+  .group h3 { font-size: 17px; color: var(--quiet) }
+  .foot .brand { font-size: 19px }
+}
+@media (max-width: 720px) {
+  :root { --space: 56px }
+  .wrap { width: auto; margin-inline: max(5.6vw, 18px) }
+  .brand, .foot .brand { font-size: 19px }
+  .top { padding-block: 13px }
+  .top nav { gap: 4vw; font-size: 14px }
+  .hero, .about, .principle, .facts { grid-template-columns: 1fr }
+  .hero { padding-block: 48px 50px; gap: 34px }
+  h1 { font-size: min(12.7vw, 76px) }
+  h2 { font-size: clamp(36px, 8vw, 46px) }
+  .say p { font-size: clamp(17px, 3.6vw, 21px); margin-top: 20px }
+  .machine { width: min(100%, 460px); justify-self: center }
+  .nodes circle { stroke-width: 2.2 }
+  .nodes text { font-size: 24px }
+  .run { padding-top: 17px; gap: 5vw }
+  .about { gap: 0 }
+  .profile p:first-child, .profile p, .principle div p { font-size: 17px; margin-top: 1.2em }
+  .directory-head { align-items: start; flex-direction: column; margin-bottom: 22px }
+  .group { padding-block: 18px 24px }
+  .group h3 { font-size: 16px; padding-bottom: 5px }
+  .group a {
+    grid-template-columns: 1fr 20px;
+    grid-template-areas: "name link" "description description";
+    gap: 7px 14px;
+    padding-block: 18px;
+  }
+  .group strong { grid-area: name; font-size: clamp(19px, 5vw, 23px) }
+  .group span { grid-area: description; font-size: 15px; max-width: 29em }
+  .group svg { grid-area: link; justify-self: end; width: 18px; height: 18px }
+  .approach h2 { font-size: 24px; letter-spacing: -.025em }
+  .principle { gap: 42px; margin-top: 44px }
+  .formula { font-size: min(16vw, 100px) }
+  .principle h3 { font-size: clamp(29px, 7vw, 38px); text-wrap: pretty }
+  .foot { flex-wrap: wrap; gap: 16px 12px; padding-block: 30px 36px }
+  .foot p { order: 1; width: 100%; font-size: 13px }
+  .back { gap: 6px; font-size: 14px }
+}
+@media (max-width: 490px) {
+  .top { display: block; padding-block: 20px 3px }
+  .top nav { justify-content: space-between; margin-top: 8px; font-size: 15px }
+  .top nav a { padding-block: 12px }
+  .hero { padding-top: 36px; gap: 24px }
+  .machine::before { opacity: .5 }
+  .nodes circle.ring { stroke-width: 2 }
+  .nodes text { font-size: 24.5px }
+  #tip { overflow: visible }
+  #tip path { transform-origin: 10px 5px; transform: scale(1.25) }
+  .arcs path { stroke-width: 2.15 }
+  .group a { column-gap: 10px }
+}
+@media (max-width: 365px) {
+  .nodes text { font-size: 25.5px }
+  .run { gap: 12px }
+  .action { padding-inline: 14px }
+  #step { min-width: 9em }
+  #log { font-size: 13px }
+  .group a { grid-template-columns: 1fr 16px; column-gap: 7px }
+  .group strong { font-size: 18px }
+  .group svg { width: 16px }
+  .foot .brand { font-size: 17px }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto }
+  *, *::before, *::after { transition: none !important }
+}
+@media (forced-colors: active) {
+  .nodes .at .ring { opacity: 1 }
+}

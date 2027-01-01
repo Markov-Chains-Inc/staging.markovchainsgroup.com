@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wall shadow study · Dolivo</title>
+  <meta name="description" content="Set the height of a wall and the distance to a proposed row. Test where the shadow ends as the sun rises.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="canonical" href="https://markovchainsgroup.com/dolivo/shadow-study/">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="../assets/site.css">
+  <script defer src="../assets/solar.js"></script>
+  <script defer src="../assets/draw.js"></script>
+  <script defer src="../assets/site.js"></script>
+</head>
+<body class="wall">
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast" id="top">
+  <div class="wrap">
+    <a href="../" class="logo"><img src="../assets/dolivo.svg" width="166" height="44" alt="Dolivo"></a>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="primary" hidden>Menu<span></span></button>
+    <nav aria-label="Main" id="primary">
+      <a href="../">Overview</a>
+      <a href="../site-designer/">Site designer</a>
+      <a href="../workflow/" aria-current="location">Design studies</a>
+      <a href="../about/">About Dolivo</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<header class="lead wrap"><div class="crumb"><a href="../workflow/">Design studies</a><span>/</span>Wall shadow</div><h1>Wall shadow</h1><p>Will a wall shade the ground at the first row? Set the height and distance, then move the sun.</p></header>
+<section class="wrap wall-bench">
+  <div class="wall-frame grid">
+    <div class="bar"><span>Example · Side view</span><button class="reset text-link" type="button" hidden>Reset</button></div>
+    <svg viewBox="0 0 940 446" fill="none" role="img" aria-labelledby="section-title">
+  <title id="section-title">Side view of a wall, its shadow on level ground and the position of a proposed row</title><defs><pattern id="lined" width="7" height="7" patternUnits="userSpaceOnUse"><path d="M0 7L7 0" stroke="#3c71d0" stroke-width="1.6"/></pattern></defs>
+  <path d="M35 355H918" stroke="#2157bc" stroke-width="2"/>
+  <path d="M35 356H918V370H35Z" fill="url(#lined)" opacity=".46"/>
+  <g id="section-ticks" stroke="#2157bc" stroke-width="1.4"><path d="M200 355v-9M283 355v-9M366 355v-9M449 355v-9M532 355v-9M615 355v-9M698 355v-9M781 355v-9M864 355v-9"/></g>
+  <path id="wedge" d="M200 106V355H631Z" fill="#c6deff" fill-opacity=".7"/>
+  <path id="cast" d="M200 355H631" stroke="#174ba5" stroke-width="9"/>
+  <path id="section-wall" d="M172 355V106H200V355Z" stroke="#2356b4" fill="url(#lined)" stroke-width="2"/>
+  <g id="dimension" transform="translate(0 106)">
+    <path d="M162 0H124M131 -6V6" stroke="#2356b4" stroke-width="1.6"/>
+    <text fill="#154db6" font-size="23" x="118" y="24" text-anchor="end">Wall</text>
+  </g>
+  <path d="M131 106V355M124 355H162" stroke="#2356b4" id="height-line"/>
+  <text id="height-text" x="118" y="162" fill="#154db6" font-size="23" text-anchor="end">3.0 m</text>
+  <path stroke="#ff7a31" stroke-width="1.7" stroke-dasharray="6 5" id="sun-beam" d="M79 7L214 85"/><path d="M64 27L631 355" id="ray" stroke="#ff5508" stroke-width="2.4"/>
+  <circle r="22" cx="64" cy="27" fill="#ff5508" id="study-sun"/>
+  <path d="M553 355A78 78 0 0 1 564 316" stroke="#ff5508" stroke-width="2" id="angle-arc"/>
+  <g id="target" transform="translate(615 0)">
+    <path d="M0 355V109" stroke="#164998" stroke-width="2" stroke-dasharray="6 6"/>
+    <circle cy="355" r="7" stroke="#164998" fill="white" stroke-width="3"/>
+    <text x="0" y="92" text-anchor="middle" font-size="23" fill="#164998">Row line</text>
+  </g>
+  <path id="gap" d="M200 379V404M615 379V404M200 395H615" stroke="#154db6" stroke-width="1.6"/>
+  <text id="gap-text" fill="#154db6" font-size="23" x="407.5" y="426" text-anchor="middle">5.0 m</text>
+  </svg>
+    <div class="result" aria-live="polite"><div>Shadow length <output id="length" for="height elevation">5.20 m</output></div><p id="reach">The shadow extends 0.20 m past the row line.</p></div>
+  </div>
+  <div class="wall-ranges">
+    <div class="adjust"><label for="height">Wall height</label><output id="height-value" for="height">3.0 m</output><input type="range" id="height" min="1" max="5" step="0.5" value="3" disabled></div>
+    <div class="adjust"><label for="elevation">Sun elevation</label><output id="elevation-value" for="elevation">30°</output><input type="range" id="elevation" min="5" max="85" step="1" value="30" disabled></div>
+    <div class="adjust"><label for="distance">Distance to row</label><output id="distance-value" for="distance">5.0 m</output><input type="range" id="distance" min="1" max="10" step="0.5" value="5" disabled></div>
+  </div>
+</section>
+<section class="wrap wall-note">
+  <h2>From the wall to the ground</h2>
+  <p>This separate example looks straight along the shadow. The ground is level. The drawing rescales to keep the whole triangle in view.</p>
+  <p class="formula">Shadow length = wall height ÷ tan(sun elevation)</p>
+  <p>The row line marks a point on the ground. A raised panel here could still catch direct sunlight. For the tilted panels on your example site, see <a href="../workflow/shading/">row shading</a>.</p>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div><a href="../" class="logo"><img src="../assets/dolivo.svg" width="166" height="44" alt="Dolivo"></a><p>Solar Site Studio</p></div>
+      <nav aria-label="Dolivo pages"><a href="../">Overview</a>
+      <a href="../site-designer/">Site designer</a>
+      <a href="../workflow/" aria-current="location">Design studies</a>
+      <a href="../about/">About Dolivo</a></nav>
+      <nav aria-label="Studies"><a href="../workflow/site-layout/">Site layout</a> <a href="../workflow/shading/">Row shading</a> <a href="../workflow/energy/">Energy output</a> <a href="../shadow-study/" aria-current="page">Wall shadow</a></nav>
+      <svg aria-hidden="true" class="end-mark" viewBox="0 0 120 120">
+      <g fill="none" stroke="currentColor"><circle cx="60" cy="60" r="57" stroke-dasharray="1 5"/><circle cx="60" cy="60" r="47"/><path d="M60 70v47M51.34 55 10.64 31.5M68.66 55l40.7-23.5"/></g>
+      <circle cx="60" cy="60" r="5" fill="#ff5508"/>
+    </svg>
+    </div>
+    <div class="bottom"><a href="https://markovchainsgroup.com/">A Markov Chains company</a><a href="#top">Back to top ↑</a></div>
+  </div>
+</footer>
+</body>
+</html>

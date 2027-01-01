@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Two sides of the marketplace — Holon</title>
+  <meta name="description" content="See how a frame’s memory needs and a machine owner’s limits could determine a match. Compare three example computers.">
+  <meta name="theme-color" content="#f1eff8">
+  <link rel="canonical" href="https://markovchainsgroup.com/holon/marketplace/">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;450;500;550;600;650;700&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="../assets/site.css">
+  <script defer src="../assets/site.js"></script>
+</head>
+<body class="market">
+  <a class="skip" href="#main">Skip to content</a>
+  <header id="top">
+    <div class="wrap head">
+      <a href="../" class="mark" aria-label="Holon home"><img src="../assets/holon.svg" width="148" height="38" alt="Holon"></a>
+      <button class="menu interactive" aria-controls="primary" aria-expanded="false">Menu <svg class="icon menu" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M2 8h20M2 16h20"/></svg></button>
+      <nav id="primary" aria-label="Main">
+        <a href="../" class="home-link">Overview</a>
+        <a href="../marketplace/" class="market-link" aria-current="page">Marketplace</a>
+        <div class="roles">
+          <a href="../marketplace/need/" class="need-link"><svg class="icon need" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M12 2v12m-5-5 5 5 5-5M4 14v6h16v-6"/></svg>I need compute</a>
+          <a href="../marketplace/have/" class="have-link"><svg class="icon have" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M12 15V3M7 8l5-5 5 5M4 14v6h16v-6"/></svg>I have compute</a>
+        </div>
+        <a href="../how-it-works/" class="maker-link">Match maker</a>
+        <a href="../plan/" class="plan-link">The plan</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <div class="wrap intro">
+        
+        <h1>Two sides of one job</h1>
+        <p>Holon would match the work you need done with the computing power someone else chooses to share.</p>
+    </div>
+    <section class="comparison">
+      <div class="wrap look">
+        <div class="side">
+          <img class="desk-image" src="../assets/desk.svg" alt="Animator working on a frame of a plane in flight">
+          <a href="../marketplace/need/" class="need-link"><svg class="icon need" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M12 2v12m-5-5 5 5 5-5M4 14v6h16v-6"/></svg>I need compute</a>
+        </div>
+        <div class="compare">
+          <span class="note">Example · One frame</span>
+          <h2>Would it fit?</h2>
+          <div class="criterion">Memory needed</div>
+          <div class="pills" role="group" data-choice="ram" aria-label="Memory needed per frame"><button data-value="4" aria-pressed="false" disabled>4 GB</button><button data-value="8" aria-pressed="true" disabled>8 GB</button><button data-value="16" aria-pressed="false" disabled>16 GB</button></div>
+          <div class="criterion">Available computer</div>
+          <div class="pills" role="group" data-choice="machine" aria-label="Choose a machine"><button data-value="studio" aria-pressed="true" disabled>Studio</button><button data-value="lab" aria-pressed="false" disabled>Lab</button><button data-value="office" aria-pressed="false" disabled>Office</button></div>
+          <div class="verdict" role="status">
+            <strong>Yes, with 4 GB to spare.</strong>
+            <p>The studio offers 12 GB. This frame needs 8 GB.</p>
+          </div>
+        </div>
+        <div class="side">
+          <img class="chosen-room" src="../assets/studio.svg" alt="A computer available for rendering">
+          <a href="../marketplace/have/" class="have-link"><svg class="icon have" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M12 15V3M7 8l5-5 5 5M4 14v6h16v-6"/></svg>I have compute</a>
+        </div>
+      </div>
+      <div class="wrap match-caption"><p>This example assumes the software, processor and time all fit. What happens when several frames compete for the same memory?</p>
+      <a href="../how-it-works/?machine=studio&amp;ram=8" class="button" data-example>Match a whole job<svg class="icon right" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div>
+      <noscript><p class="wrap">The office offers 4 GB and the lab offers 24 GB. An 8 GB frame would fit in the lab but exceed the office limit.</p></noscript>
+    </section>
+    <section class="paths wrap">
+      <div><h2>Running a job</h2>
+        <p>A test on your own computer can tell you how much memory one frame uses. If the scene is large, copying it to several computers could take longer than rendering it locally.</p>
+        <a href="../marketplace/need/" class="text-link">Size an animation job</a>
+      </div>
+      <div><h2>Sharing a computer</h2>
+        <p>Leave room for the work you still need to do. A computer with enough memory for two frames might only have enough spare cores for one.</p>
+        <a href="../marketplace/have/" class="text-link">Choose what to share</a>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">
+      <div class="footlinks">
+        <a href="../" class="mark" aria-label="Holon home"><img src="../assets/holon.svg" width="148" height="38" alt="Holon"></a>
+        <nav aria-label="Footer">
+          <div><a href="../marketplace/" class="market-link" aria-current="page">Marketplace</a><a href="../marketplace/need/" class="need-link">I need compute</a><a href="../marketplace/have/" class="have-link">I have compute</a></div>
+          <div><a href="../" class="home-link">Overview</a><a href="../how-it-works/" class="maker-link">Match maker</a><a href="../plan/" class="plan-link">The plan</a></div>
+        </nav>
+        <a href="#top">Back to top <svg class="icon up" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M12 5v15M5 12l7-7 7 7"/></svg></a>
+      </div>
+      <a class="company" href="https://markovchainsgroup.com/">A Markov Chains company <svg class="icon exit" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19 19 5M7 5h12v12"/></svg></a>
+    </div>
+  </footer>
+</body>
+</html>

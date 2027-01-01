@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lost connections — Tessel</title>
+  <meta name="description" content="Pack a bag while offline and reconnect to see changes reach a second copy of the list.">
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400..700&amp;family=Geist+Mono:wght@400..600&amp;display=swap">
+  <link rel="stylesheet" href="../../assets/site.css">
+  <script src="../../assets/apps.js" defer></script>
+  <script src="../../assets/site.js" defer></script>
+  <script src="../../assets/studies.js" defer></script>
+
+  <link rel="canonical" href="https://markovchainsgroup.com/tessel/anatomy/data/">
+</head>
+<body data-page="sync" data-root="../../">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead frame">
+    <a class="brand" href="../../" aria-label="Tessel home"><svg aria-hidden="true" width="36" height="36" viewBox="0 0 40 40" fill="currentColor"><path d="M20 0 40 10 20 20 0 10ZM0 14 18 23V39L10 35V24L0 19ZM40 14 22 23V39L30 35V24L40 19Z"/></svg>Tessel</a>
+    <button type="button" class="menu" aria-expanded="false" aria-controls="navigation" hidden>Menu <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8h20"/><path d="M2 16h20"/></svg></button>
+    <nav aria-label="Main" id="navigation"><a href="../../">Overview</a><a href="../../anatomy/" aria-current="location">Make an app</a><a href="../../approach/">Approach</a><a href="../../studio/">Studio</a></nav>
+  </header>
+  <main id="main">
+    <noscript><p class="frame notice">This is a static example. Enable JavaScript to try the controls.</p></noscript>
+    
+  <header class="frame chapter"><a class="back" href="../"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12H4m7-7-7 7 7 7"/></svg> Make an app</a><h1>Lost connections</h1><p>Pack a bag offline. Reconnect to see which changes reach the other copy of your list.</p></header>
+  <section class="frame study">
+    <div class="studybar"><span class="mono">Example / Packing list</span><div class="choices" role="group" aria-label="Simulated connection"><button disabled type="button" data-connect="0" aria-pressed="true"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9q9-8 18 0M6 13q6-6 12 0m-9 4q3-3 6 0m-3 3v.2"/></svg>Online</button><button disabled type="button" data-connect="1" aria-pressed="false"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9q9-8 18 0M6 13q6-6 12 0m-9 4q3-3 6 0m-3 3v.2M3 3l18 18"/></svg>Offline</button></div><button disabled id="reset" class="restart"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10a8 8 0 1 1 1 7M4 4v6h6"/></svg> Reset</button></div>
+    <div class="sync-lab gridfield"><span class="corners" aria-hidden="true"></span>
+      <div class="local"><h2>On this device</h2><div id="on-device"><div class="checklist"><button disabled type="button" data-pack="0" aria-pressed="false"><span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg></span>T-shirt</button><button disabled type="button" data-pack="1" aria-pressed="false"><span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg></span>Toothbrush</button><button disabled type="button" data-pack="2" aria-pressed="false"><span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg></span>Charger</button><button disabled type="button" data-pack="3" aria-pressed="false"><span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg></span>Socks</button></div></div></div>
+      <div class="bridge"><img src="../../assets/bag.svg" width="370" height="268" alt="A suitcase and camera"><div><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9q9-8 18 0M6 13q6-6 12 0m-9 4q3-3 6 0m-3 3v.2"/></svg></div><p class="mono">Up to date</p></div>
+      <div class="receipt"><h2>On the server</h2><ul><li>T-shirt <span>—</span></li><li>Toothbrush <span>—</span></li><li>Charger <span>—</span></li><li>Socks <span>—</span></li></ul><p>0 of 4 packed</p></div>
+    </div>
+    <p class="report">Both copies match. Go offline and check an item.</p>
+  </section>
+  <section class="frame reason"><h2>Keep the latest choice</h2><p>Check an item offline, then uncheck it. The copies already agree, so there’s nothing to send. This example simulates both copies in your browser. A real app would need to keep pending changes through a restart.</p><a class="text-link" href="../?idea=pack&amp;step=3">Try the packing list</a></section>
+    <div class="sr" role="status" id="reading"></div>
+  </main>
+  <footer class="frame">
+    <div><a class="brand" href="../../" aria-label="Tessel home"><svg aria-hidden="true" width="36" height="36" viewBox="0 0 40 40" fill="currentColor"><path d="M20 0 40 10 20 20 0 10ZM0 14 18 23V39L10 35V24L0 19ZM40 14 22 23V39L30 35V24L40 19Z"/></svg>Tessel</a><a class="group-link" href="https://markovchainsgroup.com/">A Markov Chains company</a></div>
+    <nav aria-label="Footer"><div><a href="../../">Overview</a><a href="../../approach/">Approach</a><a href="../../studio/">Studio</a></div><div><a href="../../anatomy/" aria-current="location">Make an app</a><a href="../../anatomy/interface/">Larger text</a><a href="../../anatomy/logic/">Accidental taps</a><a href="../../anatomy/data/" aria-current="page">Lost connections</a></div></nav>
+  </footer>
+</body>
+</html>

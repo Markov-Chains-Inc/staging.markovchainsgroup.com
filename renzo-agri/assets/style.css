@@ -1,0 +1,815 @@
+:root {
+  --paper: #f9f7ee;
+  --straw: #eeebdb;
+  --forest: #29351f;
+  --olive: #475532;
+  --ink: #30382b;
+  --muted: #59614e;
+  --line: #c7c9b8;
+  --sienna: #854823;
+  --serif: "Newsreader", "Times New Roman", serif;
+  --sans: "DM Sans", "Avenir Next", Arial, sans-serif;
+  --gutter: clamp(22px, 5%, 116px);
+  --header: clamp(76px, 5.8vw, 98px);
+  --space: clamp(64px, 8vw, 134px);
+  --wrap: min(calc(100% - 2 * var(--gutter)), 1280px);
+}
+* { box-sizing: border-box }
+body, h1, h2, h3, p, figure, ol, ul { margin: 0 }
+body {
+  color: var(--ink);
+  background: var(--paper);
+  font: 400 18px/1.58 var(--sans);
+  -webkit-font-smoothing: antialiased;
+}
+h1, h2, h3, .brand, .guide-links a {
+  color: var(--forest);
+  font-family: var(--serif);
+  font-weight: 400;
+  line-height: 1.04;
+  letter-spacing: -.045em;
+  text-wrap: balance;
+}
+h1 { font-size: clamp(68px, 8vw, 122px) }
+h2 { font-size: clamp(45px, 4.7vw, 78px) }
+h3 { font-size: clamp(31px, 3vw, 48px); letter-spacing: -.03em }
+p { text-wrap: pretty }
+h2 + p, h3 + p { margin-top: 20px }
+a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: .22em }
+a:hover { text-decoration: none }
+:focus-visible { outline: 3px solid #99601c; outline-offset: 5px }
+img { display: block; width: 100%; height: auto }
+button { font: inherit; color: inherit; cursor: pointer; border: 0; background: none; padding: 0 }
+button, a, summary { touch-action: manipulation }
+[hidden] { display: none !important }
+::selection { color: var(--forest); background: #f6dc93 }
+.icon { display: inline-block; flex: none; width: 1.32em; height: 1.32em; vertical-align: middle }
+.wrap { width: var(--wrap); margin-inline: auto }
+.skip {
+  position: absolute;
+  z-index: 9;
+  top: -90px;
+  left: 20px;
+  background: var(--forest);
+  color: white;
+  padding: 12px 20px;
+}
+.skip:focus { top: 10px }
+.button {
+  background: #35452a;
+  color: var(--paper);
+  font-size: 16px;
+  font-weight: 500;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  padding: 14px 24px;
+  gap: 20px;
+  border-radius: 3px;
+  transition: background .2s;
+  text-decoration: none;
+}
+.button:hover { background: #4b6038 }
+.button .icon { transition: transform .25s }
+.button:hover .icon { transform: translateX(4px) }
+.link {
+  display: inline-block;
+  font-weight: 500;
+  font-size: 17px;
+  color: var(--olive);
+  text-underline-offset: 6px;
+  margin-top: 28px;
+}
+.link:hover { text-decoration: underline; color: var(--sienna) }
+
+/* The masthead */
+.masthead { position: relative; z-index: 5 }
+.mast-inner {
+  width: min(calc(100% - var(--gutter) * 2), 1700px);
+  margin-inline: auto;
+  min-height: var(--header);
+  display: grid;
+  place-items: center;
+  grid-template-columns: 1fr auto 1fr;
+  border-bottom: 1px solid #44513038;
+}
+.brand {
+  display: inline-flex;
+  align-items: center;
+  color: var(--forest);
+  gap: 10px;
+  text-decoration: none;
+  white-space: nowrap;
+  font-weight: 500;
+  font-size: clamp(35px, 2.8vw, 46px);
+  letter-spacing: -.055em;
+}
+.brand img { width: 1.36em; margin-top: -.15em }
+.masthead .brand { grid-area: 1/2; padding-top: .14em }
+#navigation { display: contents }
+.nav-start, .nav-end, .guide-nav {
+  display: flex;
+  align-items: center;
+}
+.nav-start, .nav-end { gap: clamp(25px, 3.3vw, 54px) }
+.nav-start { grid-area: 1/1; justify-self: start }
+.nav-end { grid-area: 1/3; justify-self: end }
+.guide-nav { position: relative }
+.nav-toggle, .guide-nav button { display: none }
+.enhanced .guide-nav button { display: grid; place-items: center; width: 34px; height: 42px; margin: 0 -12px 0 -2px }
+.guide-nav .icon { width: 16px; height: 16px; stroke-width: 2 }
+.guide-nav button:focus-visible {outline-offset:-3px}
+.guide-nav button[aria-expanded="true"] .icon { transform: rotate(180deg) }
+#navigation a, .nav-toggle {
+  color: var(--forest);
+  font-weight: 500;
+  font-size: clamp(16px, 1.22vw, 19px);
+  line-height: 1.5;
+  text-decoration: none;
+  padding: 10px 0;
+}
+#navigation a:hover, #navigation [aria-current], .current > a {
+  text-decoration: underline !important;
+  text-underline-offset: 7px;
+  text-decoration-thickness: 1.5px;
+}
+#topics {
+  position: absolute;
+  left: -22px;
+  top: 100%;
+  padding: 8px 22px;
+  width: 200px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  box-shadow: 0 10px 26px #29351f10;
+}
+#topics a { display: block }
+#topics a+a { border-top: 1px solid var(--line) }
+
+footer {
+  color: var(--paper);
+  background: var(--forest);
+  font-size: 16px;
+}
+footer .brand { color: var(--paper) }
+footer .brand img { filter: brightness(0) invert(97%) sepia(8%) }
+footer p { color: #d3d7be; margin: 12px 0 0 }
+footer a { text-decoration: none }
+footer a:not(.brand):hover { text-decoration: underline }
+footer :focus-visible { outline-color: var(--paper) }
+.footer-main {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 24px;
+  padding: clamp(52px, 6vw, 94px) 0;
+}
+.footer-main nav { display: flex; flex-direction: column; align-items: flex-start; gap: 10px }
+.footer-end {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 26px;
+  padding: 27px 0;
+  border-top: 1px solid #ffffff45;
+}
+.footer-end .icon { margin-left: 8px; transform: rotate(-90deg); width: 18px }
+@media (max-width: 760px) {
+  :root { --header: 78px }
+  body { font-size: 17px }
+  .mast-inner { display: flex; justify-content: space-between; flex-wrap: wrap }
+  .brand { font-size: 32px; gap: 6px }
+  .masthead .brand { min-height: var(--header) }
+  .enhanced .nav-toggle { display: flex; align-items: center; gap: 10px; min-height: 44px }
+  .nav-toggle .close, .menu-open .nav-toggle .menu { display: none }
+  .menu-open .nav-toggle .close { display: block }
+  #navigation {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 4px 0 16px;
+  }
+  .enhanced #navigation {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    padding: 8px var(--gutter) 24px;
+    background: var(--paper);
+    box-shadow: 0 14px 20px #32452016;
+  }
+  .menu-open #navigation, .menu-open .nav-start, .menu-open .nav-end { display: block; width: 100% }
+  .nav-start, .nav-end { gap: 14px }
+  .menu-open #navigation a { padding-block: 13px; display: block; font-size: 21px }
+  .menu-open .nav-start > a, .menu-open .nav-end > div { border-bottom: 1px solid var(--line) }
+  .guide-nav { flex-wrap: wrap; justify-content: space-between }
+  .enhanced .guide-nav button { width: 50px; height: 50px; margin: 0 }
+  .guide-nav .icon { width: 22px; height: 22px }
+  #topics { position: static; border: 0; width: 100%; box-shadow: none; padding-block: 0 }
+  .menu-open #topics a { font-size: 18px; padding-block: 10px }
+  .footer-main { grid-template-columns: 1fr 1fr; gap: 35px }
+  .footer-main > div { grid-column: 1/-1 }
+  .footer-end { gap: 12px }
+}
+/* Interior spreads */
+.page-heading, .water-heading, .soil-title { text-align: center }
+.page-heading { padding-block: clamp(55px, 6.5vw, 114px) clamp(34px, 4vw, 72px) }
+.page-heading p, .water-heading p, .soil-title > p, .terrain-text > p, .plan-thinking > .wrap > p {
+  max-width: 615px;
+  margin: 15px auto 0;
+  font-size: clamp(18px, 1.55vw, 23px);
+  line-height: 1.5;
+}
+.trail { display: flex; gap: 14px; padding-block: clamp(24px, 3vw, 50px); color: var(--muted); font-size: 16px }
+.trail a { text-decoration: none }
+.trail a:hover { text-decoration: underline }
+.trail [aria-current] { color: var(--forest) }
+.reading { margin-inline: auto; width: min(710px, 100% - var(--gutter) * 2) }
+.reading p+p, .season-entry p+p { margin-top: 14px }
+.grain { position: relative; isolation: isolate }
+figcaption:not(.soil-profile figcaption), .caption {
+  font-size: 16px;
+  text-align: center;
+  margin: 16px auto 0;
+  color: var(--muted);
+}
+.panels { display: flex; gap: clamp(3px, .4vw, 8px); height: clamp(230px, 31vw, 466px) }
+.plan-status { max-width: 820px; padding-block: var(--space) }
+.plan-status h2 { text-align: center }
+.plan-status dl { margin-block: 40px 30px; border-top: 1px solid var(--line) }
+.plan-status dl div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 18px 0;
+  border-bottom: 1px solid var(--line);
+}
+.plan-status dd { font: 400 clamp(27px, 2.4vw, 38px)/1.3 var(--serif); color: var(--olive); margin: 0; letter-spacing: -.03em }
+.plan-status > p { max-width: 630px }
+.plan-thinking, .soil-notes, .ground-check { background: var(--straw); padding-block: var(--space) }
+.plan-thinking .wrap { max-width: 1080px }
+.plan-thinking h2, .plan-thinking > .wrap > p { text-align: center }
+.considerations { display: grid; grid-template-columns: 1fr 1fr; gap: 8%; margin-top: 55px }
+.considerations > div { padding-top: 32px; border-top: 1px solid #a7a891 }
+.considerations h3 { font-size: clamp(31px, 2.6vw, 40px) }
+
+/* Soil cutaway and sample notes */
+.soil-title, .water-heading { padding-block: 22px clamp(45px, 5vw, 86px) }
+.soil-profile {
+  display: grid;
+  grid-template-columns: minmax(0,1fr) minmax(0, .88fr);
+  align-items: center;
+  gap: 9%;
+  max-width: 1120px;
+  margin-inline: auto;
+}
+.cutaway { mask-image: linear-gradient(to bottom, transparent, black 4%) }
+.cutaway::after { top: 22% }
+.soil-profile figcaption { padding-top: 15% }
+.soil-profile figcaption > div { position: relative; padding: 14px 0 }
+.soil-profile figcaption > div::before {
+  content: "";
+  position: absolute;
+  width: 27%;
+  top: 35px;
+  left: -32%;
+  border-top: 1px solid #564c32;
+  box-shadow: 0 -1px 0 #fffbea;
+}
+.soil-profile h2 { font-size: clamp(32px, 3.1vw, 46px); color: #77452c }
+.soil-profile p { margin-top: 8px }
+.soil-page .wrap > .caption { margin: 28px 0 var(--space) }
+details { border-block: 1px solid var(--line) }
+details + details { border-top: 0 }
+summary {
+  list-style: none;
+  cursor: pointer;
+  padding-block: 21px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  font-weight: 500;
+}
+summary::-webkit-details-marker { display: none }
+summary::after {
+  content: "";
+  background: linear-gradient(currentColor 0 0) center / 100% 1.5px no-repeat, linear-gradient(currentColor 0 0) center / 1.5px 100% no-repeat;
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+details[open] summary::after { background-size: 100% 1.5px, 0 0 }
+summary:hover { color: var(--sienna) }
+details p { padding-bottom: 28px }
+.soil-notes details:first-of-type { margin-top: 38px }
+.soil-notes summary { font: 400 32px/1.25 var(--serif); letter-spacing: -.035em }
+
+/* Water study */
+.calculator {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: #e4ede8;
+  max-width: 1140px;
+  margin-inline: auto;
+}
+.rain-picture { display: grid; grid-template-columns: 100%; place-content: center; justify-items: center; text-align: center; padding: 6%; background: #d3e4e2 }
+.rain-picture .caption { margin-top: 30px; color: #374b49 }
+.rain-controls { padding: clamp(30px, 4vw, 64px) }
+.rain-controls h2 { font-size: clamp(42px, 3.75vw, 64px) }
+.rain-controls .caption { text-align: left; margin-top: 4px }
+.quantity { margin-top: 22px }
+.quantity p { margin-bottom: 8px; font-size: 16px; font-weight: 500 }
+.options { display: grid; grid-template-columns: repeat(4,1fr); gap: 6px }
+.options button, .layers button {
+  padding: 10px 3px;
+  border: 1px solid #728787;
+  color: #25444a;
+  font-size: 16px;
+  font-weight: 500;
+  transition: background .2s;
+}
+.options button:hover, .layers button:hover { background: #c6d9d9 }
+.options button[aria-pressed="true"], .layers button[aria-pressed="true"] { background: #284d53; border-color: #284d53; color: #fff }
+.answer { margin-top: 30px; padding-top: 22px; border-top: 1px solid #91aaa6 }
+.answer p { font-size: 16px }
+#litres { margin-block: 9px 0; font: 400 clamp(37px, 3.65vw, 59px)/1.2 var(--serif); letter-spacing: -.045em; color: #22484f }
+.formula { border-top: 0; max-width: 1140px; margin: 0 auto }
+.formula p { max-width: 740px }
+.water-notes { padding-block: var(--space) }
+.water-notes h3 { margin-top: 36px; font-size: clamp(32px, 3vw, 42px) }
+.water-notes h3+p { margin-top: 14px }
+
+/* Terrain layers */
+.terrain-layout { display: grid; grid-template-columns: 1fr 1.24fr; align-items: center; gap: 6%; padding-block: 35px var(--space) }
+.terrain-text h1 { font-size: clamp(65px, 6.9vw, 110px) }
+.terrain-text > p { max-width: 460px; margin-left: 0 }
+.layers { display: flex; gap: 12px; margin: 30px 0 }
+.layers button { padding: 10px 16px; display: inline-flex; align-items: center; gap: 10px }
+.layers button[aria-pressed="true"]:first-child { background: #744d36; border-color: #744d36 }
+.layers button::before { content: ""; width: 11px; height: 11px; border: 1px solid currentColor }
+.layers [aria-pressed="true"]::before { background: currentColor; box-shadow: inset 0 0 0 2px #284d53 }
+.layers [aria-pressed="true"]:first-child::before { box-shadow: inset 0 0 0 2px #744d36 }
+.map-key { border-top: 1px solid var(--line); padding-top: 29px; margin-top: 30px }
+.map-key h2 { font-size: 36px }
+.map-key p { margin-top: 12px; font-size: 17px }
+.map-layers { position: relative }
+.map-layers img:not(:first-child) { position: absolute; inset: 0 }
+.field-map figcaption { margin-top: 25px }
+
+@media (max-width: 1000px) {
+  .soil-profile figcaption { padding-top: 0 }
+  .soil-profile figcaption > div::before { width: 15%; left: -18% }
+  .soil-profile p { font-size: 16px }
+  .calculator { grid-template-columns: 1fr 1.4fr }
+  .rain-controls { padding: 28px }
+  .terrain-layout { gap: 4%; grid-template-columns: 1fr 1.05fr }
+  .layers button { padding-inline: 11px }
+}
+@media (max-width: 760px) {
+  .considerations, .calculator, .soil-profile, .terrain-layout, .season-entry, .season-entry:nth-child(even) { grid-template-columns: 1fr; gap: 0 }
+  .plan-status dl { margin-block: 25px }
+  .considerations { gap: 40px; margin-top: 36px }
+  .panels { height: 51vw }
+  .soil-title, .water-heading { padding-top: 18px }
+  .soil-title h1 { font-size: clamp(58px, 14vw, 80px) }
+  .cutaway { width: min(100%, 440px); margin: 0 auto 34px }
+  .soil-profile figcaption > div { border-top: 1px solid var(--line); padding: 20px 0 }
+  .soil-profile figcaption > div::before { display: none }
+  .soil-page .wrap > .caption { text-align: left; margin-top: 14px }
+  .rain-picture { padding: 22px 10px }
+  .rain-picture img { width: 75%; max-width: 300px; margin-inline: auto }
+  .rain-picture .caption { margin-top: 20px }
+  .rain-controls { padding: 30px 14px }
+  .rain-controls h2 { font-size: 38px }
+  .options { gap: 4px }
+  .options button { padding-inline: 0; font-size: 16px }
+  .terrain-layout { padding-top: 20px }
+  .terrain-text { display: contents }
+  .terrain-text > p { max-width: none }
+  .map-key { order: 1 }
+  .layers { justify-content: center }
+  .field-map { margin: 18px auto 0; max-width: 520px }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition: none !important; animation: none !important }
+}
+
+.grain::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url(paper.svg);
+  opacity: .28;
+  mix-blend-mode: multiply;
+  pointer-events: none;
+}
+/* The view down the valley */
+.front { position: relative; isolation: isolate; height: clamp(545px, 42.5vw, 880px); overflow: hidden }
+.intro { width:min(calc(100% - var(--gutter) * 2),1700px); padding-top: clamp(33px, 3vw, 72px) }
+.intro h1 { font-size: clamp(78px, 7.3vw, 148px); line-height: 1; letter-spacing: -.055em }
+.intro em { letter-spacing: -.035em }
+.intro p { font-size: clamp(18px, 1.45vw, 24px); max-width: 26em; line-height: 1.4; margin-top: 7px; letter-spacing: -.014em }
+.vista {
+  --sky: #d3e3df;
+  --sun: #efbf69;
+  --light: #f9efd4;
+  --air: var(--paper);
+  position: absolute;
+  inset: 0;
+  background: url(birds.svg) 64% 20% / 10% auto no-repeat, linear-gradient(var(--air),var(--sky) 27%,var(--light) 51%);
+  overflow: hidden;
+}
+.front .vista { z-index: -1 }
+@media (min-width:1650px) {
+  .front .vista {background-position:70% 19%,center}
+}
+@media (min-width:761px) and (max-width:860px) {
+  .masthead .brand {font-size:30px}
+  .nav-start,.nav-end {gap:19px}
+}
+[data-view="spring"] .vista { --sky:#cee6e7; --sun:#f3d285 }
+[data-view="autumn"] .vista { --sky:#f4ddbf; --sun:#ef9f60; --light:#ffedc2 }
+[data-view="winter"] .vista { --sky:#c5d5da; --sun:#fffbe7; --light:#e4e8e6 }
+.vista img { position: absolute; width: 100%; bottom: 0 }
+.valley { height: 81% }
+.fields { height: 58.82% }
+.sun { position: absolute; top: 14%; left: 78%; width: 8.5%; aspect-ratio: 1; background: var(--sun); border-radius: 50%; transition: background .5s }
+.front .vista::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: radial-gradient(ellipse 63% 52% at 9% -2%,var(--paper) 24%, #f9f7eef2 53%,#f9f7ee00 95%);
+}
+.vista.grain::after { z-index: 2; opacity: .23 }
+.pin {
+  position: absolute;
+  z-index: 1;
+  white-space: nowrap;
+  background: var(--paper);
+  color: var(--forest);
+  box-shadow: 0 2px 9px #2a251a4d;
+  border: 1px solid var(--paper);
+  padding: 7px 13px 7px 9px;
+  line-height: 1.3;
+  font-size: 16px;
+  display: flex;
+  gap: 9px;
+  align-items: center;
+  border-radius: 3px;
+  transform: translate(-50%,-50%);
+  transition: background .2s, color .2s;
+}
+.pin b { font-weight: 500 }
+.pin span { font: 500 16px/1 var(--serif); padding: 4px 0 1px; border: 1px solid #6b744f80; border-radius: 50%; width: 24px; height: 24px }
+.pin[aria-pressed="true"], .pin:hover { background: var(--forest);color: #fffcf1 }
+.pin[aria-pressed="true"] span, .pin:hover span { border-color: #f3d797; color: #f3d797 }
+.pin:focus-visible { outline: 4px solid white; box-shadow: 0 0 0 8px var(--forest); outline-offset: 2px }
+.front .pin::before, .front .pin::after { content: ""; position: absolute; left: 50%; transform: translateX(-50%); background: #fffbea; box-shadow: 0 1px 2px #33271873 }
+.front .pin::before { top: 100%; height: 20px; width: 2px }
+.front .pin::after { top: calc(100% + 15px); width: 7px; height: 7px; border-radius: 50%; border: 2px solid var(--paper); background: #384528 }
+.front .pin[aria-pressed="true"]::after { box-shadow: 0 0 0 5px #fffbe76b }
+.front [data-plot="A"] { top: 58%; left: 20% }
+.front [data-plot="B"] { top: 57%; left: 54% }
+.front [data-plot="C"] { top: 54%; left: 86% }
+.dock { border-bottom: 1px solid var(--line) }
+.dock .wrap { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: clamp(20px, 4vw, 86px); padding-block: clamp(19px,1.7vw,36px) }
+.season-dial > span, .tool-bar > span { font-size: 16px; color: var(--muted) }
+.season-dial > span { display: block; margin-bottom: 1px }
+.season-switch { display: flex; align-items: stretch; gap: clamp(14px,1.95vw,38px) }
+.season-switch button {
+  position: relative; min-height: 42px; font-size: 16px; color: var(--muted); display: flex; align-items: center; gap: 7px;
+}
+.season-switch button::after { content:""; position:absolute; inset:auto 0 0; height:2px; transition: background .2s }
+.season-switch [aria-pressed="true"], .season-switch button:hover { color:var(--forest); font-weight:500 }
+.season-switch [aria-pressed="true"]::after { background: #8c5c23 }
+.season-switch [aria-pressed="true"] .icon { color: #a65914 }
+.season-switch button:hover::after { background: var(--forest) }
+.season-switch .icon { width: 21px; height: 21px }
+.plot-reading { padding: 6px 0 4px clamp(20px,4vw,86px); border-left: 1px solid var(--line) }
+.plot-reading h2 { font-size: clamp(28px,2.3vw,40px); letter-spacing: -.025em }
+.plot-reading p { margin-top: 4px; font-size: 16px; color: var(--muted) }
+.dock .button { white-space: nowrap }
+.grow, .return .wrap { display: grid; grid-template-columns: 1fr 1fr; gap:8%; align-items:center }
+.grow { padding-block: var(--space) }
+.grow-text, .return .wrap > div { max-width: 530px }
+.specimen { position: relative; isolation: isolate }
+.specimen::before { content:""; position:absolute; z-index:-1; inset: 9%; border-radius:50%; background-color:#eee9d4 }
+.sequence { list-style:none; margin:32px 0 0; padding:0; font-size:17px }
+.sequence li { display:grid;grid-template-columns:30% 1fr; align-items:baseline; border-bottom:1px solid var(--line); padding: 13px 0 }
+.sequence li:first-child {border-top:1px solid var(--line)}
+.sequence span { font: italic 25px var(--serif); color:var(--olive) }
+.return { background:#eae8d8; overflow:hidden }
+.return .wrap {align-items: end}
+.return .wrap > div:first-child { padding: var(--space) 0; align-self:center }
+.root-picture {width:100%;aspect-ratio:1.22;overflow:hidden}
+.root-picture::after {top:24%}
+.intention { display:flex; align-items:center; justify-content:space-between; padding-block:54px; gap:32px }
+.intention p { max-width: 820px; font:400 clamp(28px,2.5vw,40px)/1.2 var(--serif);letter-spacing:-.03em }
+.intention a { margin:0;white-space:nowrap }
+@media (min-width:1100px) and (max-height:800px) {
+  .front {height:clamp(524px,calc(100svh - 198px),44vw)}
+  .intro {padding-top:31px}
+  .intro h1 {font-size:min(7.3vw,98px)}
+  .intro p {font-size:19px}
+}
+@media (max-width:1100px) {
+  .dock .wrap {gap:20px}
+  .plot-reading {padding-left:20px}
+  .season-switch {gap:16px}
+  .season-switch button {gap:4px}
+  .intro p {max-width:26em}
+  .grow {gap:4%}
+}
+@media (max-width:980px) {
+  .front {height:520px}
+  .intro h1 {font-size:72px}
+  .vista {background-position:76% 13%,center}
+  .sun {width:11%;left:80%;top:17%}
+  .dock .wrap {grid-template-columns: 1fr auto; gap:16px}
+  .dock .season-dial {grid-column:1/-1; display:flex;align-items:center;justify-content:space-between}
+  .dock .season-switch {gap:25px}
+  .plot-reading {border:0;padding-left:0}
+  .sequence li {font-size:16px}
+  .sequence span {font-size:21px}
+  .root-picture {aspect-ratio:.95}
+}
+@media (max-width:760px) {
+  .front {height:clamp(458px,70vw,505px)}
+  .intro {padding-top:26px}
+  .intro h1 {font-size:clamp(49px,11.9vw,78px)}
+  .intro p {max-width:min(26em,92%);font-size:17px;margin-top:9px}
+  .front .vista { background-position: 88% 24%,center; background-size: 12%, auto }
+  .front .valley {height:65%}
+  .front .fields {height:47.2%}
+  .front .sun {top:27%;width:14%;left:84%}
+  .front .pin {top:62%}
+  .front .pin span {display:none}
+  .front .pin {padding:9px}
+  .dock .wrap {gap:14px; padding-block:16px 22px}
+  .dock .season-switch {gap:14px}
+  .dock .season-switch button {flex-direction:column;gap:5px;padding:5px 0 9px}
+  .grow, .return .wrap {grid-template-columns:1fr;gap:22px}
+  .grow {padding-top:38px}
+  .grow-text, .return .wrap > div {margin-inline:auto;width:100%}
+  .specimen {width:min(90%,425px);margin:auto}
+  .return .wrap > div:first-child {padding-bottom:0}
+  .root-picture {aspect-ratio:1.5}
+  .intention {display:block;padding-block:40px}
+  .intention .link {margin-top:15px}
+}
+@media (max-width:600px) {
+  .front {height:clamp(434px,110vw,540px)}
+  .front .vista {background:linear-gradient(var(--air) 10%,var(--sky) 41%,var(--light) 65%)}
+  .front .vista::before {background:linear-gradient(var(--air) 8%,transparent 54%)}
+  .front .vista img {width:217%; left:-68%; transition:left .55s ease}
+  .front .vista .valley {height:64%; left:-83%}
+  .front .vista .fields {height:46.5%}
+  .front .sun {width:17%;left:75%;top:32%}
+  [data-active="A"] .front .fields {left:0}
+  [data-active="C"] .front .fields {left:-117%}
+  .intro p {max-width:100%;font-size:16px}
+  .front .markers { display:flex;position:absolute;top:52%;width:100%;justify-content:center;gap:7px }
+  .front .pin {position:relative;left:auto;top:auto;min-height:42px;transform:none;padding-inline:12px}
+  .front .pin::before,.front .pin::after {display:none}
+  .front .pin[aria-pressed="true"]::after {display:block;top:100%;border-radius:0;background:none;box-shadow:none;border:8px solid transparent;border-top-color:var(--forest);width:0;height:0}
+  .dock .wrap {display:flex;flex-direction:column;align-items:stretch}
+  .dock .season-dial {display:block}
+  .dock .season-switch {justify-content:space-between;gap:9px}
+  .season-dial > span {font-size:16px;line-height:1.25;margin-bottom:7px;text-align:center}
+  .dock .season-switch button {flex:1}
+  .plot-reading {text-align:center;padding:5px 0 0}
+  .dock .button {padding-block:12px}
+}
+.intro em {margin-left:.055em}
+@media(max-width:600px) and (max-height:770px) {
+  .front {height:410px}
+  .intro {padding-top:20px}
+  .dock .wrap {gap:10px;padding-block:12px 18px}
+  .season-dial > span {margin-bottom:4px}
+}
+/* The farm plan */
+.tool-head, .tool-bar, .totals-head {display:flex;justify-content:space-between;align-items:center;gap:24px}
+.tool-head {padding:clamp(36px,3.5vw,60px) 0 25px;align-items:end}
+.tool-head h1 {font-size:clamp(68px,6vw,94px)}
+.tool-head p {margin-top:5px}
+.reset {display:flex;align-items:center;gap:8px;font-size:16px;min-height:44px;white-space:nowrap}
+.reset:hover {text-decoration:underline}
+.reset .icon {width:20px}
+.tool-bar {padding:9px 0;border-top:1px solid var(--line)}
+.tool-bar .season-switch {gap:clamp(18px,2.7vw,40px)}
+.layout {display:grid;grid-template-columns:minmax(0,1.75fr) minmax(370px,1fr);background:#eeebdb}
+.aerial {isolation:isolate;min-height:390px;overflow:hidden;background:#8a9557}
+.aerial > img {pointer-events:none}
+.enhanced [data-field] {cursor:pointer}
+.enhanced [data-field]:hover {filter:brightness(1.06)}
+.aerial > svg,.aerial > img {position:absolute;inset:0;width:100%;height:100%}
+.aerial svg {filter:saturate(.9)}
+.aerial::after {opacity:.39}
+.aerial [data-plot="A"] {left:17%;top:45%}
+.aerial [data-plot="B"] {left:48%;top:65%}
+.aerial [data-plot="C"] {left:82%;top:37%}
+.inspector {padding:clamp(25px,2.5vw,44px);align-self:center}
+.inspector h2 {display:flex;gap:16px;align-items:baseline;font-size:clamp(38px,3.2vw,52px)}
+.inspector h2 span {font:400 18px var(--sans);letter-spacing:0;color:var(--muted)}
+.crop-buttons,.weather {display:grid;grid-template-columns:1fr 1fr;gap:6px;font-size:16px}
+.crop-buttons {margin:18px 0 26px}
+.crop-buttons button,.weather button {min-height:48px;background:var(--paper);border:1px solid #9ca18d;display:flex;align-items:center;gap:9px;padding:8px 12px;justify-content:center;transition:background .2s}
+.crop-buttons .icon {width:26px;height:26px}
+.crop-buttons button:hover,.weather button:hover {background:#e5e2cc}
+.crop-buttons [aria-pressed="true"],.weather [aria-pressed="true"] {background:var(--olive);color:white;border-color:var(--olive)}
+.current-job {border-top:1px solid #bbbea5;padding-top:24px}
+.current-job h3 {font-size:clamp(28px,2.4vw,37px)}
+.current-job p {font-size:16px;line-height:1.5;margin-top:9px}
+#plot-totals {font-weight:500;color:#394a2c;margin-top:15px}
+.totals {padding:clamp(40px,4vw,70px) 0 56px}
+.totals h2,.compare h2 {font-size:clamp(42px,4vw,62px)}
+.weather {gap:0}
+.weather button {min-height:44px;padding-inline:19px;white-space:nowrap}
+.metrics {display:grid;grid-template-columns:repeat(3,1fr);border-block:1px solid var(--line);padding:25px 0;margin:25px 0 20px}
+.metrics > div {display:flex;align-items:center;justify-content:center;gap:1.7vw}
+.metrics > div + div {border-left:1px solid var(--line)}
+.metrics h3 {font:400 17px var(--sans);letter-spacing:0;color:var(--muted)}
+.metrics p {font:400 clamp(32px,3.5vw,60px)/1.1 var(--serif);letter-spacing:-.04em;margin-top:9px}
+.metrics .icon {width:clamp(44px,4vw,72px);height:auto;stroke-width:1.1;color:var(--olive)}
+.metrics > div:first-child .icon {color:#37666e}
+.metrics > div:last-child .icon {color:#93542c}
+#outcome {text-align:center}
+.compare {background:var(--straw);padding:clamp(28px,5vw,88px);margin-bottom:var(--space)}
+.compare > p {margin-top:14px}
+.ledger {margin:29px 0}
+.ledger > div:first-child,.ledger button {display:grid;grid-template-columns:.75fr 1fr 1fr 1fr;gap:4%;font-size:16px;text-align:left;width:100%;padding:12px;border-bottom:1px solid #babb9e}
+.ledger > div:first-child {color:var(--muted)}
+.ledger button {padding-block:16px;align-items:center;font-variant-numeric:tabular-nums}
+.ledger button:hover,.ledger button[aria-pressed="true"] {background:var(--paper)}
+.ledger button[aria-pressed="true"] {box-shadow:inset 4px 0 var(--olive)}
+.ledger button span:first-child {font:400 27px var(--serif);letter-spacing:-.03em}
+.ledger button span:not(:first-child) {position:relative;padding-bottom:8px;background:linear-gradient(var(--line) 0 0) bottom / 100% 4px no-repeat}
+.ledger button span:not(:first-child)::after {content:"";position:absolute;left:0;bottom:0;height:4px;width:var(--portion);background:#467b80;transition:width .32s}
+.ledger button span:nth-child(3)::after {background:var(--olive)}
+.ledger button span:nth-child(4)::after {background:var(--sienna)}
+.jobs {margin:38px 0 32px}
+.jobs h3 {font-size:clamp(32px,3vw,42px)}
+.jobs ul {padding:0;list-style:none;margin-top:16px}
+.jobs li {display:grid;grid-template-columns:1fr 2fr auto;gap:8px;padding-block:10px;border-bottom:1px solid var(--line);font-size:17px}
+.jobs li span:first-child {font-weight:500;color:var(--olive)}
+.jobs li span:last-child {font-variant-numeric:tabular-nums}
+#annual {max-width:760px}
+.compare details {margin-top:30px}
+.compare details p {font-size:16px;max-width:720px;padding-bottom:15px}
+#rates {padding-bottom:20px}
+#rates p {padding:3px 0}
+#rates p:first-child {font-weight:600;margin-bottom:8px}
+@media(min-width:981px) {
+  .aerial {aspect-ratio:840/550;width:100%;min-height:100%}
+}
+@media(max-width:980px) {
+  .layout {grid-template-columns: minmax(0,1.4fr) minmax(320px,1fr)}
+  .inspector {padding:20px}
+  .crop-buttons button {padding:7px 4px;gap:4px}
+  .metrics > div {gap:10px}
+  .aerial .pin {padding:8px;gap:6px}
+}
+@media(max-width:830px) {
+  .layout {display:block}
+  .aerial {aspect-ratio:1.75;min-height:0}
+  .inspector {padding:26px}
+  .crop-buttons {grid-template-columns:repeat(4,1fr)}
+  .totals-head {flex-wrap:wrap}
+}
+@media(max-width:670px) {
+  .tool-head {position:relative;display:block;padding:36px 0 15px}
+  .tool-head h1 {font-size:clamp(48px,12vw,70px)}
+  .reset {margin:0 0 0 auto;min-height:38px}
+  .tool-bar {flex-direction:column;gap:5px;position:relative}
+  .tool-bar > span {position:absolute;left:0;top:-46px}
+  .tool-bar .season-switch {width:100%;gap:5px;justify-content:space-between}
+  .tool-bar button {flex:1;flex-direction:column;gap:4px;padding:4px 0 8px}
+  .layout {margin-inline:calc((100vw - 100%)/-2)}
+  .aerial {aspect-ratio:1.45}
+  .aerial [data-plot="A"] {left:19%;top:39%}
+  .aerial [data-plot="B"] {top:66%;left:47%}
+  .aerial .pin {flex-direction:column;gap:1px;padding:6px 8px;line-height:1.2}
+  .aerial .pin span {font-size:16px;border:none;padding:0}
+  .inspector {padding:24px var(--gutter)}
+  .crop-buttons {grid-template-columns:1fr 1fr;margin:12px 0 18px}
+  .crop-buttons button {min-height:44px}
+  .current-job {padding-top:20px}
+  .totals {padding-block:38px}
+  .totals h2,.compare h2 {font-size:39px}
+  .totals-head {gap:14px}
+  .weather {width:100%}
+  .metrics {margin:20px 0;padding:16px 0;gap:0;grid-template-columns:1.15fr 1fr 1fr}
+  .metrics > div {display:block;text-align:center}
+  .metrics .icon {width:34px;margin-bottom:6px}
+  .metrics h3 {font-size:16px;letter-spacing:-.02em}
+  .metrics p {font-size:clamp(22px,5.8vw,31px);letter-spacing:-.04em}
+  #outcome {text-align:left}
+  .compare {background:none;padding:30px 0 0;border-top:1px solid var(--line)}
+  .jobs li {font-size:16px;grid-template-columns:1fr auto;gap:2px}
+  .jobs li span:nth-child(2) {grid-area:2/1/3/3}
+  .ledger {margin-inline:-8px}
+  .ledger > div:first-child,.ledger button {gap:10px;grid-template-columns:1fr 1.16fr .7fr 1fr;padding-inline:7px;letter-spacing:-.03em}
+  .ledger button span:first-child {font:500 16px var(--sans)}
+  .ledger button[aria-pressed="true"] {background:var(--straw);box-shadow:inset 2px 0 var(--olive)}
+}
+/* The planned site and the work calendar */
+.page-heading {padding-block:clamp(45px,4.5vw,76px) clamp(28px,3vw,50px)}
+h1 em,h2 em {word-spacing: .02em; margin-left:.035em}
+.page-heading h1,.water-heading h1,.soil-title h1 {font-size:clamp(66px,7vw,114px)}
+.panels {height:clamp(295px,32vw,540px)}
+.season-slice {position:relative;flex:1;overflow:hidden}
+.season-slice .vista {width:406%;background:linear-gradient(var(--air),var(--sky) 27%,var(--light) 51%)}
+.season-slice[data-view="spring"] .vista {left:-178%}
+.season-slice[data-view="summer"] .vista {left:-36%}
+.season-slice[data-view="autumn"] .vista {left:-172%}
+.season-slice[data-view="winter"] .vista {left:-306%}
+.season-slice .valley {height:95%}
+.season-slice .fields {height:69%}
+.season-slice .sun {top:5%;width:6%;left:91%}
+.season-slice span {position:absolute;top:6%;left:8%;font:italic clamp(26px,2.15vw,36px) var(--serif);color:#2c3223}
+.plan-status {padding-block:clamp(54px,6vw,102px)}
+.plan-thinking > .wrap > p {margin-top:20px}
+.year {padding-bottom:42px}
+.season-index {display:flex;justify-content:center;gap:clamp(16px,4vw,70px);font-size:17px;margin-bottom:36px}
+.season-index a {text-underline-offset:6px}
+.season-entry {
+  display:grid;grid-template-columns:1.25fr 1fr;align-items:center;gap:7%;border-top:1px solid var(--line);
+  padding-block:clamp(40px,5vw,86px);scroll-margin-top:24px
+}
+.season-entry:nth-of-type(even) {grid-template-columns:1fr 1.25fr}
+.season-entry:nth-of-type(even) .window {order:1}
+.window {aspect-ratio:1.49;position:relative;overflow:hidden}
+.window .vista {width:222%;inset:auto auto 0 -66%;height:121%}
+#summer .vista {left:0}
+#autumn .vista {left:-82%}
+#winter .vista {width:238%;left:-138%}
+.window .sun {top:21%;width:6%}
+#autumn .sun {left:72%}
+.season-entry h2 {display:flex;align-items:center;gap:.22em}
+.season-entry h2 .icon {width:.68em;height:.68em;stroke-width:1.15;margin-top:-.16em;color:var(--olive)}
+#summer .icon {color:#98671e}
+#autumn .icon {color:var(--sienna)}
+#winter .icon {color:#4f7286}
+.season-entry h3 {font-size:clamp(29px,2.5vw,42px);margin-top:22px}
+.season-entry p {max-width:455px}
+.assessment {display:grid;grid-template-columns:1.2fr 1fr;align-items:center;gap:8%;margin-bottom:var(--space)}
+.choices a {display:block;text-decoration:none;border-top:1px solid var(--line);padding:clamp(20px,2vw,32px) 0}
+.choices a:last-child {border-bottom:1px solid var(--line)}
+.choices p {margin-block:8px 12px}
+.choices a:hover h2 {color:var(--sienna)}
+.choices span {font-size:16px;text-decoration:underline;text-underline-offset:5px;color:var(--olive)}
+.choices h2 {font-size:clamp(38px,3.5vw,60px)}
+.trail {padding-block:26px}
+.soil-title,.water-heading {padding-block:10px clamp(28px,3vw,48px)}
+.water-heading p {max-width:680px}
+.terrain-layout {padding-top:14px}
+.rain-picture img {transform:scale(var(--area,.86));transition:transform .25s}
+.rain-picture .caption {margin-top:20px}
+.water-notes {padding-block:clamp(52px,5vw,98px)}
+@media(max-width:980px) {
+  #autumn .sun {left:65%}
+  .assessment,.season-entry {gap:5%}
+  .season-entry .window {aspect-ratio:1.12}
+  .window .vista {width:248%;left:-81%}
+  #winter .vista {width:248%;left:-148%}
+  .choices p {font-size:17px}
+}
+@media(max-width:760px) {
+  .page-heading h1,.water-heading h1,.soil-title h1,.terrain-text h1 {font-size:clamp(47px,11.8vw,72px)}
+  .page-heading p {font-size:17px}
+  .panels {display:grid;grid-template-columns:1fr 1fr;height:auto}
+  .season-slice {aspect-ratio:1}
+  .season-slice .vista {width:269%}
+  .season-slice[data-view="spring"] .vista {left:-94%}
+  .season-slice[data-view="summer"] .vista {left:-9%}
+  .season-slice[data-view="autumn"] .vista {left:-118%}
+  .season-slice[data-view="winter"] .vista {left:-169%}
+  .season-slice .valley {height:88%}
+  .season-slice .fields {height:64%}
+  .season-slice span {font-size:23px}
+  .season-index {font-size:16px;gap:0;justify-content:space-between;max-width:400px;margin:0 auto 24px}
+  .season-entry,.season-entry:nth-of-type(even),.assessment {grid-template-columns:1fr;gap:32px}
+  .season-entry:nth-of-type(even) .window {order:0}
+  .season-entry .window {aspect-ratio:1.45}
+  .window .vista {height:126%}
+  .season-entry h3 {margin-top:14px}
+  .season-entry p {max-width:100%}
+  .assessment .field-map {margin-top:0}
+  .assessment {margin-bottom:50px}
+  .soil-title,.water-heading {padding-top:12px}
+  .rain-picture {padding:12px 0 20px}
+  .rain-picture .caption {margin:9px auto 0}
+  .terrain-layout {padding-top:8px}
+  body:not(.enhanced) .nav-start,body:not(.enhanced) .nav-end {display:block}
+  body:not(.enhanced) #navigation a {display:block}
+  body:not(.enhanced) .tool-bar>span {position:static}
+}
+
+body:not(.enhanced) .workbench .tool-head p,
+body:not(.enhanced) .ledger, body:not(.enhanced) .compare > p {display:none}
+@media (max-width:760px) {
+  .season-slice .vista {background-position:center}
+}

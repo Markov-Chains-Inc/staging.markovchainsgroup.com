@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 594 570">
+<defs><pattern id="dots" width="5" height="5" patternUnits="userSpaceOnUse"><circle fill="#103f35" r="1" cx="1.25" cy="1.25"/><circle fill="#103f35" r="1" cx="3.75" cy="3.75"/></pattern>
+<pattern id="stipple" width="5" height="5" patternUnits="userSpaceOnUse"><circle fill="#f9f3df" r="0.78" cx="1.25" cy="1.25"/><circle fill="#f9f3df" r="0.78" cx="3.75" cy="3.75"/></pattern>
+</defs>
+<path fill="url(#dots)" stroke="none" stroke-width="1" d="M55 434L297 313L539 434L297 555Z" />
+<path fill="#103f35" stroke="#0a322b" stroke-width="3" d="M57,396 297,516 537,396 537,407 297,527 57,407Z" />
+<path fill="url(#stipple)" stroke="none" stroke-width="1" d="M297,516 537,396 537,407 297,527Z" />
+<path fill="#f9f3df" stroke="#0a322b" stroke-width="3" d="M57,396 297,276 537,396 297,516Z" />
+<g transform="matrix(1 .5 -1 .5 297 276)" >
+<path fill="none" stroke="#103f35" stroke-width="1" d="M0 0H240V240H0Z" />
+<path fill="none" stroke="#a7b5a0" stroke-width="1" d="M20 0V240M0 20H240" />
+<path fill="none" stroke="#a7b5a0" stroke-width="1" d="M40 0V240M0 40H240" />
+<path fill="none" stroke="#a7b5a0" stroke-width="1" d="M60 0V240M0 60H240" />
+<path fill="none" stroke="#a7b5a0" stroke-width="1" d="M80 0V240M0 80H240" />
+<path fill="none" stroke="#a7b5a0" stroke-width="1" d="M100 0V240M0 100H240" />
+<path fill="none" stroke="#a7b5a0" stroke-width="1" d="M120 0V240M0 120H240" />
+<path fill="none" stroke="#a7b5a0" stroke-width="1" d="M140 0V240M0 140H240" />
+<path fill="none" stroke="#a7b5a0" stroke-width="1" d="M160 0V240M0 160H240" />
+<path fill="none" stroke="#a7b5a0" stroke-width="1" d="M180 0V240M0 180H240" />
+<path fill="none" stroke="#a7b5a0" stroke-width="1" d="M200 0V240M0 200H240" />
+<path fill="none" stroke="#a7b5a0" stroke-width="1" d="M220 0V240M0 220H240" />
+<path fill="#a7b5a0" stroke="#103f35" stroke-width="2" d="M20 20h70v80h-70Z" />
+<path fill="url(#dots)" stroke="none" stroke-width="1" d="M20 20h70v80h-70Z" />
+<path fill="#a7b5a0" stroke="#103f35" stroke-width="2" d="M150 20h50v80h-50Z" />
+<path fill="url(#dots)" stroke="none" stroke-width="1" d="M150 20h50v80h-50Z" />
+<path fill="#a7b5a0" stroke="#103f35" stroke-width="2" d="M20 140h110v70h-110Z" />
+<path fill="url(#dots)" stroke="none" stroke-width="1" d="M20 140h110v70h-110Z" />
+<path fill="#a7b5a0" stroke="#103f35" stroke-width="2" d="M150 160h70v50h-70Z" />
+<path fill="url(#dots)" stroke="none" stroke-width="1" d="M150 160h70v50h-70Z" />
+<path fill="#103f35" stroke="none" stroke-width="1" d="M31 31h18v18h-18Z" />
+<path fill="#103f35" stroke="none" stroke-width="1" d="M171 71h18v18h-18Z" />
+<path fill="#103f35" stroke="none" stroke-width="1" d="M61 161h18v18h-18Z" />
+<path fill="#103f35" stroke="none" stroke-width="1" d="M171 161h18v18h-18Z" />
+<circle cx="40" cy="40" r="7.5" fill="#f9f3df" stroke="#103f35" stroke-width="2"/>
+<circle cx="180" cy="80" r="7.5" fill="#f9f3df" stroke="#103f35" stroke-width="2"/>
+<circle cx="70" cy="170" r="7.5" fill="#f9f3df" stroke="#103f35" stroke-width="2"/>
+<circle cx="180" cy="170" r="7.5" fill="#f9f3df" stroke="#103f35" stroke-width="2"/>
+</g>
+<path fill="#103f35" stroke="#0a322b" stroke-width="3" d="M57,268 297,388 537,268 537,279 297,399 57,279Z" />
+<path fill="url(#stipple)" stroke="none" stroke-width="1" d="M297,388 537,268 537,279 297,399Z" />
+<path fill="#f9f3df" stroke="#0a322b" stroke-width="3" d="M57,268 297,148 537,268 297,388Z" />
+<g transform="matrix(1 .5 -1 .5 297 148)" >
+<path fill="none" stroke="#103f35" stroke-width="1" d="M0 0H240V240H0Z" />
+<path fill="none" stroke="#a7b5a0" stroke-width="1" d="M20 0V240M0 20H240" />
+<path fill="none" stroke="#a7b5a0" stroke-width="1" d="M40 0V240M0 40H240" />
+<path fill="none" stroke="#a7b5a0" stroke-width="1" d="M60 0V240M0 60H240" />
+<path fill="none" stroke="#a7b5a0" stroke-width="1" d="M80 0V240M0 80H240" />
+<path fill="none" stroke="#a7b5a0" stroke-width="1" d="M100 0V240M0 100H240" />
+<path fill="none" stroke="#a7b5a0" stroke-width="1" d="M120 0V240M0 120H240" />
+<path fill="none" stroke="#a7b5a0" stroke-width="1" d="M140 0V240M0 140H240" />
+<path fill="none" stroke="#a7b5a0" stroke-width="1" d="M160 0V240M0 160H240" />
+<path fill="none" stroke="#a7b5a0" stroke-width="1" d="M180 0V240M0 180H240" />
+<path fill="none" stroke="#a7b5a0" stroke-width="1" d="M200 0V240M0 200H240" />
+<path fill="none" stroke="#a7b5a0" stroke-width="1" d="M220 0V240M0 220H240" />
+<path fill="none" stroke="#103f35" stroke-width="13" d="M40 40H120V170H70" stroke-linejoin="round" stroke-linecap="round"/>
+<path fill="none" stroke="#103f35" stroke-width="13" d="M180 80H210V140H180V170" stroke-linejoin="round" stroke-linecap="round"/>
+<path fill="none" stroke="#d34a25" stroke-width="12" d="M30 140H82V92H47" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="40" cy="40" r="7.5" fill="#f9f3df" stroke="#d34a25" stroke-width="2"/>
+<circle cx="180" cy="80" r="7.5" fill="#f9f3df" stroke="#d34a25" stroke-width="2"/>
+<circle cx="70" cy="170" r="7.5" fill="#f9f3df" stroke="#d34a25" stroke-width="2"/>
+<circle cx="180" cy="170" r="7.5" fill="#f9f3df" stroke="#d34a25" stroke-width="2"/>
+</g>
+<path fill="#103f35" stroke="#0a322b" stroke-width="3" d="M57,140 297,260 537,140 537,151 297,271 57,151Z" />
+<path fill="url(#stipple)" stroke="none" stroke-width="1" d="M297,260 537,140 537,151 297,271Z" />
+<path fill="#f9f3df" stroke="#0a322b" stroke-width="3" d="M57,140 297,20 537,140 297,260Z" />
+<g transform="matrix(1 .5 -1 .5 297 20)" >
+<path fill="none" stroke="#103f35" stroke-width="1" d="M0 0H240V240H0Z" />
+<path fill="none" stroke="#a7b5a0" stroke-width="1" d="M20 0V240M0 20H240" />
+<path fill="none" stroke="#a7b5a0" stroke-width="1" d="M40 0V240M0 40H240" />
+<path fill="none" stroke="#a7b5a0" stroke-width="1" d="M60 0V240M0 60H240" />
+<path fill="none" stroke="#a7b5a0" stroke-width="1" d="M80 0V240M0 80H240" />
+<path fill="none" stroke="#a7b5a0" stroke-width="1" d="M100 0V240M0 100H240" />
+<path fill="none" stroke="#a7b5a0" stroke-width="1" d="M120 0V240M0 120H240" />
+<path fill="none" stroke="#a7b5a0" stroke-width="1" d="M140 0V240M0 140H240" />
+<path fill="none" stroke="#a7b5a0" stroke-width="1" d="M160 0V240M0 160H240" />
+<path fill="none" stroke="#a7b5a0" stroke-width="1" d="M180 0V240M0 180H240" />
+<path fill="none" stroke="#a7b5a0" stroke-width="1" d="M200 0V240M0 200H240" />
+<path fill="none" stroke="#a7b5a0" stroke-width="1" d="M220 0V240M0 220H240" />
+<path fill="none" stroke="#d34a25" stroke-width="13" d="M40 40V80H180V170H70" stroke-linejoin="round" stroke-linecap="round"/>
+<path fill="none" stroke="#103f35" stroke-width="9" d="M30 114H54V202H210M160 40H204V114" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="40" cy="40" r="7.5" fill="#f9f3df" stroke="#d34a25" stroke-width="2"/>
+<circle cx="180" cy="80" r="7.5" fill="#f9f3df" stroke="#d34a25" stroke-width="2"/>
+<circle cx="70" cy="170" r="7.5" fill="#f9f3df" stroke="#d34a25" stroke-width="2"/>
+<circle cx="180" cy="170" r="7.5" fill="#f9f3df" stroke="#d34a25" stroke-width="2"/>
+</g>
+<path fill="none" stroke="#103f35" stroke-width="2" d="M57 147V386M537 147V386" stroke-dasharray="6 6"/>
+</svg>

@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Select an example material lot to identify the batches that used it, their recorded dispatches and the depots to which the packs were sent.">
+<title>Traceability — Prana</title>
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+<script src="../../assets/site.js" defer></script>
+<link rel="canonical" href="https://markovchainsgroup.com/prana/focus-areas/traceability/">
+</head>
+<body class="materials" id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="shell bar">
+    <a class="brand" href="../../" aria-label="Prana home"><img alt="Prana" src="../../assets/prana.svg" width="178" height="48"></a>
+    <button type="button" class="menu-trigger" aria-expanded="false" aria-controls="navigation" hidden>Menu <span></span></button>
+    <nav aria-label="Main" id="navigation">
+      <a href="../../">Overview</a>
+      <a href="../../focus-areas/" aria-current="true">Record systems</a>
+      <a href="../../record-explorer/">Batch tracer</a>
+      <a href="../../about/">About Prana</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<nav class="crumbs shell" aria-label="Breadcrumb"><a href="../../">Overview</a><i>/</i><a href="../../focus-areas/">Record systems</a><i>/</i><span aria-current="page">Traceability</span></nav>
+
+<header class="shell title"><h1>Traceability</h1><p>If a maker needs to review a material lot, which packs should they look for? Follow each use of the lot through packing and dispatch.</p></header>
+<section class="shell instrument lot-tool" aria-label="Follow a material lot">
+  <header class="tool-head">
+    <span class="example">Example  ·  Material lots</span>
+    <div class="segment" role="group" aria-label="Trace an example material lot" hidden><button type="button" data-lot="C-04" aria-pressed="true">C-04</button><button type="button" data-lot="C-05" aria-pressed="false">C-05</button><button type="button" data-lot="T-09" aria-pressed="false">T-09</button></div>
+  </header>
+  <div class="lot-map blueprint">
+    <div class="source">
+      <img src="../../assets/cartons.svg" alt="" class="drawing">
+      <h2>Carton lot <b>C-04</b></h2>
+    </div>
+    <svg class="branches" viewBox="0 0 100 200" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 100H18Q50 100 50 75Q50 50 82 50H100 M18 100Q50 100 50 125Q50 150 82 150H100"/>
+      <path d="M0 100H100"/>
+    </svg>
+    <div class="destinations">
+      <div class="route">
+        <a href="../../record-explorer/?batch=B-17&amp;step=dispatch"><img src="../../assets/B-17.svg" alt="" class="drawing"><span>Batch B-17</span></a>
+        <div class="truck"><img src="../../assets/dispatch.svg" alt="" class="drawing"></div>
+        <div><b>D-31 · North depot</b><span>80 packs</span><b>D-32 · East depot</b><span>40 packs</span></div>
+      </div>
+      <div class="route">
+        <a href="../../record-explorer/?batch=B-18&amp;step=dispatch"><img src="../../assets/B-18.svg" alt="" class="drawing"><span>Batch B-18</span></a>
+        <div class="truck"><img src="../../assets/dispatch.svg" alt="" class="drawing"></div>
+        <div><b>D-33 · North depot</b><span>50 packs</span><b>D-34 · West depot</b><span>40 packs</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="lot-tally" role="status">
+    <b>C-04</b><span>2 batches</span><span>4 dispatches</span><span>210 packs</span>
+  </div>
+</section>
+<section class="shell scope">
+  <div>
+    <h2>Where the search ends</h2>
+    <p class="lot-finding">Both B-17 and B-18 used C-04. North depot appears twice, so it takes two dispatch records to account for all the packs sent there.</p>
+    <p>These links define which batches to review. They cannot establish whether the material had a defect or who holds a pack today.</p>
+    <a class="primary" href="../../record-explorer/?batch=B-17&amp;step=materials">Trace back from B-17<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+  </div>
+  <figure><img src="../../assets/depot.svg" alt="Two dispatches can go to the same depot." class="drawing"></figure>
+</section>
+</main>
+<footer class="footer">
+  <div class="shell">
+    <div class="foot-nav">
+      <a class="brand" href="../../" aria-label="Prana home"><img alt="Prana" src="../../assets/prana.svg" width="178" height="48"></a>
+      <nav aria-label="Site"><a href="../../">Overview</a>
+      <a href="../../focus-areas/">Record systems</a>
+      <a href="../../record-explorer/">Batch tracer</a>
+      <a href="../../about/">About Prana</a></nav>
+      <nav aria-label="Record systems"><a href="../../focus-areas/traceability/" aria-current="page">Traceability</a>
+      <a href="../../focus-areas/documentation/">Document control</a>
+      <a href="../../focus-areas/quality-records/">Quality records</a></nav>
+      <a href="#top" class="to-top">Back to top <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></a>
+    </div>
+    <div class="credit"><a href="https://markovchainsgroup.com/">A Markov Chains company</a><span class="printmark" aria-hidden="true"></span></div>
+  </div>
+</footer>
+</body>
+</html>

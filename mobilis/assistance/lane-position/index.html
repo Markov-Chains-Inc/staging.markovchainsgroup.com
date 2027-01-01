@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lane position — Mobilis</title>
+  <meta name="description" content="Move an example car between lane markings. See how Mobilis could call attention to the nearer edge while you steer.">
+  <meta name="theme-color" content="#090c10">
+  <link rel="canonical" href="https://markovchainsgroup.com/mobilis/assistance/lane-position/">
+  <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&amp;family=Saira:wght@500;550&amp;display=swap">
+  <link rel="stylesheet" href="../../assets/style.css">
+  <script defer src="../../assets/main.js"></script>
+</head>
+<body id="top" class="lane-page">
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="mast">
+    <div class="wrap header-inner">
+      <a class="brand" href="../../" aria-label="Mobilis home"><img src="../../assets/mobilis.svg" width="242" height="34" alt="Mobilis"></a>
+      <button class="menu" type="button" aria-expanded="false" aria-controls="navigation" hidden>Menu <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8H22M2 16H22"/></svg></button>
+      <nav id="navigation" aria-label="Primary">
+        <a href="../../">Overview</a>
+        <a href="../../drive/">Drive view</a>
+        <a href="../../retrofit/">The retrofit</a>
+        <a href="../../assistance/" aria-current="location">Driver cues</a>
+        <a href="../../driver/">Your role</a>
+        <a href="../../development/">Development</a>
+      </nav>
+    </div>
+  </header>
+  <main id="content">
+    <div class="wrap"><a class="back" href="../"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 12H2M9 5L2 12L9 19"/></svg>All driver cues</a></div>
+    <section class="lane-layout wrap">
+      <div class="lane-copy">
+        <h1>Lane position</h1>
+        <p>As you move across a lane, an amber line could draw your attention to the nearer marking.</p>
+      </div>
+      <figure class="lane-visual">
+        <div class="vertical-road tar">
+          <svg viewBox="0 0 600 470" role="img" aria-label="An overhead view of the car between the two edges of a lane." fill="none">
+            <path d="M142 0V470M458 0V470" stroke="#fff" stroke-width="8" stroke-dasharray="70 54"/>
+            <path d="M300 0V470" stroke="#7d8793" stroke-width="1.5" stroke-dasharray="4 8"/>
+            <path d="M154 0V470" stroke="#ffb342" stroke-width="6" id="left-edge"/>
+            <path d="M446 0V470" stroke="#ffb342" stroke-width="6" id="right-edge"/>
+            <path id="left-room" d="M154 236H230" stroke="#c8d4df" stroke-width="2" stroke-dasharray="5 4"/>
+            <path id="right-room" d="M370 236H446" stroke="#c8d4df" stroke-width="2" stroke-dasharray="5 4"/>
+            <image id="moving-car" href="../../assets/vehicle.svg" x="230" y="95" width="140" height="280"/>
+          </svg>
+        </div>
+        <figcaption><span class="example"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9V4H8M16 4H21V9M21 15V20H16M8 20H3V15M12 9A3 3 0 1 0 12 15A3 3 0 1 0 12 9"/></svg>Example lane</span></figcaption>
+      </figure>
+      <div class="lane-control">
+        <div class="adjust" hidden>
+          <label for="offset">Move your car across the lane</label>
+          <input id="offset" type="range" min="-100" max="100" value="0" step="5" aria-valuetext="Centered">
+          <div class="scale"><span>Left edge</span><span>Center</span><span>Right edge</span></div>
+        </div>
+        <p id="position" aria-live="polite">Centered, with equal space on both sides.</p>
+      </div>
+    </section>
+    <section class="section intent">
+      <div class="wrap">
+        <div class="cutout"><div class="aerial" aria-hidden="true">
+        <div class="tar">
+          <div class="borders"></div>
+          <div class="edge-line"></div>
+          <div class="vehicle side-one"><img src="../../assets/vehicle.svg" width="110" height="220" alt=""></div><div class="vehicle side-two"><img src="../../assets/vehicle.svg" width="110" height="220" alt=""></div><div class="vehicle forward"><img src="../../assets/vehicle.svg" width="110" height="220" alt=""></div><div class="vehicle driver-car"><img src="../../assets/vehicle.svg" width="110" height="220" alt=""></div>
+          <div class="field"></div><div class="aerial-gap"><span>1.4 s</span></div>
+        </div>
+      </div></div>
+        <div><h2>The lines can’t tell us why</h2>
+          <p>You might move over to give another vehicle room. A camera could see the changing gap to the line without knowing you meant to move.</p>
+          <p>Worn paint or old markings can also make the edges hard to identify. In that case the display should say when the view is unclear.</p>
+          <a href="../limited-view/" class="more">Compare lost markings</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="wrap">
+      <div class="foot-top">
+        <a class="brand" href="../../" aria-label="Mobilis home"><img src="../../assets/mobilis.svg" width="242" height="34" alt="Mobilis"></a>
+        <nav aria-label="Explore Mobilis">
+        <a href="../../">Overview</a>
+        <a href="../../drive/">Drive view</a>
+        <a href="../../retrofit/">The retrofit</a>
+        </nav>
+        <nav aria-label="Assistance examples">
+        <a href="../../assistance/following-gap/">Following gap</a>
+        <a href="../../assistance/lane-position/" aria-current="page">Lane position</a>
+        <a href="../../assistance/limited-view/">Limited view</a>
+        </nav>
+        <nav aria-label="About Mobilis">
+        <a href="../../assistance/">Driver cues</a>
+        <a href="../../driver/">Your role</a>
+        <a href="../../development/">Development</a>
+        </nav>
+        <a class="top" href="#top">Back to top <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22V2M5 9L12 2L19 9"/></svg></a>
+      </div>
+      <div class="foot-base">
+        <span>Mobilis</span>
+        <a href="https://markovchainsgroup.com/">A Markov Chains company</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

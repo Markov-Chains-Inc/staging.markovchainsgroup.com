@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Plan the layers — Voxel</title>
+  <meta name="description" content="Choose a layer height for a curved bracket and see the trade-off between step size and layer count. Check the arch for unsupported spans.">
+  <link rel="canonical" href="https://markovchainsgroup.com/voxel/process/slicing/">
+  <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg">
+  <link rel="stylesheet" href="../../assets/site.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" media="print" onload="this.media='all'">
+  <script defer src="../../assets/site.js"></script>
+</head>
+<body class="slicing">
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast">
+  <div class="wrap">
+  <a class="logo" href="../../" aria-label="Voxel home"><img src="../../assets/voxel.svg" width="178" height="48" alt="Voxel"></a>
+  <button class="toggle" aria-expanded="false" aria-controls="navigation">Menu <span></span></button>
+  <nav id="navigation" aria-label="Main">
+    <a href="../../">Overview</a>
+    <a href="../../planner/">Print planner</a>
+    <a href="../../process/" aria-current="true">Making a part</a>
+    <a href="../../materials/">Materials</a>
+    <a href="../../about/">About Voxel</a>
+  </nav>
+  </div>
+</header>
+<main id="main">
+<nav class="stages wrap" aria-label="Making a part"><a href="../" class="up"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M2 12h19m-8-8 8 8-8 8"/></svg> Making a part</a><div><a href="../../process/model/"><span>01</span> Model</a><a href="../../process/slicing/" aria-current="page"><span>02</span> Slicing</a><a href="../../process/printing/"><span>03</span> Printing</a><a href="../../process/finishing/"><span>04</span> Finishing</a></div></nav>
+
+<section class="wrap">
+  <div class="title-block">
+    <h1>Plan the layers</h1>
+    <p class="lead">The bracket has a round crown. Choose a layer height and see how closely the printed steps follow the curve.</p>
+  </div>
+  <div class="slice-demo">
+    <figure>
+      <figcaption class="micro">Example &nbsp;/&nbsp; Top of the arch, enlarged</figcaption>
+      <svg viewBox="0 0 520 285" role="img" aria-label="Enlarged view of the crown of a curved surface. Horizontal printed steps follow a smooth target curve.">
+        <defs><linearGradient id="bead" x2="0" y2="1"><stop stop-color="#c52c03"/><stop offset=".21" stop-color="#ff7542"/><stop offset=".54" stop-color="#ff4811"/><stop offset="1" stop-color="#c52c03"/></linearGradient>
+          <pattern id="layer-lines" width="520" height="20" patternUnits="userSpaceOnUse" y="40"><rect width="520" height="18.5" fill="url(#bead)" rx="2"/></pattern></defs>
+        <path id="terrace" fill="url(#layer-lines)" d="M0 280V180H20V160H30V140H45V120H65V100H90V80H125V60H177V40H343V60H395V80H430V100H455V120H475V140H490V160H500V180H520V280Z"/>
+        <path d="M0 175 Q260 -95 520 175" stroke="#161614" stroke-width="2.6" stroke-dasharray="7 6" fill="none"/>
+      </svg>
+      <div class="legend"><span>Model curve</span><span>Printed layers</span></div>
+    </figure>
+    <div class="calculation">
+      <h2>Layer height</h2>
+      <p>The bracket stays 30 mm tall. Thinner layers mean more passes to reach the same height.</p>
+      <div class="thickness" role="group" aria-label="Layer height in millimetres">
+        <button aria-pressed="false" data-mm="0.10">0.10 mm</button>
+        <button aria-pressed="true" data-mm="0.20">0.20 mm</button>
+        <button aria-pressed="false" data-mm="0.30">0.30 mm</button>
+      </div>
+      <div class="result" aria-live="polite"><strong>150</strong> layers <span>30 mm ÷ 0.20 mm</span></div>
+    </div>
+  </div>
+  <p class="note">This example assumes equal layers from base to top. Some profiles use a thicker first layer or change height along a curve.</p>
+</section>
+
+<section class="wrap slice-check">
+  <div>
+    <h2>Look under the arch</h2>
+    <p class="lead">Each new line needs something to rest on. The last few lines above the pin opening can cross a gap.</p>
+    <p>In the slicer, check the longest span. A short bridge might print cleanly. A longer one can sag into the opening and block the pin.</p>
+    <p>If a temporary support is needed, leave a route to <a href="../finishing/">remove it</a>. Turning a part can avoid a support altogether.</p>
+    <a class="text-link" href="../../planner/" id="slice-link">Try this layer height in the planner</a>
+  </div>
+  <figure><img src="../../assets/lug-slice.svg" alt="A section through the sliced bracket just below the crown of the pin hole.">
+    <figcaption class="micro">Example &nbsp;/&nbsp; Section through the opening</figcaption></figure>
+</section>
+
+</main>
+<footer class="wrap">
+  <div class="footmark"><a class="logo" href="../../" aria-label="Voxel home"><img src="../../assets/voxel.svg" width="178" height="48" alt="Voxel"></a>
+    <a class="markov" href="https://markovchainsgroup.com/">A Markov Chains company</a></div>
+  <nav aria-label="Footer">
+    <a href="../../">Overview</a>
+    <a href="../../planner/">Print planner</a>
+    <a href="../../process/" aria-current="true">Making a part</a>
+    <a href="../../materials/">Materials</a>
+    <a href="../../about/">About Voxel</a>
+  </nav>
+</footer>
+</body>
+</html>

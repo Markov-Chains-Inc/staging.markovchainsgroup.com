@@ -1,0 +1,54 @@
+<?xml version="1.0"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 520" stroke-linejoin="round" fill="none">
+  <defs>
+    <pattern id="hatch" width="9" height="9" patternTransform="rotate(38)" patternUnits="userSpaceOnUse">
+      <path d="M1 0v9" stroke="#aaa9a3" stroke-width="1.35"/>
+    </pattern>
+    <path id="tip" d="M190 216H390V282L325 361H255L190 282Z"/>
+    <path id="block" d="M141 110H439V225H141Z"/>
+    <path id="fins" d="M224 110V92H190V72H224V58H190V38H224V24H190V4H390V24H356V38H390V58H356V72H390V92H356V110Z"/>
+  </defs>
+  <g stroke="#ebece7" stroke-width="2" fill="#21211f">
+    <use href="#fins"/>
+    <use href="#block"/>
+    <use href="#tip"/>
+    <g fill="url(#hatch)">
+      <use href="#block"/>
+      <use href="#tip"/>
+      <use href="#fins"/>
+    </g>
+    <path d="M240 4V281L275 327V361H305V327L340 281V4" fill="#171715"/>
+    <circle cx="188" cy="165" r="28"/>
+    <circle cx="392" cy="165" r="28"/>
+    <circle cx="188" cy="165" r="18" fill="url(#hatch)"/>
+    <circle cx="392" cy="165" r="18"/>
+  </g>
+  <path d="M257 0V154C257 196 245 189 245 223V279L280 325V365H300V325L335 279V223C335 189 323 196 323 154V0" fill="#fa400e"/>
+  <path d="M268 0V154Q267 194 256 215V271L286 324V366" stroke="#ff9e71" stroke-width="4"/>
+  <path d="M290 37V114m-10-13 10 13 10-13" stroke="#151514" stroke-width="4"/>
+  <g stroke="#ff986e" stroke-width="2">
+    <path d="M272 223L281 273L290 311 302 273 312 223M294 197v92M326 222L316 274"/>
+  </g>
+  <path d="M290 353Q290 370 270 370H47" stroke="#ff5120" stroke-width="15" stroke-linecap="round"/>
+  <path d="M264 365H48" stroke="#ff9b70" stroke-width="2"/>
+  <g fill="#d5370c" stroke="#ff6735" stroke-width="1">
+    <rect x="40" y="379" width="500" height="12" rx="6"/>
+    <rect x="40" y="393" width="500" height="12" rx="6"/>
+    <rect x="40" y="407" width="500" height="12" rx="6"/>
+    <rect x="40" y="421" width="500" height="12" rx="6"/>
+    <rect x="40" y="435" width="500" height="12" rx="6"/>
+  </g>
+  <path d="M16 452H564V485H16Z" stroke="#a6a69f" fill="url(#hatch)"/>
+  <path d="M14 452H566" stroke="#f2f2e9" stroke-width="3"/>
+  <path d="M57 45H165M80 177H145M57 305H168L224 275M370 360H520m-16-13 16 13-16 13" stroke="#deded8" stroke-width="1.5"/>
+  <g fill="#171715" stroke="#eaeae6" stroke-width="1.4">
+    <circle cx="55" cy="45" r="22"/>
+    <circle cx="55" cy="177" r="22"/>
+    <circle cx="55" cy="305" r="22"/>
+  </g>
+  <g fill="#eaeae6" font-family="monospace" text-anchor="middle" font-size="21">
+    <text x="55" y="52">01</text>
+    <text x="55" y="184">02</text>
+    <text x="55" y="312">03</text>
+  </g>
+</svg>

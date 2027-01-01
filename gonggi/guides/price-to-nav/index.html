@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Price to NAV | Gonggi</title>
+  <meta name="description" content="Move a fictional fund’s unit price across its net asset value. Measure the discount or premium while the portfolio stays fixed.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;450;500;550;600;650;700&amp;family=Newsreader:ital,opsz,wght@0,60,400;0,60,450;0,60,500;1,60,400;1,60,450&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/style.css">
+  <script defer src="../../assets/site.js"></script>
+  <link rel="canonical" href="https://markovchainsgroup.com/gonggi/guides/price-to-nav/">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast">
+  <div class="wrap mast-inner">
+    <a class="brand" href="../../" aria-label="Gonggi home">
+      <svg viewBox="0 0 194 52" width="155" height="42" fill="currentColor" aria-hidden="true">
+        <g transform="translate(1 4)">
+  <path d="M20 8C19 3 23 0 28 0C34 0 36 4 35 8C34 12 30 14 26 13C23 13 21 11 20 8Z" fill="#ff8748"/>
+  <path d="M4 19C4 15 9 10 14 11C19 11 21 16 20 20C19 24 15 26 10 25C6 24 4 22 4 19Z"/>
+  <path d="M25 23C25 19 29 16 34 16C40 16 43 21 42 25C41 29 37 31 32 30C27 30 25 27 25 23Z" transform="translate(1 -1)"/>
+  <path d="M0 34C1 30 5 27 10 28C15 28 18 33 16 38C14 42 9 43 5 41C1 40 0 37 0 34Z"/>
+  <path d="M19 36C20 31 24 29 29 31C34 33 36 37 33 41C31 45 25 44 22 42C20 41 19 39 19 36Z"/>
+</g>
+        <g transform="translate(61 15)"><g fill="none" stroke="currentColor" stroke-width="5.6">
+<path id="letter-head" d="M17 1v18.7c0 7.2-4.2 10-9 10-3.3 0-6-1.2-8-3.2M17 10A8.5 8.5 0 1 1 0 10a8.5 8.5 0 1 1 17 0Z"/>
+<circle cx="35" cy="10" r="8.7"/>
+<path d="M52 21V.2M52 11C52-1 67-2 67 8V21M127 0V21"/>
+<use href="#letter-head" x="75"/><use href="#letter-head" x="101"/>
+</g><circle cx="127" cy="-6.6" r="3.3"/></g>
+      </svg></a>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="primary"><span>Menu</span><i></i></button>
+    <nav id="primary" aria-label="Main">
+      <a href="../../">Overview</a>
+      <a href="../../explorer/">Fund explorer</a>
+      <a href="../../guides/" aria-current="location">Fund checks</a>
+      <a href="../../about/">About Gonggi</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<article class="guide nav-guide">
+  <header class="wrap guide-heading">
+    <a class="text-link back" href="../">← Fund checks</a>
+    <h1>Price to NAV</h1>
+    <p>How does the market price of a unit compare with its share of the fund’s net asset value?</p>
+  </header>
+  <section class="wrap scale">
+    <div class="scale-caption"><span class="example">Illustrative data</span><button type="button" class="reset" id="reset-price" hidden>Reset price</button></div>
+    <div class="value-result" aria-live="polite">
+      <h2>Harbour Fund</h2>
+      <strong id="multiple">0.94×</strong>
+      <p id="relative">6% discount to NAV</p>
+    </div>
+    <div class="valuation" aria-hidden="true">
+      <img src="../../assets/skyline.svg" width="1600" height="598" alt="">
+      <div class="shade"><span></span></div><i></i>
+    </div>
+    <div class="slider">
+        <div class="track" aria-hidden="true"><i></i></div>
+        <input id="price" type="range" min="70" max="130" value="94" step="1" aria-label="Market price index" disabled>
+        <div class="scale-marks" aria-hidden="true"><span>70</span><span>80</span><span>90</span><span>100</span><span>110</span><span>120</span><span>130</span></div>
+      </div>
+      <p class="equation"><span>Price index <b id="indexed-price">94</b></span> ÷ <span>NAV index <b>100</b></span></p>
+      <p>Harbour’s net asset value stays fixed at 100.<span id="slider-help" hidden> Move the marker to change the unit price.</span></p>
+    </section>
+
+  <section class="wrap post">
+    <img src="../../assets/research.svg" alt="">
+    <div><h2>Two dates to check</h2><p>Net asset value per unit is the value of the assets less liabilities, divided by the number of units. An appraisal can predate the latest trade. If a tenant left between those dates, the two figures may reflect different leases.</p>
+    <a href="../physical-vacancy/" class="text-link">Test a change in vacancy</a></div>
+  </section>
+</article>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="foot-layout">
+      <div><a class="brand" href="../../" aria-label="Gonggi home">
+      <svg viewBox="0 0 194 52" width="155" height="42" fill="currentColor" aria-hidden="true">
+        <g transform="translate(1 4)">
+  <path d="M20 8C19 3 23 0 28 0C34 0 36 4 35 8C34 12 30 14 26 13C23 13 21 11 20 8Z" fill="#ff8748"/>
+  <path d="M4 19C4 15 9 10 14 11C19 11 21 16 20 20C19 24 15 26 10 25C6 24 4 22 4 19Z"/>
+  <path d="M25 23C25 19 29 16 34 16C40 16 43 21 42 25C41 29 37 31 32 30C27 30 25 27 25 23Z" transform="translate(1 -1)"/>
+  <path d="M0 34C1 30 5 27 10 28C15 28 18 33 16 38C14 42 9 43 5 41C1 40 0 37 0 34Z"/>
+  <path d="M19 36C20 31 24 29 29 31C34 33 36 37 33 41C31 45 25 44 22 42C20 41 19 39 19 36Z"/>
+</g>
+        <g transform="translate(61 15)"><g fill="none" stroke="currentColor" stroke-width="5.6">
+<path id="letter-foot" d="M17 1v18.7c0 7.2-4.2 10-9 10-3.3 0-6-1.2-8-3.2M17 10A8.5 8.5 0 1 1 0 10a8.5 8.5 0 1 1 17 0Z"/>
+<circle cx="35" cy="10" r="8.7"/>
+<path d="M52 21V.2M52 11C52-1 67-2 67 8V21M127 0V21"/>
+<use href="#letter-foot" x="75"/><use href="#letter-foot" x="101"/>
+</g><circle cx="127" cy="-6.6" r="3.3"/></g>
+      </svg></a>
+        <p>Research tools for real estate fund investors.</p>
+      </div>
+      <nav aria-label="Footer"><a href="../../">Overview</a><a href="../../explorer/">Fund explorer</a><a href="../../guides/">Fund checks</a><a href="../../about/">About Gonggi</a></nav>
+      <nav aria-label="Individual fund checks"><strong>Fund checks</strong><a href="../../guides/distribution-yield/">Distribution yield</a><a href="../../guides/price-to-nav/">Price to NAV</a><a href="../../guides/physical-vacancy/">Physical vacancy</a></nav>
+    </div>
+    <div class="foot-base">
+      <p>For research and education only. No investment advice or promised returns.</p>
+      <a href="https://markovchainsgroup.com/">A Markov Chains company</a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

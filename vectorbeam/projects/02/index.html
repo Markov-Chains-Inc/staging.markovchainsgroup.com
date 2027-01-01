@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PROJECT 02 — Territory strategy | Vectorbeam</title>
+  <meta name="description" content="Try two routes across an example territory map. Trade a look at your next order for safe passage or take the coast.">
+  <meta name="theme-color" content="#06060f">
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&amp;family=Press+Start+2P&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="../../assets/site.css">
+  <script src="../../assets/site.js" defer></script>
+  <script src="../../assets/projects.js" defer></script>
+  <link rel="canonical" href="https://markovchainsgroup.com/vectorbeam/projects/02/">
+</head>
+<body class="projects-page">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="mast">
+    <div class="wrap mast-inner">
+      <a class="brand" href="../../" aria-label="Vectorbeam home"><img src="../../assets/logo.svg" alt="Vectorbeam" width="1460" height="166"></a>
+      <button hidden class="menu" type="button" aria-expanded="false" aria-controls="nav"><svg class="icon menu-icon" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path fill="currentColor" fill-rule="evenodd" d="M1 3h18v3H1zM1 9h18v3H1zM1 15h18v3H1z"/></svg><svg class="icon close-icon" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path fill="currentColor" fill-rule="evenodd" d="M2 2h3v2h2v2h2v2h2V6h2V4h2V2h3v3h-2v2h-2v2h-2v2h2v2h2v2h2v3h-3v-2h-2v-2h-2v-2H9v2H7v2H5v2H2v-3h2v-2h2v-2h2V9H6V7H4V5H2z"/></svg>Menu</button>
+      <nav id="nav" aria-label="Main">
+        <a href="../../"><svg class="icon home-icon" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path fill="currentColor" fill-rule="evenodd" d="M1 10h2V8h2V6h2V4h2V2h2v2h2v2h2v2h2v2h2v2h-3v6h-5v-5H9v5H4v-6H1z"/></svg>Home</a>
+        <a href="../../arcade/"><svg class="icon arcade-icon" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path fill="currentColor" fill-rule="evenodd" d="M3 4h14v2h2v3h1v7h-2v2h-3v-2h-2v-2H7v2H5v2H2v-2H0V9h1V6h2zM5 7v2H3v2h2v2h2v-2h2V9H7V7zM12 10v2h2v-2zM15 7v2h2V7z"/></svg>Arcade</a>
+        <a href="../../projects/" aria-current="location"><svg class="icon projects-icon" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path fill="currentColor" fill-rule="evenodd" d="M2 2h7v7H2zM11 2h7v7h-7zM2 11h7v7H2zM11 11h7v7h-7z"/></svg>Projects</a>
+        <a href="../../studio/"><svg class="icon studio-icon" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path fill="currentColor" fill-rule="evenodd" d="M5 2h10v2h2v2h2v10h-2v2H3v-2H1V6h2V4h2zM5 7v2H3v3h2v2h10v-2h2V9h-2V7zM6 9h2v3H6zM12 9h2v3h-2z"/></svg>Studio</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <div class="wrap project color-02">
+      <div class="trail"><a href="../" class="back"><svg class="icon back-icon" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path fill="currentColor" fill-rule="evenodd" d="M1 9h2V7h2V5h2V3h4v3H9v2h10v4H9v2h2v3H7v-2H5v-2H3v-2H1z"/></svg>All projects</a><span>Concept example</span></div>
+
+      <header class="map-head">
+        <img src="../../assets/concept-02.svg" width="400" height="200" alt="An example of rival strongholds across a narrow border">
+        <div><h1>PROJECT 02</h1><p class="genre">Territory strategy</p></div>
+      </header>
+      <section class="crossing" data-state="0">
+        <div class="decision">
+          <h2>Trade a secret?</h2>
+          <p>Get supplies to the port. A rival controls the pass and wants to see your next move in return for safe passage.</p>
+          <div class="options" role="group" aria-label="Choose a route" hidden>
+            <button type="button" aria-pressed="true">Make a deal</button>
+            <button type="button" aria-pressed="false">Take the coast</button>
+          </div>
+          <div class="results" role="status">
+            <p><strong>Pass · 3 turns</strong>Go through both pink hexes. You’ll arrive a turn earlier, but your rival gets a look at your next order.</p>
+            <p><strong>Coast · 4 turns</strong>Cross three coastal hexes and enter the port. Your next order stays secret. Someone else could get there first.</p>
+          </div>
+        </div>
+        <figure>
+          <svg viewBox="0 0 620 346" role="img" aria-label="A direct route crosses two pink hexes between home and the port. A southern route takes one more turn.">
+            <image href="../../assets/crossing.svg" width="620" height="380"/>
+            <g stroke="#c6ff3d" stroke-width="5" stroke-dasharray="9 6" fill="none">
+              <path class="pass" d="M130 118H490"/><path class="detour" d="M130 118L190 208H430L490 118"/>
+            </g>
+            <g fill="#060721" stroke="#c6ff3d" stroke-width="4">
+              <circle cx="130" cy="118" r="10"/><circle cx="490" cy="118" r="10"/>
+              <g class="pass"><circle cx="250" cy="118" r="9"/><circle cx="370" cy="118" r="9"/></g>
+              <g class="detour"><circle cx="190" cy="208" r="9"/><circle cx="310" cy="208" r="9"/><circle cx="430" cy="208" r="9"/></g>
+            </g>
+            <g fill="white" text-anchor="middle" font-size="26" font-family="monospace" font-weight="bold">
+              <text x="130" y="49">HOME</text><text x="490" y="49">PORT</text><text x="310" y="316">COAST</text>
+            </g>
+            <g id="cargo" transform="translate(130 118)">
+              <path d="M-20-16H20V16H-20Z" fill="#ac7524" stroke="#080923" stroke-width="5"/>
+              <path d="M-17-13H17V13H-17ZM-15-12L15 12M15-12L-15 12" stroke="#fff3a4" stroke-width="5" fill="none"/>
+            </g>
+          </svg>
+          <figcaption><span>Example</span> Each step takes one turn.</figcaption>
+          <div class="turns" hidden><button type="button" aria-label="Previous turn">−</button><span role="status">Turn 0 of 3</span><button type="button" aria-label="Advance one turn">+</button></div>
+        </figure>
+      </section>
+      <section class="terms">
+        <img src="../../assets/icon-02.svg" width="60" height="60" alt="">
+        <div><h2>Where trust begins</h2>
+          <p>In this idea for a strategy game, the map would show which border is open and when the deal expires. The rules would guarantee the crossing.</p>
+          <p>What if your friend promises to leave the port alone afterward? That’s a promise you’d have to judge for yourself.</p></div>
+      </section>
+    </div>
+  </main>
+  <footer class="foot">
+    <div class="wrap">
+      <a class="brand" href="../../" aria-label="Vectorbeam home"><img src="../../assets/logo.svg" alt="Vectorbeam" width="1460" height="166"></a>
+      <nav aria-label="Footer"><a href="../../">Home</a><a href="../../arcade/">Arcade</a><a href="../../projects/" aria-current="location">Projects</a><a href="../../studio/">Studio</a></nav>
+      <a class="group" href="https://markovchainsgroup.com/">A Markov Chains company</a>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Making a part — Voxel</title>
+  <meta name="description" content="Follow one mounting bracket from digital drawing to a pin fit. Inspect the model, plan the layers, build the arch and check the finished opening.">
+  <link rel="canonical" href="https://markovchainsgroup.com/voxel/process/">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="stylesheet" href="../assets/site.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" media="print" onload="this.media='all'">
+  <script defer src="../assets/site.js"></script>
+</head>
+<body class="process">
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast">
+  <div class="wrap">
+  <a class="logo" href="../" aria-label="Voxel home"><img src="../assets/voxel.svg" width="178" height="48" alt="Voxel"></a>
+  <button class="toggle" aria-expanded="false" aria-controls="navigation">Menu <span></span></button>
+  <nav id="navigation" aria-label="Main">
+    <a href="../">Overview</a>
+    <a href="../planner/">Print planner</a>
+    <a href="../process/" aria-current="page">Making a part</a>
+    <a href="../materials/">Materials</a>
+    <a href="../about/">About Voxel</a>
+  </nav>
+  </div>
+</header>
+<main id="main">
+
+
+
+<section class="wrap route">
+  <h1>Making a part</h1>
+  <p class="lead">The bracket needs to hold a pin at the right height and let it slide. Follow the fit from the first drawing to the assembled part.</p>
+  <figure>
+    <figcaption class="micro">Example &nbsp;/&nbsp; Mounting bracket</figcaption>
+    <div class="sequence"><a class="step" href="model/">
+<span class="ordinal">01</span>
+<img src="../assets/lug-cad.svg" alt="An outline drawing of the bracket with the axes of three holes marked.">
+<h2>Model the fit</h2><p>Define the surfaces that meet other parts. Leave space for the pin to slide through.</p></a><a class="step" href="slicing/">
+<span class="ordinal">02</span>
+<img src="../assets/lug-slice.svg" alt="The bracket divided into thin horizontal sections.">
+<h2>Plan the layers</h2><p>Choose which face goes on the bed. Preview the paths that form the curved opening.</p></a><a class="step" href="printing/">
+<span class="ordinal">03</span>
+<img src="../assets/lug-build.svg" alt="A nozzle building the base and the first part of the upright.">
+<h2>Build the arch</h2><p>Lay down the base and build the arch. Look for gaps, lifted edges and sagging.</p></a><a class="step" href="finishing/">
+<span class="ordinal">04</span>
+<img src="../assets/lug-done.svg" alt="A cylindrical pin fitted into the upper hole.">
+<h2>Test the fit</h2><p>Clear temporary supports, check the base and test the opening with a pin.</p></a></div>
+  </figure>
+</section>
+
+<section class="proof dark">
+  <div class="wrap proof-grid">
+    <div>
+      <h2>Try just the hole</h2>
+      <p class="lead">A small test piece can answer the first question. Will the pin pass through?</p>
+      <p>Keep the arch, wall thickness and print direction the same as on the bracket. Changing any of them can change the fit.</p>
+      <p>Check the whole bracket separately. A pin that slides tells you little about the load the base can carry.</p>
+      <a class="text-link" href="../planner/">Compare print orientations</a>
+    </div>
+    <figure>
+      <svg viewBox="0 0 560 431" role="img" aria-label="A sample of the curved bracket opening, with a cylindrical metal pin lined up for a fit check">
+        <defs>
+          <linearGradient id="pin" x2=".15" y2="1">
+            <stop stop-color="#676863"/><stop offset=".21" stop-color="#c5c6be"/><stop offset=".3" stop-color="#f6f6ed"/><stop offset=".58" stop-color="#777874"/><stop offset=".87" stop-color="#474843"/><stop offset="1" stop-color="#999a93"/>
+          </linearGradient>
+          <pattern id="slats" width="16" height="5" patternUnits="userSpaceOnUse"><rect width="16" height="5" fill="#ff5019"/><path d="M0 5h16" stroke="#a22709"/></pattern>
+          <pattern id="graph" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" stroke="#646561" stroke-width=".7" fill="none"/></pattern>
+        </defs>
+        <path fill="url(#graph)" d="M2 2H558V398H2Z"/>
+        <g transform="matrix(.88 .37 0 1 335 175)">
+          <path fill="#b62003" d="M-109 148V0A109 109 0 0 1 109 0V148Z"/>
+          <circle r="56" fill="#191a17"/>
+          <path d="M0 -109C60 -109 109 -60 109 0V148L28 222V74Q23 -34 -81 -35Z" fill="#b9320b"/>
+          <g transform="translate(-81 74)">
+            <path fill="url(#slats)" fill-rule="evenodd" d="M-109 148V0A109 109 0 0 1 109 0V148Z M-56 0A56 56 0 1 0 56 0A56 56 0 1 0 -56 0Z"/>
+            <circle r="56" stroke="#ff9266" fill="none" stroke-width="3"/>
+          </g>
+        </g>
+        <path d="M13 358 518 63" fill="none" stroke="#fafaf1" stroke-dasharray="6 6"/>
+        <g transform="translate(91 311) rotate(-30)">
+          <rect width="125" height="100" y="-50" fill="url(#pin)"/>
+          <ellipse rx="29" ry="50" fill="#b9bab2" stroke="#e6e6dc" stroke-width="2"/>
+          <ellipse rx="23" ry="42" fill="#ddded7"/>
+          <path d="M125 -50a29 50 0 0 1 0 100" fill="url(#pin)"/>
+        </g>
+        <g fill="none" stroke="#f0f1ec" stroke-width="1.3"><path d="M42 198V75H182M37 194l10 8m-10-123 10-8M490 289v75H377M20 22h25m-12-12v25M510 22h25m-12-12v25"/></g>
+      </svg>
+      <figcaption class="micro">Example &nbsp;/&nbsp; Arch test piece</figcaption>
+    </figure>
+  </div>
+</section>
+
+</main>
+<footer class="wrap">
+  <div class="footmark"><a class="logo" href="../" aria-label="Voxel home"><img src="../assets/voxel.svg" width="178" height="48" alt="Voxel"></a>
+    <a class="markov" href="https://markovchainsgroup.com/">A Markov Chains company</a></div>
+  <nav aria-label="Footer">
+    <a href="../">Overview</a>
+    <a href="../planner/">Print planner</a>
+    <a href="../process/" aria-current="page">Making a part</a>
+    <a href="../materials/">Materials</a>
+    <a href="../about/">About Voxel</a>
+  </nav>
+</footer>
+</body>
+</html>

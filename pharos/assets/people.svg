@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 76 116" fill="none" stroke-linejoin="round" stroke-linecap="round">
+<title>Shopper</title>
+<defs>
+<linearGradient id="warm" x2=".84" y2=".65">
+<stop offset="0.000" stop-color="#fffbde" stop-opacity="1"/>
+<stop offset="0.333" stop-color="#ffd584" stop-opacity="1"/>
+<stop offset="0.667" stop-color="#f4ac4a" stop-opacity="1"/>
+<stop offset="1.000" stop-color="#bb6c1f" stop-opacity="1"/>
+</linearGradient>
+<linearGradient id="cold" x2=".77" y2=".62">
+<stop offset="0.000" stop-color="#d0eaff" stop-opacity="1"/>
+<stop offset="0.333" stop-color="#88a7c9" stop-opacity="1"/>
+<stop offset="0.667" stop-color="#557296" stop-opacity="1"/>
+<stop offset="1.000" stop-color="#294c6e" stop-opacity="1"/>
+</linearGradient>
+<linearGradient id="trousers" x2=".75" y2=".2">
+<stop offset="0.000" stop-color="#365d80" stop-opacity="1"/>
+<stop offset="0.500" stop-color="#18314a" stop-opacity="1"/>
+<stop offset="1.000" stop-color="#0e2135" stop-opacity="1"/>
+</linearGradient>
+<linearGradient id="skin" x2=".95" y2=".2">
+<stop offset="0.000" stop-color="#f3d2b4" stop-opacity="1"/>
+<stop offset="0.500" stop-color="#c38762" stop-opacity="1"/>
+<stop offset="1.000" stop-color="#69423b" stop-opacity="1"/>
+</linearGradient>
+<linearGradient id="side" x2="0" y2="1">
+<stop offset="0.000" stop-color="#375a74" stop-opacity="1"/>
+<stop offset="1.000" stop-color="#173956" stop-opacity="1"/>
+</linearGradient>
+<pattern id="screen" width="3" height="3" patternUnits="userSpaceOnUse"><path d="M0 0h3" stroke="#071625" stroke-width=".87" opacity=".48"/></pattern>
+<linearGradient id="coat0" x2=".94" y2=".3">
+<stop offset="0.000" stop-color="#a2b4d5" stop-opacity="1"/>
+<stop offset="0.500" stop-color="#678eb1" stop-opacity="1"/>
+<stop offset="1.000" stop-color="#264568" stop-opacity="1"/>
+</linearGradient>
+<linearGradient id="coat1" x2=".94" y2=".3">
+<stop offset="0.000" stop-color="#ffbd8e" stop-opacity="1"/>
+<stop offset="0.500" stop-color="#c97452" stop-opacity="1"/>
+<stop offset="1.000" stop-color="#8c4040" stop-opacity="1"/>
+</linearGradient>
+<linearGradient id="coat2" x2=".94" y2=".3">
+<stop offset="0.000" stop-color="#99cecf" stop-opacity="1"/>
+<stop offset="0.500" stop-color="#42968f" stop-opacity="1"/>
+<stop offset="1.000" stop-color="#1e5d68" stop-opacity="1"/>
+</linearGradient>
+<linearGradient id="coat3" x2=".94" y2=".3">
+<stop offset="0.000" stop-color="#efca94" stop-opacity="1"/>
+<stop offset="0.500" stop-color="#d8ac74" stop-opacity="1"/>
+<stop offset="1.000" stop-color="#846247" stop-opacity="1"/>
+</linearGradient>
+<g id="anon">
+<path d="M9 -79a9 10 0 1 1 -18 0 9 10 0 1 1 18 0Z M-15 -58Q-14 -66 -6 -66H6Q14 -66 15 -58L17 -36Q17 -31 12 -32L9 -46 10 -33 9 -6Q9 -2 5 -2T1 -6L0 -31 -2 -6Q-2 -2 -6 -2T-10 -6L-11 -34 -10 -46 -12 -33Q-17 -30 -17 -36Z" fill="inherit" stroke="inherit" stroke-width="1.35"/>
+</g>
+</defs><style>g[id^=look]{display:none} g:target{display:inline} g:target~#dim{display:none}</style>
+<g id="look0" transform="translate(38 112) scale(1.19)">
+<path d="M5 -66Q10 -66 13 -55L21 -60L26 -63Q30 -62 26 -59L16 -49Q11 -46 8 -51Z" fill="url(#coat0)" stroke="#b1cadd" stroke-width="0.8" />
+<path d="M4 -41L12 -23L12 -6Q19 -3 18 -1Q16 1 6 -2L4 -19L-6 -37Z" fill="url(#trousers)" stroke="#b1cadd" stroke-width="0.8" />
+<path d="M3 -42L0 -24L-9 -9Q-4 -4 -7 -3L-17 -9L-10 -26L-10 -44Z" fill="url(#coat0)" stroke="#b1cadd" stroke-width="0.8" />
+<path d="M-5 -70Q2 -72 8 -67Q11 -62 9 -51L11 -40Q5 -35 -11 -40Q-12 -50 -14 -60Q-14 -66 -5 -70Z" fill="url(#coat0)" stroke="#b1cadd" stroke-width="0.8" />
+<path d="M-6 -70V-75L4 -77L4 -68Q0 -65 -6 -70Z" fill="url(#coat0)" stroke="#b1cadd" stroke-width="0.8" />
+<path d="M-6 -75C-11 -82 -8 -89 0 -89C6 -90 10 -85 9 -81L10 -77L8 -76Q7 -70 3 -71Q-2 -70 -6 -75Z" fill="url(#skin)" stroke="#b1cadd" stroke-width="0.9" />
+<path d="M-9 -65Q-15 -64 -15 -57L-17 -49L-13 -39Q-14 -34 -9 -35L-8 -39L-10 -50L-6 -60" fill="url(#coat0)" stroke="#b1cadd" stroke-width="0.8" />
+<path d="M-22 -29L-11 -38L-3 -30M-27 -29L-13 -39L0 -28" fill="none" stroke="#b1cadd" stroke-width="1" />
+<path d="M-29 -27L-19 -32L1 -26L-8 -20Z" fill="#13273b" stroke="#b1cadd" stroke-width="0.8" />
+<path d="M-29 -27L-8 -20L1 -26L-1 -15L-9 -10L-26 -16Z" fill="url(#side)" stroke="#b1cadd" stroke-width="0.8" />
+<path d="M-27 -24L-8 -18L0 -23M-8 -20L-9 -10M-24 -21L-23 -17M-20 -20L-19 -16M-16 -19L-15 -15M-12 -18L-11 -14" fill="none" stroke="#b1cadd" stroke-width="0.8" />
+
+<path d="M-9 -78Q-12 -92 3 -91Q8 -90 10 -83L2 -83 -3 -77 -4 -73Z" fill="#30212e" stroke="#786264" stroke-width="0.8"/>
+<path d="M-10 -84Q-7 -96 2 -93L9 -87 14 -84 9 -83Z" fill="#72aace" stroke="#c4d3de" stroke-width="0.8"/>
+<path d="M6 -80h.8" fill="none" stroke="#3c2927" stroke-width="1"/>
+</g>
+<g id="look1" transform="translate(38 112) scale(1.19)">
+<path d="M-3 -42L9 -42L8 -20L11 -7L17 -3Q20 1 13 0L3 -3L-1 -19Z" fill="url(#trousers)" stroke="#b1cadd" stroke-width="0.8" />
+<path d="M-11 -45L3 -42L0 -20L-5 -7Q3 -3 -1 -2Q-4 0 -12 -5L-10 -23Z" fill="url(#trousers)" stroke="#b1cadd" stroke-width="0.8" />
+<path d="M4 -67L12 -63L15 -55L25 -61L30 -63L32 -60L16 -48Q10 -46 6 -51Z" fill="url(#skin)" stroke="#b1cadd" stroke-width="0.8" />
+<path d="M-5 -70Q2 -72 8 -67Q11 -62 9 -51L11 -40Q5 -35 -11 -40Q-12 -50 -14 -60Q-14 -66 -5 -70Z" fill="url(#coat1)" stroke="#b1cadd" stroke-width="0.8" />
+<path d="M-6 -70V-75L4 -77L4 -68Q0 -65 -6 -70Z" fill="url(#coat1)" stroke="#b1cadd" stroke-width="0.8" />
+<path d="M-6 -75C-11 -82 -8 -89 0 -89C6 -90 10 -85 9 -81L10 -77L8 -76Q7 -70 3 -71Q-2 -70 -6 -75Z" fill="url(#skin)" stroke="#b1cadd" stroke-width="0.9" />
+<path d="M-8 -79Q-11 -70 -16 -65Q-5 -60 2 -70L4 -83Q-4 -91 -8 -79Z" fill="#31212c" stroke="#b1cadd" stroke-width="0.8" />
+<path d="M-12 -64Q-15 -61 -11 -52L-6 -44L11 -47L16 -49L16 -52L10 -52L-1 -51L-6 -62" fill="url(#coat1)" stroke="#b1cadd" stroke-width="0.8" />
+
+<path d="M-9 -78Q-12 -92 3 -91Q8 -90 10 -83L2 -83 -3 -77 -4 -73Z" fill="#30212e" stroke="#786264" stroke-width="0.8"/>
+<path d="M6 -80h.8" fill="none" stroke="#3c2927" stroke-width="1"/>
+</g>
+<g id="look2" transform="translate(38 112) scale(1.19)">
+<path d="M-3 -42L9 -42L8 -20L11 -7L17 -3Q20 1 13 0L3 -3L-1 -19Z" fill="url(#trousers)" stroke="#b1cadd" stroke-width="0.8" />
+<path d="M-11 -45L3 -42L0 -20L-5 -7Q3 -3 -1 -2Q-4 0 -12 -5L-10 -23Z" fill="url(#trousers)" stroke="#b1cadd" stroke-width="0.8" />
+<path d="M6 -67Q13 -63 13 -55L15 -42L11 -38L6 -53Z" fill="url(#trousers)" stroke="#b1cadd" stroke-width="0.8" />
+<path d="M-5 -70Q2 -72 8 -67Q11 -62 9 -51L11 -40Q5 -35 -11 -40Q-12 -50 -14 -60Q-14 -66 -5 -70Z" fill="url(#coat2)" stroke="#b1cadd" stroke-width="0.8" />
+<path d="M-6 -70V-75L4 -77L4 -68Q0 -65 -6 -70Z" fill="url(#coat2)" stroke="#b1cadd" stroke-width="0.8" />
+<path d="M-6 -75C-11 -82 -8 -89 0 -89C6 -90 10 -85 9 -81L10 -77L8 -76Q7 -70 3 -71Q-2 -70 -6 -75Z" fill="url(#skin)" stroke="#b1cadd" stroke-width="0.9" />
+<path d="M-9 -65Q-15 -64 -15 -57L-17 -49L-13 -39Q-14 -34 -9 -35L-8 -39L-10 -50L-6 -60" fill="url(#coat2)" stroke="#b1cadd" stroke-width="0.8" />
+<path d="M-22 -29L-11 -38L-3 -30M-27 -29L-13 -39L0 -28" fill="none" stroke="#b1cadd" stroke-width="1" />
+<path d="M-29 -27L-19 -32L1 -26L-8 -20Z" fill="#13273b" stroke="#b1cadd" stroke-width="0.8" />
+<path d="M-29 -27L-8 -20L1 -26L-1 -15L-9 -10L-26 -16Z" fill="url(#side)" stroke="#b1cadd" stroke-width="0.8" />
+<path d="M-27 -24L-8 -18L0 -23M-8 -20L-9 -10M-24 -21L-23 -17M-20 -20L-19 -16M-16 -19L-15 -15M-12 -18L-11 -14" fill="none" stroke="#b1cadd" stroke-width="0.8" />
+
+<path d="M-9 -78Q-12 -92 3 -91Q8 -90 10 -83L2 -83 -3 -77 -4 -73Z" fill="#30212e" stroke="#786264" stroke-width="0.8"/>
+<path d="M-10 -53l18 2m-18 3 18 2" fill="none" stroke="#cedde4" stroke-width="1.5"/>
+<path d="M6 -80h.8" fill="none" stroke="#3c2927" stroke-width="1"/>
+</g>
+<g id="look3" transform="translate(38 112) scale(1.19)">
+<path d="M-3 -42L9 -42L8 -20L11 -7L17 -3Q20 1 13 0L3 -3L-1 -19Z" fill="url(#trousers)" stroke="#b1cadd" stroke-width="0.8" />
+<path d="M-11 -45L3 -42L0 -20L-5 -7Q3 -3 -1 -2Q-4 0 -12 -5L-10 -23Z" fill="url(#trousers)" stroke="#b1cadd" stroke-width="0.8" />
+<path d="M6 -67Q13 -63 13 -55L15 -42L11 -38L6 -53Z" fill="url(#trousers)" stroke="#b1cadd" stroke-width="0.8" />
+<path d="M-5 -70Q2 -72 8 -67Q11 -62 9 -51L11 -40Q5 -35 -11 -40Q-12 -50 -14 -60Q-14 -66 -5 -70Z" fill="url(#coat3)" stroke="#b1cadd" stroke-width="0.8" />
+<path d="M-6 -70V-75L4 -77L4 -68Q0 -65 -6 -70Z" fill="url(#coat3)" stroke="#b1cadd" stroke-width="0.8" />
+<path d="M-6 -75C-11 -82 -8 -89 0 -89C6 -90 10 -85 9 -81L10 -77L8 -76Q7 -70 3 -71Q-2 -70 -6 -75Z" fill="url(#skin)" stroke="#b1cadd" stroke-width="0.9" />
+<path d="M-8 -79Q-11 -70 -16 -65Q-5 -60 2 -70L4 -83Q-4 -91 -8 -79Z" fill="#31212c" stroke="#b1cadd" stroke-width="0.8" />
+<path d="M-9 -64Q-15 -63 -13 -56L-9 -48L6 -43L10 -45L7 -48L-3 -53L-5 -62" fill="url(#coat3)" stroke="#b1cadd" stroke-width="0.8" />
+
+<path d="M-9 -78Q-12 -92 3 -91Q8 -90 10 -83L2 -83 -3 -77 -4 -73Z" fill="#30212e" stroke="#786264" stroke-width="0.8"/>
+<path d="M-10 -68l9 17 8 -18 -7 4Z" fill="#dedcd0" stroke="#d8c798" stroke-width="0.8"/>
+<path d="M6 -80h.8" fill="none" stroke="#3c2927" stroke-width="1"/>
+</g>
+<g transform="translate(38 112) scale(1.19)" id="lookAmber" fill="url(#warm)" stroke="#fff7bd">
+<use href="#anon" transform="translate(0 0) "/>
+<use href="#anon" fill="url(#screen)" stroke="none"/>
+</g>
+<g transform="translate(38 112) scale(1.19)" id="dim" fill="url(#cold)" stroke="#b0d3ee">
+<use href="#anon" transform="translate(0 0) "/>
+<use href="#anon" fill="url(#screen)" stroke="none"/>
+</g>
+</svg>

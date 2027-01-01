@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 300" preserveAspectRatio="none" fill="none">
+ <path fill="#fcfff2" d="M0 0H1440V300H0Z"/>
+ <g stroke="#1fc4bc" stroke-opacity=".15">
+  <path stroke-width="17" d="M0 10H1440M0 46H1440"/>
+  <path stroke-width="23" d="M0 87H1440M0 134H1440"/>
+  <path stroke-width="28" d="M0 188H1440M0 246H1440"/>
+  <path stroke-width="34" d="M0 311H1440"/>
+ </g>
+ <g fill="#21cabb" opacity=".142">
+  <path id="cloth" d="M697 0H743L759 300H681ZM605 0H651L603 300H525ZM513 0H559L447 300H369ZM421 0H467L291 300H213ZM329 0H375L135 300H57ZM237 0H283L-21 300H-99ZM145 0H191L-177 300H-255ZM53 0H99L-333 300H-411Z"/>
+  <use href="#cloth" transform="translate(1440 0)scale(-1 1)"/>
+ </g>
+</svg>

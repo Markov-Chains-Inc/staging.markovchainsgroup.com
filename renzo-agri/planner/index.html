@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en" id="top">
+<head>
+  <meta charset="utf-8"><meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Farm planner — Renzo Agri</title>
+  <meta name="description" content="Plant three example fields and follow irrigation, days of work and soil rest through the seasons. Compare different crops and a drier year.">
+  <link rel="canonical" href="https://markovchainsgroup.com/renzo-agri/planner/">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&amp;family=Newsreader:ital,opsz,wght@0,60,400;0,60,500;1,60,400&amp;display=swap">
+  <script src="../assets/main.js" defer></script>
+  <script src="../assets/farm.js" defer></script>
+</head>
+<body class="planner">
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="mast-inner">
+    <a class="brand" href="../"><img src="../assets/favicon.svg" alt="" width="55" height="50">Renzo Agri</a>
+    <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="navigation"><span>Menu</span><svg class="icon menu" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M1 8h22M1 16h22"/></svg><svg class="icon close" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="m4 4 16 16M4 20 20 4"/></svg></button>
+    <nav id="navigation" aria-label="Main">
+      <div class="nav-start">
+        <a href="../plan/">Our plan</a>
+        <div class="guide-nav">
+          <a href="../field-guide/">The land</a>
+          <button type="button" aria-label="Land topics" aria-controls="topics" aria-expanded="false"><svg class="icon down" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="m5 9 7 7 7-7"/></svg></button>
+          <div id="topics" hidden><a href="../field-guide/soil/">Soil</a><a href="../field-guide/water/">Water</a><a href="../field-guide/terrain/">Terrain</a></div>
+        </div>
+      </div>
+      <div class="nav-end"><a href="../seasons/">Farming year</a><a href="../planner/" aria-current="page">Farm planner</a></div>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="workbench wrap">
+  <div class="tool-head">
+    <div><h1>Farm <em>planner</em></h1><p>Select a plot, choose a crop and turn through the seasons.</p></div>
+    <button class="reset" type="button" hidden><svg class="icon" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" stroke="currentColor" fill="none" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path d="M5 12A12 12 0 1 1 6 23M5 4V13H14"/></svg>Reset example</button>
+  </div>
+  <section class="instrument" aria-label="Farm layout">
+    <div class="tool-bar"><span>Example farm · 4 ha</span><div class="season-switch" role="group" aria-label="Season" hidden><button type="button" data-season="spring" aria-pressed="false"><svg class="icon spring" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M11 21c2-6 2-11-3-14M12.3 13C6 14 3 10 2 4c7 0 11 3 10.3 9Zm.4 4C12 11 17 8 22 8c0 5-3 10-9.3 9ZM13 17l5-5"/></svg>Spring</button><button type="button" data-season="summer" aria-pressed="true"><svg class="icon summer" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2.3 2.3m11.4 11.4L20 20M4 20l2.3-2.3M17.7 6.3 20 4"/></svg>Summer</button><button type="button" data-season="autumn" aria-pressed="false"><svg class="icon autumn" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18C0 7 14 7 20 2c2 15-3 20-14 16Zm-3 4L16 9M10 15l.4-4m1.4 1.8 4 .2"/></svg>Autumn</button><button type="button" data-season="winter" aria-pressed="false"><svg class="icon winter" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M12 1v22M2.5 6.5l19 11m0-11-19 11M9 3l3 3 3-3M9 21l3-3 3 3M3 10l4-1-1-4m15 9-4 1 1 4m-15-5 4 1-1 4M21 10l-4-1 1-4"/></svg>Winter</button></div></div>
+    <div class="layout">
+      <div class="aerial grain">
+    <svg aria-hidden="true" viewBox="0 0 840 550" preserveAspectRatio="none">
+      <defs><pattern id="crop-A-0" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(-62)"><path fill="#e8b659" d="M0 0h9v9H0z"/><path stroke="#bb802d" stroke-width="3.78" d="M0 4.5h9"/><path stroke="#ffe08d" stroke-width="1.6199999999999999" d="M0 2.61h9"/></pattern>
+<pattern id="crop-B-0" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(28)"><path fill="#e8b659" d="M0 0h9v9H0z"/><path stroke="#bb802d" stroke-width="3.78" d="M0 4.5h9"/><path stroke="#ffe08d" stroke-width="1.6199999999999999" d="M0 2.61h9"/></pattern>
+<pattern id="crop-C-0" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(-26)"><path fill="#e8b659" d="M0 0h9v9H0z"/><path stroke="#bb802d" stroke-width="3.78" d="M0 4.5h9"/><path stroke="#ffe08d" stroke-width="1.6199999999999999" d="M0 2.61h9"/></pattern>
+<pattern id="crop-A-1" width="24" height="24" patternUnits="userSpaceOnUse" patternTransform="rotate(-62)"><path fill="#a26439" d="M0 0h24v24H0z"/><path stroke="#263f28" stroke-width="10.08" d="M0 12.0h24"/><path stroke="#809644" stroke-width="4.32" d="M0 6.959999999999999h24"/><path stroke="#587436" stroke-width="7" stroke-dasharray="7 1" d="M0 11H24"/><circle r="2.5" cx="10" cy="14" fill="#ec6431"/><circle r="2" cx="17" cy="11" fill="#e59943"/></pattern>
+<pattern id="crop-B-1" width="24" height="24" patternUnits="userSpaceOnUse" patternTransform="rotate(28)"><path fill="#a26439" d="M0 0h24v24H0z"/><path stroke="#263f28" stroke-width="10.08" d="M0 12.0h24"/><path stroke="#809644" stroke-width="4.32" d="M0 6.959999999999999h24"/><path stroke="#587436" stroke-width="7" stroke-dasharray="7 1" d="M0 11H24"/><circle r="2.5" cx="10" cy="14" fill="#ec6431"/><circle r="2" cx="17" cy="11" fill="#e59943"/></pattern>
+<pattern id="crop-C-1" width="24" height="24" patternUnits="userSpaceOnUse" patternTransform="rotate(-26)"><path fill="#a26439" d="M0 0h24v24H0z"/><path stroke="#263f28" stroke-width="10.08" d="M0 12.0h24"/><path stroke="#809644" stroke-width="4.32" d="M0 6.959999999999999h24"/><path stroke="#587436" stroke-width="7" stroke-dasharray="7 1" d="M0 11H24"/><circle r="2.5" cx="10" cy="14" fill="#ec6431"/><circle r="2" cx="17" cy="11" fill="#e59943"/></pattern>
+<pattern id="crop-A-2" width="17" height="17" patternUnits="userSpaceOnUse" patternTransform="rotate(-62)"><path fill="#98a451" d="M0 0h17v17H0z"/><path stroke="#60773c" stroke-width="7.14" d="M0 8.5h17"/><path stroke="#e0df87" stroke-width="3.06" d="M0 4.93h17"/><circle r="2" cx="3" cy="5" fill="#e0df87"/><circle r="1.5" cx="9" cy="13" fill="#f8dfa6"/></pattern>
+<pattern id="crop-B-2" width="17" height="17" patternUnits="userSpaceOnUse" patternTransform="rotate(28)"><path fill="#98a451" d="M0 0h17v17H0z"/><path stroke="#60773c" stroke-width="7.14" d="M0 8.5h17"/><path stroke="#e0df87" stroke-width="3.06" d="M0 4.93h17"/><circle r="2" cx="3" cy="5" fill="#e0df87"/><circle r="1.5" cx="9" cy="13" fill="#f8dfa6"/></pattern>
+<pattern id="crop-C-2" width="17" height="17" patternUnits="userSpaceOnUse" patternTransform="rotate(-26)"><path fill="#98a451" d="M0 0h17v17H0z"/><path stroke="#60773c" stroke-width="7.14" d="M0 8.5h17"/><path stroke="#e0df87" stroke-width="3.06" d="M0 4.93h17"/><circle r="2" cx="3" cy="5" fill="#e0df87"/><circle r="1.5" cx="9" cy="13" fill="#f8dfa6"/></pattern>
+<pattern id="crop-A-3" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(-62)"><path fill="#c9b469" d="M0 0h14v14H0z"/><path stroke="#7d743e" stroke-width="5.88" d="M0 7.0h14"/><path stroke="#efdd92" stroke-width="2.52" d="M0 4.06h14"/><circle r="2" cx="3" cy="5" fill="#efdd92"/><circle r="1.5" cx="9" cy="13" fill="#f8dfa6"/></pattern>
+<pattern id="crop-B-3" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(28)"><path fill="#c9b469" d="M0 0h14v14H0z"/><path stroke="#7d743e" stroke-width="5.88" d="M0 7.0h14"/><path stroke="#efdd92" stroke-width="2.52" d="M0 4.06h14"/><circle r="2" cx="3" cy="5" fill="#efdd92"/><circle r="1.5" cx="9" cy="13" fill="#f8dfa6"/></pattern>
+<pattern id="crop-C-3" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(-26)"><path fill="#c9b469" d="M0 0h14v14H0z"/><path stroke="#7d743e" stroke-width="5.88" d="M0 7.0h14"/><path stroke="#efdd92" stroke-width="2.52" d="M0 4.06h14"/><circle r="2" cx="3" cy="5" fill="#efdd92"/><circle r="1.5" cx="9" cy="13" fill="#f8dfa6"/></pattern>
+<pattern id="crop-A-4" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(-62)"><path fill="#93a550" d="M0 0h10v10H0z"/><path stroke="#64782d" stroke-width="4.2" d="M0 5.0h10"/><path stroke="#d0d981" stroke-width="1.7999999999999998" d="M0 2.9h10"/></pattern>
+<pattern id="crop-B-4" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(28)"><path fill="#93a550" d="M0 0h10v10H0z"/><path stroke="#64782d" stroke-width="4.2" d="M0 5.0h10"/><path stroke="#d0d981" stroke-width="1.7999999999999998" d="M0 2.9h10"/></pattern>
+<pattern id="crop-C-4" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(-26)"><path fill="#93a550" d="M0 0h10v10H0z"/><path stroke="#64782d" stroke-width="4.2" d="M0 5.0h10"/><path stroke="#d0d981" stroke-width="1.7999999999999998" d="M0 2.9h10"/></pattern>
+<pattern id="crop-A-5" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(-62)"><path fill="#b67d53" d="M0 0h14v14H0z"/><path stroke="#824429" stroke-width="5.88" d="M0 7.0h14"/><path stroke="#da9b66" stroke-width="2.52" d="M0 4.06h14"/></pattern>
+<pattern id="crop-B-5" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(28)"><path fill="#b67d53" d="M0 0h14v14H0z"/><path stroke="#824429" stroke-width="5.88" d="M0 7.0h14"/><path stroke="#da9b66" stroke-width="2.52" d="M0 4.06h14"/></pattern>
+<pattern id="crop-C-5" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(-26)"><path fill="#b67d53" d="M0 0h14v14H0z"/><path stroke="#824429" stroke-width="5.88" d="M0 7.0h14"/><path stroke="#da9b66" stroke-width="2.52" d="M0 4.06h14"/></pattern>
+<pattern id="crop-A-6" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(-62)"><path fill="#96a885" d="M0 0h12v12H0z"/><path stroke="#5f754a" stroke-width="5.04" d="M0 6.0h12"/><path stroke="#cdd9b7" stroke-width="2.16" d="M0 3.4799999999999995h12"/></pattern>
+<pattern id="crop-B-6" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(28)"><path fill="#96a885" d="M0 0h12v12H0z"/><path stroke="#5f754a" stroke-width="5.04" d="M0 6.0h12"/><path stroke="#cdd9b7" stroke-width="2.16" d="M0 3.4799999999999995h12"/></pattern>
+<pattern id="crop-C-6" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(-26)"><path fill="#96a885" d="M0 0h12v12H0z"/><path stroke="#5f754a" stroke-width="5.04" d="M0 6.0h12"/><path stroke="#cdd9b7" stroke-width="2.16" d="M0 3.4799999999999995h12"/></pattern>
+<pattern id="crop-A-7" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(-62)"><path fill="#ca9a5a" d="M0 0h10v10H0z"/><path stroke="#97672e" stroke-width="4.2" d="M0 5.0h10"/><path stroke="#e8c589" stroke-width="1.7999999999999998" d="M0 2.9h10"/></pattern>
+<pattern id="crop-B-7" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(28)"><path fill="#ca9a5a" d="M0 0h10v10H0z"/><path stroke="#97672e" stroke-width="4.2" d="M0 5.0h10"/><path stroke="#e8c589" stroke-width="1.7999999999999998" d="M0 2.9h10"/></pattern>
+<pattern id="crop-C-7" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(-26)"><path fill="#ca9a5a" d="M0 0h10v10H0z"/><path stroke="#97672e" stroke-width="4.2" d="M0 5.0h10"/><path stroke="#e8c589" stroke-width="1.7999999999999998" d="M0 2.9h10"/></pattern>
+</defs>
+      <path data-field="C" fill="url(#crop-C-2)" d="M0 0H840V550H0Z"/>
+      <path data-field="B" fill="url(#crop-B-1)" d="M0-50H551C624 135 439 152 548 264S724 390 584 577H0Z"/>
+      <path data-field="A" fill="url(#crop-A-0)" d="M0 0H337V128C375 197 348 213 294 278S155 464 195 570H0Z"/>
+    </svg>
+    <img src="../assets/banks.svg" alt="Overhead view of three example fields separated by a track and a stream.">
+    <div class="markers" role="group" aria-label="Select a plot" hidden><button type="button" class="pin" data-plot="A" aria-pressed="true"><span>A</span> <b>Wheat</b></button><button type="button" class="pin" data-plot="B" aria-pressed="false"><span>B</span> <b>Tomatoes</b></button><button type="button" class="pin" data-plot="C" aria-pressed="false"><span>C</span> <b>Clover</b></button></div>
+  </div>
+      <div class="inspector">
+        <h2 id="plot-title">Plot A <span>2 ha</span></h2>
+        <div class="crop-buttons" role="group" aria-label="Planting for selected plot" hidden><button type="button" data-crop="wheat" aria-pressed="true"><svg class="icon" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" stroke="currentColor" fill="none" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path d="M5 28 23 9M21 12Q20 6 28 3Q27 10 21 12ZM17 15Q13 11 17 5Q20 10 17 15ZM11 21Q7 17 11 11Q14 16 11 21ZM17 16Q21 20 27 15Q21 13 17 16ZM11 22Q17 25 21 21Q16 19 11 22Z"/></svg>Wheat</button><button type="button" data-crop="tomatoes" aria-pressed="false"><svg class="icon" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" stroke="currentColor" fill="none" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path d="M14 10C-2 7 3 29 15 27C29 30 34 7 18 10M15 10 10 6 16 9 22 6 19 10 24 13 17 12 14 15 14 12 8 13ZM16 10Q15 5 18 2M8 16Q7 20 10 22"/></svg>Tomatoes</button><button type="button" data-crop="chickpeas" aria-pressed="false"><svg class="icon" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" stroke="currentColor" fill="none" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path d="M8 17Q2 17 5 23Q9 30 17 24Q21 19 14 15L12 12ZM14 10C15 3 26 4 27 10L29 13 26 14Q25 21 20 19M8 19Q9 17 12 18"/></svg>Chickpeas</button><button type="button" data-crop="clover" aria-pressed="false"><svg class="icon" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" stroke="currentColor" fill="none" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path d="M16 16C2 16 3 5 8 7C9 0 20 7 16 16ZM16 16C18 2 28 4 26 10C32 12 26 20 16 16ZM16 16C30 17 27 28 22 25C20 31 11 26 16 16ZM16 16Q7 20 5 29M16 16C3 12 0 20 5 21Q9 28 16 16Z"/></svg>Clover</button></div>
+        <div class="current-job" aria-live="polite" aria-atomic="true">
+          <h3 id="job">Harvest the wheat</h3>
+          <p id="plot-info">Cut the grain and leave the stubble to protect the soil.</p>
+          <p id="plot-totals">Food crop · 0 m³ · 4 days</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="totals">
+    <div class="totals-head"><h2 id="period">Summer on the farm</h2>
+      <div class="weather" role="group" aria-label="Rain scenario" hidden>
+        <button type="button" data-sky="usual" aria-pressed="true">Usual rain</button><button type="button" data-sky="dry" aria-pressed="false">Drier year</button>
+      </div>
+    </div>
+    <div class="metrics" aria-live="polite" aria-atomic="true">
+      <div><svg class="icon" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" stroke="currentColor" fill="none" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path d="M16 3C12 10 6 15 6 19A10 10 0 0 0 26 19C26 15 20 10 16 3ZM11 19Q11 23 15 24"/></svg><div><h3>Irrigation</h3><p id="water">1,800 m³</p></div></div>
+      <div><svg class="icon" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" stroke="currentColor" fill="none" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path d="M3 19Q16 16 29 19M3 24Q16 21 29 24M15 17Q14 10 21 7M17 11Q17 3 27 3Q25 13 17 11ZM14 13Q7 13 5 6Q12 6 14 13Z"/></svg><div><h3>Soil at rest</h3><p id="rest">1 ha</p></div></div>
+      <div><svg class="icon" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" stroke="currentColor" fill="none" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path d="M16 3A13 13 0 1 0 16.01 3ZM16 9V17L21 20"/></svg><div><h3>Work</h3><p id="work">31 days</p></div></div>
+    </div>
+    <p id="outcome">Tomatoes need the most irrigation this summer. Clover keeps a hectare under cover.</p>
+  </section>
+  <section class="compare">
+    <h2>Compare the seasons</h2>
+    <p>Example totals for all three plots. Choose a season to see its work.</p>
+    <div class="ledger">
+      <div><span>Season</span><span>Water</span><span>Rest</span><span>Work</span></div>
+      <div id="season-rows"></div>
+    </div>
+    <div class="jobs" aria-live="polite" aria-atomic="true">
+      <h3 id="jobs-heading">Summer jobs</h3>
+      <ul>
+        <li><span>A · Wheat</span><span>Harvest the wheat</span><span>4 days</span></li>
+        <li><span>B · Tomatoes</span><span>Pick ripe tomatoes</span><span>26 days</span></li>
+        <li><span>C · Clover</span><span>Mow the clover</span><span>1 day</span></li>
+      </ul>
+    </div>
+    <p id="annual"></p>
+    <noscript><p>The summer example has two hectares of wheat, one of tomatoes and one of clover. Over the year the farm takes 3,000 m³ of irrigation and 67 days of work. Changing the crop mix alters both the water budget and the time needed for field work. Enable JavaScript to edit the fields.</p></noscript>
+    <details><summary>How this example works</summary>
+      <p>The drawing is schematic. Plot A represents two hectares and plots B and C one hectare each. Each crop choice sets one plot’s full year. The seasons are snapshots in a repeating cycle. A wheat crop sown in autumn grows through winter and ripens the following summer.</p>
+      <p>Water is extra irrigation. Each millimetre over a hectare takes 10 cubic metres. A drier year adds half as much again to each irrigation depth. This example holds work and rest fixed when rainfall changes.</p>
+      <p>Rest counts land without a food crop in that season, including clover, winter cover or crop remains. It describes a break from production. It does not measure soil health.</p>
+      <p>One day means one person working for a day. All rates are illustrative. Real timings and quantities depend on the site, weather, equipment and variety.</p>
+      <div id="rates"></div>
+    </details>
+  </section>
+</div>
+
+</main>
+<footer>
+  <div class="wrap">
+    <div class="footer-main">
+      <div><a class="brand" href="../"><img src="../assets/favicon.svg" alt="" width="55" height="50">Renzo Agri</a></div>
+      <nav aria-label="Footer"><a href="../">Home</a><a href="../plan/">Our plan</a><a href="../seasons/">Farming year</a><a href="../planner/" aria-current="page">Farm planner</a></nav>
+      <nav aria-label="The land"><a href="../field-guide/">The land</a><a href="../field-guide/soil/">Soil</a><a href="../field-guide/water/">Water</a><a href="../field-guide/terrain/">Terrain</a></nav>
+    </div>
+    <div class="footer-end"><a href="https://markovchainsgroup.com/">A Markov Chains company</a><a href="#top">Back to top <svg class="icon arrow" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h20m-6-6 6 6-6 6"/></svg></a></div>
+  </div>
+</footer>
+</body>
+</html>

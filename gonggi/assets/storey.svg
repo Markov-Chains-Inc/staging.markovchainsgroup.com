@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 44" fill="none" stroke="#25265e" stroke-linejoin="round" preserveAspectRatio="none">
+  <defs>
+    <pattern id="pane" width="30" height="44" patternUnits="userSpaceOnUse">
+      <path fill="#fff" d="M0 0h3v44H0Z"/>
+      <path stroke="#9499ba" d="M5 0v44M0 10h30"/>
+      <path fill="#fff" stroke="none" opacity=".36" d="M6 11h7L6 25Zm10 0H30L15 39H6v-9Z"/>
+    </pattern>
+    <g id="desk">
+      <path d="M0 39v-9h24v9m-24-8h24M11 29v-3"/>
+      <path d="M5 20h12v7H5Zm20 13h6v-8h2v10h-8Zm4 0v6" fill="#686b9a"/>
+    </g>
+    <g id="plant">
+      <path d="M0 39h7l2-8H-2ZM4 31Q-6 28-5 20Q1 22 4 31Q0 16 6 13Q9 16 6 26Q9 19 14 18Q13 28 4 31Z" fill="#8386ac"/>
+    </g>
+  </defs>
+  <path d="M0 0h300v44H0Z" fill="#dde1f3"/>
+  <path d="M0 4h300v4H0ZM0 37h300v4H0Z" fill="#adb3d4" stroke="none"/>
+  <path d="M15 6h40m27 0h40m33 0h40m48 0h32" stroke="#fff" stroke-width="2"/>
+  <use href="#plant" x="18"/><use href="#desk" x="42"/><use href="#desk" x="99"/>
+  <path d="M137 5h39v34h-39Z" fill="#9096ba"/><path d="M142 39V14h27v25Zm13-25v25M151 10h10" fill="#f4f5ff"/>
+  <use href="#desk" x="188"/><use href="#desk" x="244"/><use href="#plant" x="286"/>
+  <path d="M0 1h300v39H0Z" fill="url(#pane)"/>
+  <path d="M0 43h300M0 2h300" stroke-width="3"/>
+</svg>

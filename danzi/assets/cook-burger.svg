@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="640 240 180 126" fill="#fff1d2" stroke="#191810" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+<style>@media(prefers-reduced-motion:no-preference){.steam{animation:rise 2s ease-out 2 alternate}@keyframes rise{to{opacity:.48;transform:translateY(-6px)}}}</style>
+<path d="M749 291L743 300L703 303L694 289L731 281Z"/>
+<path d="M713 296L728 292M708 291L727 287" stroke-width="2"/><defs><g id="patty">
+<rect width="49" height="13" x="-24" y="-8" rx="6" fill="#86351a"/><ellipse rx="24" ry="7" cy="-9" fill="#df6326"/><path d="M-13-5L-7-13M-2-5L4-13M9-6L15-12" stroke-width="2.5"/>
+</g></defs>
+<use href="#patty" transform="translate(716 278) rotate(16)"/>
+<use href="#patty" transform="translate(681 329)"/>
+<use href="#patty" transform="translate(742 329)"/>
+<path d="M695 261L690 256M707 253L706 247M736 262L739 256" stroke-width="3"/>
+<g class="steam" fill="none" stroke-width="3"><path d="M666 311C649 297 678 296 662 277M683 308C676 299 696 292 683 281"/></g>
+</svg>

@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Match maker — Holon</title>
+  <meta name="description" content="Simulate a distributed computing job. Change a machine, split frames, interrupt a render and see which results return.">
+  <meta name="theme-color" content="#f1eff8">
+  <link rel="canonical" href="https://markovchainsgroup.com/holon/how-it-works/">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;450;500;550;600;650;700&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="../assets/site.css">
+  <script defer src="../assets/site.js"></script>
+</head>
+<body class="maker">
+  <a class="skip" href="#main">Skip to content</a>
+  <header id="top">
+    <div class="wrap head">
+      <a href="../" class="mark" aria-label="Holon home"><img src="../assets/holon.svg" width="148" height="38" alt="Holon"></a>
+      <button class="menu interactive" aria-controls="primary" aria-expanded="false">Menu <svg class="icon menu" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M2 8h20M2 16h20"/></svg></button>
+      <nav id="primary" aria-label="Main">
+        <a href="../" class="home-link">Overview</a>
+        <a href="../marketplace/" class="market-link">Marketplace</a>
+        <div class="roles">
+          <a href="../marketplace/need/" class="need-link"><svg class="icon need" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M12 2v12m-5-5 5 5 5-5M4 14v6h16v-6"/></svg>I need compute</a>
+          <a href="../marketplace/have/" class="have-link"><svg class="icon have" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M12 15V3M7 8l5-5 5 5M4 14v6h16v-6"/></svg>I have compute</a>
+        </div>
+        <a href="../how-it-works/" class="maker-link" aria-current="page">Match maker</a>
+        <a href="../plan/" class="plan-link">The plan</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+
+    <div class="wrap maker-intro">
+      <h1>Match maker</h1>
+      <p>Run the animation job. Disconnect a machine to see where its frames go.</p>
+    </div>
+    <section class="wrap simulator" aria-label="Example render simulation">
+      <div class="setup">
+        <div class="example-head">
+          <span class="note">Example · Render</span>
+          <button class="interactive reset"><svg class="icon reset" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M4 10a8 8 0 1 1 1 7M4 4v6h6"/></svg> Reset</button>
+        </div>
+        <div class="pills" role="group" data-choice="side" aria-label="Edit the example"><button data-value="need" aria-pressed="true" disabled>Job</button><button data-value="have" aria-pressed="false" disabled>Machine</button></div>
+        <div class="job-pane">
+          <img class="desk-image" src="../assets/desk.svg" alt="Animator’s workstation">
+          <div class="setting" data-setting="frames">
+              <span>Frames</span>
+              <div class="stepper">
+                <button aria-label="Decrease frames" disabled>−</button>
+                <output aria-label="Frames">12</output>
+                <button aria-label="Increase frames" disabled>+</button>
+              </div>
+            </div><div class="setting" data-setting="cores">
+              <span>Cores per frame</span>
+              <div class="stepper">
+                <button aria-label="Decrease cores per frame" disabled>−</button>
+                <output aria-label="Cores per frame">2</output>
+                <button aria-label="Increase cores per frame" disabled>+</button>
+              </div>
+            </div><div class="setting" data-setting="ram">
+              <span>Memory per frame</span>
+              <div class="stepper">
+                <button aria-label="Decrease memory per frame" disabled>−</button>
+                <output aria-label="Memory per frame">4 GB</output>
+                <button aria-label="Increase memory per frame" disabled>+</button>
+              </div>
+            </div>
+        </div>
+        <div class="host-pane" hidden>
+          <div class="pills" role="group" data-choice="machine" aria-label="Choose a machine"><button data-value="studio" aria-pressed="true" disabled>Studio</button><button data-value="lab" aria-pressed="false" disabled>Lab</button><button data-value="office" aria-pressed="false" disabled>Office</button></div>
+          <div class="setting" data-setting="shared">
+              <span>Cores to share</span>
+              <div class="stepper">
+                <button aria-label="Decrease cores to share" disabled>−</button>
+                <output aria-label="Cores to share">4</output>
+                <button aria-label="Increase cores to share" disabled>+</button>
+              </div>
+            </div><div class="setting" data-setting="memory">
+              <span>Free memory</span>
+              <div class="stepper">
+                <button aria-label="Decrease free memory" disabled>−</button>
+                <output aria-label="Free memory">12 GB</output>
+                <button aria-label="Increase free memory" disabled>+</button>
+              </div>
+            </div><div class="setting" data-setting="hours">
+              <span>Available hours</span>
+              <div class="stepper">
+                <button aria-label="Decrease available hours" disabled>−</button>
+                <output aria-label="Available hours">4</output>
+                <button aria-label="Increase available hours" disabled>+</button>
+              </div>
+            </div>
+        </div>
+        <p class="unit">Each frame takes one simulated hour. Changing a setting starts a new run.</p>
+      </div>
+      <div class="pool">
+        <div class="status-line">
+          <h2 id="phase">Frames matched</h2>
+          <span class="note" id="total">0 / 12 returned</span>
+        </div>
+        <div class="reel" aria-label="Animation frames"><div><span class="frame" style="--x:5.0%;--y:12.0%;--r:-9.0deg"><img class="plane-image" src="../assets/plane.svg" alt=""></span><b>01</b></div><div><span class="frame" style="--x:6.07%;--y:6.0%;--r:-7.79deg"><img class="plane-image" src="../assets/plane.svg" alt=""></span><b>02</b></div><div><span class="frame" style="--x:9.0%;--y:1.61%;--r:-4.5deg"><img class="plane-image" src="../assets/plane.svg" alt=""></span><b>03</b></div><div><span class="frame" style="--x:13.0%;--y:0.0%;--r:-0.0deg"><img class="plane-image" src="../assets/plane.svg" alt=""></span><b>04</b></div><div><span class="frame" style="--x:17.0%;--y:1.61%;--r:4.5deg"><img class="plane-image" src="../assets/plane.svg" alt=""></span><b>05</b></div><div><span class="frame" style="--x:19.93%;--y:6.0%;--r:7.79deg"><img class="plane-image" src="../assets/plane.svg" alt=""></span><b>06</b></div><div><span class="frame" style="--x:21.0%;--y:12.0%;--r:9.0deg"><img class="plane-image" src="../assets/plane.svg" alt=""></span><b>07</b></div><div><span class="frame" style="--x:19.93%;--y:18.0%;--r:7.79deg"><img class="plane-image" src="../assets/plane.svg" alt=""></span><b>08</b></div><div><span class="frame" style="--x:17.0%;--y:22.39%;--r:4.5deg"><img class="plane-image" src="../assets/plane.svg" alt=""></span><b>09</b></div><div><span class="frame" style="--x:13.0%;--y:24.0%;--r:0.0deg"><img class="plane-image" src="../assets/plane.svg" alt=""></span><b>10</b></div><div><span class="frame" style="--x:9.0%;--y:22.39%;--r:-4.5deg"><img class="plane-image" src="../assets/plane.svg" alt=""></span><b>11</b></div><div><span class="frame" style="--x:6.07%;--y:18.0%;--r:-7.79deg"><img class="plane-image" src="../assets/plane.svg" alt=""></span><b>12</b></div></div>
+        <p class="trace interactive" aria-live="polite">Select a frame to follow it.</p>
+        <div class="machines">
+          <div class="device" data-host="lab">
+              <img class="lab-image" src="../assets/lab.svg" alt="">
+              <div class="device-meta">
+                <h3>Lab</h3>
+                <span>6 cores · 24 GB · 4 h</span>
+              </div>
+              <div class="assigned">01, 02, 03</div>
+              <button class="cut interactive">Disconnect</button>
+            </div>
+          <div class="device" data-host="studio">
+              <img class="studio-image" src="../assets/studio.svg" alt="">
+              <div class="device-meta">
+                <h3>Studio</h3>
+                <span>4 cores · 12 GB · 4 h</span>
+              </div>
+              <div class="assigned">04, 05</div>
+              <button class="cut interactive">Disconnect</button>
+            </div>
+          <div class="device" data-host="office">
+              <img class="office-image" src="../assets/office.svg" alt="">
+              <div class="device-meta">
+                <h3>Office</h3>
+                <span>2 cores · 4 GB · 4 h</span>
+              </div>
+              <div class="assigned">06</div>
+              <button class="cut interactive">Disconnect</button>
+            </div>
+        </div>
+        <div class="operations interactive">
+          <button class="button run"><svg class="icon play" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M6 4v16l13-8Z"/></svg><svg class="icon pause" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M8 5v14M16 5v14"/></svg><span>Run job</span></button>
+          <button class="step"><svg class="icon skip" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M6 5v14l10-7Z M19 5v14"/></svg> Step 1 hour</button>
+          <button class="restart" aria-label="Restart with these settings" title="Restart with these settings"><svg class="icon reset" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M4 10a8 8 0 1 1 1 7M4 4v6h6"/></svg></button>
+          <div class="clock" role="presentation"><div></div></div>
+        </div>
+        <p class="message" role="status">Six frames can run at a time. The first six would return after one hour and the rest after two.</p>
+      </div>
+    </section>
+    <section class="wrap receipt" hidden>
+      <div>
+        <h2>Back at the desk</h2>
+        <p></p>
+      </div>
+      <div class="player">
+            <div class="movie" role="img" aria-label="Example animation of an orange plane above the city"><span class="frame" style="--x:5.0%;--y:12.0%;--r:-9.0deg"><img class="plane-image" src="../assets/plane.svg" alt=""></span></div>
+            <div class="transport interactive">
+              <button class="playback" aria-label="Play animation"><svg class="icon play" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M6 4v16l13-8Z"/></svg><svg class="icon pause" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M8 5v14M16 5v14"/></svg></button>
+              <button class="previous" aria-label="Previous frame"><svg class="icon prev" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M18 5v14L8 12Z M5 5v14"/></svg></button>
+              <button class="following" aria-label="Next frame"><svg class="icon skip" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M6 5v14l10-7Z M19 5v14"/></svg></button>
+              <input type="range" min="1" max="12" value="1" aria-label="Frame number">
+              <output>01 / 12</output>
+            </div>
+          </div>
+    </section>
+    <section class="wrap history">
+      <h2>Where the frames go</h2>
+      <p class="history-intro">Example schedule with all three computers connected.</p>
+      <table>
+        <thead><tr><th scope="col">Hour</th><th scope="col">Lab</th><th scope="col">Studio</th><th scope="col">Office</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">1</th><td>01, 02, 03</td><td>04, 05</td><td>06</td></tr>
+          <tr><th scope="row">2</th><td>07, 08, 09</td><td>10, 11</td><td>12</td></tr>
+        </tbody>
+      </table>
+      <p class="legend">Numbers identify frames. If a machine drops out, its unfinished frames would return to the queue.</p>
+    </section>
+    <section class="assumptions">
+      <div class="wrap">
+        <h2>What the example assumes</h2>
+        <p>Each computer can start as many frames as its spare cores and memory allow. All offers start together. A computer stops taking work when its hours run out.</p>
+        <p>Each frame is independent. The scene and software are already on each machine. A real job would also take time to transfer and check.</p>
+        <div class="branches"><a href="../marketplace/need/" class="need-link"><svg class="icon need" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M12 2v12m-5-5 5 5 5-5M4 14v6h16v-6"/></svg>Size a job</a><a href="../marketplace/have/" class="have-link"><svg class="icon have" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M12 15V3M7 8l5-5 5 5M4 14v6h16v-6"/></svg>Set machine limits</a></div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">
+      <div class="footlinks">
+        <a href="../" class="mark" aria-label="Holon home"><img src="../assets/holon.svg" width="148" height="38" alt="Holon"></a>
+        <nav aria-label="Footer">
+          <div><a href="../marketplace/" class="market-link">Marketplace</a><a href="../marketplace/need/" class="need-link">I need compute</a><a href="../marketplace/have/" class="have-link">I have compute</a></div>
+          <div><a href="../" class="home-link">Overview</a><a href="../how-it-works/" class="maker-link" aria-current="page">Match maker</a><a href="../plan/" class="plan-link">The plan</a></div>
+        </nav>
+        <a href="#top">Back to top <svg class="icon up" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M12 5v15M5 12l7-7 7 7"/></svg></a>
+      </div>
+      <a class="company" href="https://markovchainsgroup.com/">A Markov Chains company <svg class="icon exit" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M5 19 19 5M7 5h12v12"/></svg></a>
+    </div>
+  </footer>
+</body>
+</html>

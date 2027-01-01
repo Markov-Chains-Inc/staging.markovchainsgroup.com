@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en" id="top">
+<head>
+<meta charset="utf-8"><meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Design views — Kilby</title>
+<meta name="description" content="Follow three decisions in a chip design, from the connections a device needs to the logic and the layout on silicon.">
+<meta name="theme-color" content="#f8f3e6">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,72,500;0,72,600;1,72,500&amp;family=Source+Sans+3:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="../assets/kilby.css">
+<script defer src="../assets/kilby.js"></script>
+<link rel="canonical" href="https://markovchainsgroup.com/kilby/handbook/">
+</head>
+<body class="design" data-root="../">
+<a class="skip" href="#content">Skip to content</a>
+<header class="mast">
+<div class="wrap">
+<a class="brand" href="../" aria-label="Kilby home"><img src="../assets/logo.svg" alt="Kilby"></a>
+<button class="menu-switch" hidden aria-expanded="false" aria-controls="navigation">Menu <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M2 7H22M2 16H22"/></svg></button>
+<nav id="navigation" aria-label="Main"><a href="../">Overview</a>
+<a href="../explorer/">Plan explorer</a>
+<a href="../handbook/" aria-current="page">Design views</a>
+<a href="../about/">About Kilby</a>
+</nav>
+</div></header>
+<main id="content">
+<div class="opener wrap">
+<h1>Design views</h1>
+<p>A device maker starts with a job. We would work out what the chip connects to, how it decides and where each part fits.</p></div>
+<section class="wrap view-index" aria-label="Explore a design choice">
+<figure class="plate ">
+<div class="graph"><img src="../assets/views.svg" alt="Three views of a chip with its metal leads, decision circuit and silicon layout."></div>
+<figcaption><span class="caption"><b>Fig. 01</b> Example design views</span></figcaption></figure>
+<nav class="index-links" aria-label="Design views"><a href="../handbook/anatomy/"><span class="badge">1</span>
+<div>
+<h2>Chip connections</h2>
+<p>Choose what goes in and out. Trace a signal between a circuit board and the silicon inside a package.</p></div><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M10 6L16 12L10 18"/></svg></a><a href="../handbook/logic/"><span class="badge">2</span>
+<div>
+<h2>Decision logic</h2>
+<p>Write the rule for a response. Try a light that reacts to a doorbell and a test switch.</p></div><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M10 6L16 12L10 18"/></svg></a><a href="../handbook/layout/"><span class="badge">3</span>
+<div>
+<h2>Layout on silicon</h2>
+<p>Place the blocks and connect them. Follow one wire around an obstacle and across the layout.</p></div><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M10 6L16 12L10 18"/></svg></a></nav></section>
+<section class="dark views-tail">
+<div class="wrap">
+<div>
+<h2>Start with a signal</h2>
+<p>A microphone picks up a doorbell. How would the plan change if a device had to wait for two rings before it lit up?</p>
+<a href="../explorer/?task=hearing&amp;mode=1&amp;block=2" data-fixed class="line-link">Inspect the double ring example</a></div>
+<img src="../assets/microphone.svg" alt="Studio microphone">
+<div class="scope">
+<svg aria-hidden="true" viewBox="0 0 600 220" fill="none">
+<defs><pattern id="grid" width="40" height="22" patternUnits="userSpaceOnUse"><path d="M0 22V0H40" stroke="#739c85" stroke-width="1"/></pattern></defs>
+<path fill="url(#grid)" stroke="#99ac91" stroke-width="2" d="M1 1H599V219H1Z"/>
+<path d="M0 110H600M300 0V220M10 105v5M20 105v5M30 105v5M40 105v10M50 105v5M60 105v5M70 105v5M80 105v10M90 105v5M100 105v5M110 105v5M120 105v10M130 105v5M140 105v5M150 105v5M160 105v10M170 105v5M180 105v5M190 105v5M200 105v10M210 105v5M220 105v5M230 105v5M240 105v10M250 105v5M260 105v5M270 105v5M280 105v10M290 105v5M300 105v5M310 105v5M320 105v10M330 105v5M340 105v5M350 105v5M360 105v10M370 105v5M380 105v5M390 105v5M400 105v10M410 105v5M420 105v5M430 105v5M440 105v10M450 105v5M460 105v5M470 105v5M480 105v10M490 105v5M500 105v5M510 105v5M520 105v10M530 105v5M540 105v5M550 105v5M560 105v10M570 105v5M580 105v5M590 105v5" stroke="#99ac91" stroke-width="1.3"/>
+<path class="wave" stroke="#ffad73" stroke-width="3.3" stroke-linejoin="round" d="M0 110H40l10 -30l10 75l10 -110l10 125l10 -145l10 150l10 -138l10 129l10 -112l10 102l10 -89l10 80l10 -69l10 58l10 -50l10 41l10 -31l10 22l10 -14l10 6H315l10 -30l10 75l10 -110l10 125l10 -145l10 150l10 -138l10 129l10 -112l10 102l10 -89l10 80l10 -69l10 58l10 -50l10 41l10 -31l10 22l10 -14l10 6H600"/>
+</svg></div>
+</div></section>
+</main>
+<footer>
+<div class="wrap">
+<div class="foot"><a class="brand" href="../" aria-label="Kilby home"><img src="../assets/logo.svg" alt="Kilby"></a>
+<nav aria-label="Footer"><a href="../">Overview</a>
+<a href="../explorer/">Plan explorer</a>
+<a href="../handbook/" aria-current="page">Design views</a>
+<a href="../about/">About Kilby</a>
+</nav>
+<nav aria-label="Design details"><a href="../handbook/anatomy/">Chip connections</a>
+<a href="../handbook/logic/">Decision logic</a>
+<a href="../handbook/layout/">Layout on silicon</a>
+<a href="../logic-lab/">Logic lab</a>
+</nav>
+<a href="#top" class="up">Back to top <svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M12 21V3M5 10L12 3L19 10"/></svg></a></div>
+<div class="foot-base"><a href="https://markovchainsgroup.com/">A Markov Chains company</a><span aria-hidden="true"></span></div>
+</div></footer>
+</body>
+</html>

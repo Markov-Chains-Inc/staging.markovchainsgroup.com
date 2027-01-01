@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 650" preserveAspectRatio="none" fill="none">
+ <defs>
+  <linearGradient id="mist" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".53" stop-color="#c5f4fc"/><stop offset=".78" stop-color="#e3fff7"/></linearGradient>
+  <linearGradient id="lake" x2="0" y2="1"><stop stop-color="#a0f4ec"/><stop offset="1" stop-color="#24cad2"/></linearGradient>
+  <g id="tree">
+   <path d="M0 0L-2-59" stroke="#66cabe" stroke-width="7"/>
+   <path d="M-31-39C-32-73-18-128 3-129C25-129 35-67 32-36C28-5-32 0-31-39" fill="currentColor"/>
+   <path d="M-16-42Q-16-69-5-92" stroke="#fff" opacity=".34" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <g id="isle">
+   <use href="#tree" x="82" y="-19" color="#70dfbf"/><use href="#tree" transform="translate(137 -8)scale(.83 .69)" color="#54d5bf"/>
+   <use href="#tree" transform="translate(191 -2) scale(.55 .8)" color="#a7efaf"/>
+   <path fill="#80e3bb" d="M-24 0V-59Q25-74 47-56Q53-84 99-78Q124-70 129-47Q156-65 174-43Q187-71 219-50Q229-42 228-28Q260-32 276 0Z"/>
+   <path fill="#2bc6b8" d="M-18 0V-47Q6-69 33-45Q36-23 51-26Q92-62 126-27Q169-38 189-8Q224-21 260 0Z"/>
+   <path d="M226-9Q241-18 254-12L273 0H222ZM119 0Q123-30 147-25Q170-20 175 0Z" fill="#65bcbc"/>
+   <path d="M107 5H305M331 5H338M96 17H186M243 23H294M259 29H264" stroke="#fbfff6" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <g id="cloud">
+   <path d="M-10 1C24 0 24-42 85-35C102-99 186-82 194-40C243-51 237-16 274-14Q316-13 332 1Z" fill="#fff"/>
+   <path d="M277 12H339M254 12H260" stroke="#fff" stroke-width="8" stroke-linecap="round"/>
+  </g>
+  <g id="gull" stroke="#359da8" stroke-width="4.5" stroke-linecap="round"><path d="M0 0Q12-1 20 10Q21-2 35-5"/></g>
+  <g id="twinkle" fill="#fff"><path d="M0-15Q1-2 11 0Q1 0 0 15Q-2 0-11 0Q-1-1 0-15Z"/></g>
+  <g id="lily">
+   <ellipse rx="81" ry="15" fill="none" stroke="#cafff9" stroke-width="2"/>
+   <path d="M-48 1Q-46-12 16-10Q44-8 50-1L20 1L45 5Q34 14-24 11Q-49 7-48 1" fill="#019d9b"/>
+   <path d="M-48-3Q-46-16 16-14Q44-12 50-5L20-3L45 1Q34 10-24 7Q-49 3-48-3" fill="#7be39e"/>
+   <path d="M-7-3Q-29-3-32-21Q-18-22-12-18Q-13-29-4-40Q8-34 10-19L27-25Q26-1-7-3" fill="#fff"/>
+   <path d="M-25-13Q-17-13-10-8Q-10-23-2-26Q6-24 6-12L21-16Q3 7-25-13" fill="#ffbb59"/>
+  </g>
+ </defs>
+ <path fill="url(#mist)" d="M0 0H1440V650H0Z"/>
+ <use href="#cloud" transform="translate(-113 226) scale(1.3)"/>
+ <use href="#cloud" transform="translate(280 191) scale(.49)" opacity=".86"/>
+ <use href="#cloud" transform="translate(1225 231) scale(1.28)"/>
+ <use href="#cloud" transform="translate(923 283) scale(.83)" opacity=".9"/>
+ <use href="#cloud" transform="translate(370 342) scale(.7)" opacity=".75"/>
+ <use href="#gull" transform="translate(281 115) rotate(8)"/><use href="#gull" transform="translate(232 139) rotate(-11) scale(.69)"/>
+ <use href="#gull" transform="translate(1110 154) rotate(-4) scale(.7)"/><use href="#gull" transform="translate(1151 122) rotate(-10) scale(.94)"/>
+ <path d="M0 354C155 274 340 354 459 408C626 493 750 439 882 414C1043 379 1199 280 1440 354V500H0Z" fill="#9fe8e3"/>
+ <path d="M0 342Q144 288 313 397T818 429Q1029 381 1161 404Q1313 318 1440 318V495H0Z" fill="#75dfce"/>
+ <path d="M0 401Q193 384 300 397T613 461L958 451Q1210 340 1440 408V485H0Z" fill="#baf2b1"/>
+ <path d="M0 420Q196 363 357 432Q403 413 458 446L930 461Q967 415 1029 439Q1076 392 1126 402Q1177 416 1205 399T1440 388V475H0Z" fill="#7cdeae"/>
+ <path d="M0 456H1440V650H0Z" fill="url(#lake)"/>
+ <path d="M18 457H1420M281 481H496M734 465H842M852 465H861M331 501H489M453 535H619M929 479H1061M740 565H901M978 517H1090M1238 498H1422M23 499H123" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".7"/>
+ <use href="#isle" transform="translate(0 477)scale(1.38 1.21)"/>
+ <use href="#isle" transform="translate(1440 484) scale(-1.6 1.4)"/>
+ <use href="#isle" transform="translate(-25 504)scale(.92 1.37)"/>
+ <use href="#lily" transform="translate(914 515)scale(.86)"/>
+ <use href="#lily" transform="translate(350 519)scale(.58)"/>
+ <use href="#lily" transform="translate(1320 549)"/>
+ <use href="#twinkle" x="381" y="476"/><use href="#twinkle" x="402" y="490"/><use href="#twinkle" x="1039" y="500"/><use href="#twinkle" x="1414" y="518"/><use href="#twinkle" x="725" y="485"/>
+</svg>

@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Choose a filament — Voxel</title>
+  <meta name="description" content="Compare the stiffness and flexibility of PLA, PETG and TPU. Consider heat, geometry and layer direction before choosing a filament.">
+  <link rel="canonical" href="https://markovchainsgroup.com/voxel/materials/">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="stylesheet" href="../assets/site.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" media="print" onload="this.media='all'">
+  <script defer src="../assets/site.js"></script>
+</head>
+<body class="materials">
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast">
+  <div class="wrap">
+  <a class="logo" href="../" aria-label="Voxel home"><img src="../assets/voxel.svg" width="178" height="48" alt="Voxel"></a>
+  <button class="toggle" aria-expanded="false" aria-controls="navigation">Menu <span></span></button>
+  <nav id="navigation" aria-label="Main">
+    <a href="../">Overview</a>
+    <a href="../planner/">Print planner</a>
+    <a href="../process/">Making a part</a>
+    <a href="../materials/" aria-current="page">Materials</a>
+    <a href="../about/">About Voxel</a>
+  </nav>
+  </div>
+</header>
+<main id="main">
+
+
+
+<section class="wrap filament">
+  <h1>Choose a filament</h1>
+  <p class="lead">A locating pin should stay stiff. A grip should give a little. The job of the finished part narrows the choice of plastic.</p>
+  <figure>
+    <img src="../assets/filament.svg" alt="A strand of vermilion thermoplastic filament unwinding from a spool.">
+    <figcaption class="micro">Example &nbsp;/&nbsp; Filament feed</figcaption>
+  </figure>
+</section>
+
+<section class="dark flex-test">
+  <div class="wrap proof-grid">
+    <figure>
+      <svg viewBox="0 0 568 310" role="img" aria-label="A strip of plastic bending at its free end">
+        <defs>
+          <pattern id="test-grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" stroke="#63655d" fill="none" stroke-width="1"/></pattern>
+          <linearGradient id="jaw" x2=".2" y2="1"><stop stop-color="#eeefe9"/><stop offset=".5" stop-color="#989a94"/><stop offset="1" stop-color="#393b39"/></linearGradient>
+        </defs>
+        <path d="M0 0H568V310H0Z" fill="url(#test-grid)"/>
+        <path d="M63 100H526" fill="none" stroke="#f0f0eb" stroke-width="1.5" stroke-dasharray="6 6"/>
+        <g class="sample-strip" stroke-linecap="round" fill="none">
+          <path d="M72 100H140Q300 100 486 177" stroke="#a62a07" stroke-width="25"/>
+          <path d="M72 100H140Q300 100 486 177" stroke="#ff4c12" stroke-width="21" transform="translate(0 -4)"/>
+          <path d="M72 100H140Q300 100 486 177" stroke="#ff956b" stroke-width="2" transform="translate(0 -11)"/>
+          <path d="M72 100H140Q300 100 486 177" stroke="#db3207" stroke-width="2" transform="translate(0 1)"/>
+        </g>
+        <g class="load-arrow" stroke="#eeefe9" stroke-width="2" fill="none"><path d="M486 103v45m-12-14 12 14 12-14"/></g>
+        <g fill="url(#jaw)" stroke="#161714" stroke-width="2"><path d="M35 30h111V85H35zM35 114h111V257H35Z"/><path d="M16 257h155V279H16Z"/></g>
+        <path d="M33 77H148M33 124H148" stroke="#3d3e3a" stroke-width="8"/>
+        <g stroke="#e4e5dc" stroke-width="2" fill="#393a36"><circle cx="90" cy="54" r="11"/><circle cx="90" cy="183" r="22"/></g>
+        <path d="M85 55h10m-18 128h26m-13-13v26" stroke="#9d9f95" stroke-width="3"/>
+      </svg>
+      <figcaption class="micro">Example &nbsp;/&nbsp; Bend under load, schematic</figcaption>
+    </figure>
+    <div>
+      <h2>How much give?</h2>
+      <p class="lead">Compare the feel of three candidate materials in the same strip.</p>
+      <div class="options js" role="group" aria-label="Example filament"><button aria-pressed="false">PLA</button><button aria-pressed="true">PETG</button><button aria-pressed="false">TPU</button></div>
+      <p class="bend" aria-live="polite">PETG can suit a clip that bends slightly as it snaps into place. Test repeated flexing at the root of the clip.</p>
+      <p>The curves illustrate typical behaviour. Grade, wall thickness and print direction all affect the bend.</p>
+    </div>
+  </div>
+</section>
+<section class="wrap compare">
+  <h2>Match the part to the job</h2>
+  <p>These examples illustrate material choices for extrusion printing. Exact properties depend on the formulation and the print.</p>
+  <dl>
+    <div>
+      <dt>PLA <span>Polylactic acid</span></dt>
+      <dd><p>Stiff and easy to print in many shapes. A useful starting point for checking the outline of an enclosure or the spacing of holes.</p><p>Heat can soften a PLA part enough to change its shape. A good fit at room temperature may not last in a hot environment.</p></dd>
+    </div>
+    <div>
+      <dt>PETG <span>Glycol-modified polyethylene terephthalate</span></dt>
+      <dd><p>Often tougher and less brittle than standard PLA. A clip that flexes a little during assembly is one possible use.</p><p>Fine strands can form when the nozzle moves across a gap. Check the surfaces that touch other parts and clear any loose strands.</p></dd>
+    </div>
+    <div>
+      <dt>TPU <span>Thermoplastic polyurethane</span></dt>
+      <dd><p>A flexible material that comes in different hardness grades. It can suit a soft foot or a grip that needs to compress.</p><p>Soft filament can buckle in the feed path. The thickness of the printed walls also changes how easily the finished shape bends.</p></dd>
+    </div>
+  </dl>
+</section>
+
+</main>
+<footer class="wrap">
+  <div class="footmark"><a class="logo" href="../" aria-label="Voxel home"><img src="../assets/voxel.svg" width="178" height="48" alt="Voxel"></a>
+    <a class="markov" href="https://markovchainsgroup.com/">A Markov Chains company</a></div>
+  <nav aria-label="Footer">
+    <a href="../">Overview</a>
+    <a href="../planner/">Print planner</a>
+    <a href="../process/">Making a part</a>
+    <a href="../materials/" aria-current="page">Materials</a>
+    <a href="../about/">About Voxel</a>
+  </nav>
+</footer>
+</body>
+</html>

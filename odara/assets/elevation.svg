@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-390 -300 780 428" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" fill="none">
+<title>A dial with two millimetres of space on either side</title>
+<style>svg{color:#310f2c}text{font-family:monospace}text{paint-order:stroke;stroke:#fff5ec;stroke-width:6px}</style>
+<defs><pattern id="rib" patternUnits="userSpaceOnUse" width="5" height="8" patternTransform="rotate(-45)"><path d="M1 -1V9" stroke="#310f2c" stroke-width="1.2"/>
+</pattern></defs><path d="M-390 0H390V31H-390Z" stroke-width="1.6" fill="url(#rib)" />
+<path d="M240 0V-103l5 -5h33l5 5V0Z" stroke-width="2" fill="#f8dce6" />
+<path d="M240 0V-103l5 -5h33l5 5V0Z" stroke-width="1" fill="url(#rib)" />
+<path d="M240 -115V-242M240 -108V25" stroke-width="1.2" fill="none" />
+<path d="M283 -80H366M283 -27H366" stroke-width="0.8" fill="none" />
+<g transform="scale(-1 1)" ><path d="M240 0V-103l5 -5h33l5 5V0Z" stroke-width="2" fill="#f8dce6" />
+<path d="M240 0V-103l5 -5h33l5 5V0Z" stroke-width="1" fill="url(#rib)" />
+<path d="M240 -115V-242M240 -108V25" stroke-width="1.2" fill="none" />
+<path d="M283 -80H366M283 -27H366" stroke-width="0.8" fill="none" />
+</g><path d="M-36 -80H36V54H-36Z" stroke-width="2" fill="#fff5ec" />
+<path d="M-36 -80H36V54H-36Z" stroke-width="1" fill="url(#rib)" />
+<g transform="scale(-1 1)" ><path d="M0 -156H204l12 12V-17l-6 5H0" stroke-width="2" fill="#d0f64a" />
+<path d="M0 -142H216M0 -20H216" stroke-width="1.4" fill="none" />
+<path d="M0 -140V-21" stroke-width="2.5" fill="none" />
+<path d="M8.57 -140V-21" stroke-width="2.5" fill="none" />
+<path d="M17.14 -140V-21" stroke-width="2.5" fill="none" />
+<path d="M25.71 -140V-21" stroke-width="2.5" fill="none" />
+<path d="M34.29 -140V-21" stroke-width="2.5" fill="none" />
+<path d="M42.86 -140V-21" stroke-width="2.5" fill="none" />
+<path d="M51.43 -140V-21" stroke-width="2.5" fill="none" />
+<path d="M60 -140V-21" stroke-width="2.5" fill="none" />
+<path d="M68.57 -140V-21" stroke-width="2.5" fill="none" />
+<path d="M77.14 -140V-21" stroke-width="2.5" fill="none" />
+<path d="M85.71 -140V-21" stroke-width="2.5" fill="none" />
+<path d="M94.29 -140V-21" stroke-width="2.5" fill="none" />
+<path d="M102.86 -140V-21" stroke-width="2.5" fill="none" />
+<path d="M111.43 -140V-21" stroke-width="2.5" fill="none" />
+<path d="M120 -140V-21" stroke-width="2.5" fill="none" />
+<path d="M128.57 -140V-21" stroke-width="2.5" fill="none" />
+<path d="M137.14 -140V-21" stroke-width="2.5" fill="none" />
+<path d="M145.71 -140V-21" stroke-width="2.5" fill="none" />
+<path d="M154.29 -140V-21" stroke-width="2.5" fill="none" />
+<path d="M162.86 -140V-21" stroke-width="2.5" fill="none" />
+<path d="M171.43 -140V-21" stroke-width="2.5" fill="none" />
+<path d="M180 -140V-21" stroke-width="2.5" fill="none" />
+<path d="M188.57 -140V-21" stroke-width="2.5" fill="none" />
+<path d="M197.14 -140V-21" stroke-width="2.5" fill="none" />
+<path d="M205.71 -140V-21" stroke-width="2.5" fill="none" />
+</g><path d="M0 -156H204l12 12V-17l-6 5H0" stroke-width="2" fill="#d0f64a" />
+<path d="M0 -142H216M0 -20H216" stroke-width="1.4" fill="none" />
+<path d="M0 -140V-21" stroke-width="2.5" fill="none" />
+<path d="M8.57 -140V-21" stroke-width="2.5" fill="none" />
+<path d="M17.14 -140V-21" stroke-width="2.5" fill="none" />
+<path d="M25.71 -140V-21" stroke-width="2.5" fill="none" />
+<path d="M34.29 -140V-21" stroke-width="2.5" fill="none" />
+<path d="M42.86 -140V-21" stroke-width="2.5" fill="none" />
+<path d="M51.43 -140V-21" stroke-width="2.5" fill="none" />
+<path d="M60 -140V-21" stroke-width="2.5" fill="none" />
+<path d="M68.57 -140V-21" stroke-width="2.5" fill="none" />
+<path d="M77.14 -140V-21" stroke-width="2.5" fill="none" />
+<path d="M85.71 -140V-21" stroke-width="2.5" fill="none" />
+<path d="M94.29 -140V-21" stroke-width="2.5" fill="none" />
+<path d="M102.86 -140V-21" stroke-width="2.5" fill="none" />
+<path d="M111.43 -140V-21" stroke-width="2.5" fill="none" />
+<path d="M120 -140V-21" stroke-width="2.5" fill="none" />
+<path d="M128.57 -140V-21" stroke-width="2.5" fill="none" />
+<path d="M137.14 -140V-21" stroke-width="2.5" fill="none" />
+<path d="M145.71 -140V-21" stroke-width="2.5" fill="none" />
+<path d="M154.29 -140V-21" stroke-width="2.5" fill="none" />
+<path d="M162.86 -140V-21" stroke-width="2.5" fill="none" />
+<path d="M171.43 -140V-21" stroke-width="2.5" fill="none" />
+<path d="M180 -140V-21" stroke-width="2.5" fill="none" />
+<path d="M188.57 -140V-21" stroke-width="2.5" fill="none" />
+<path d="M197.14 -140V-21" stroke-width="2.5" fill="none" />
+<path d="M205.71 -140V-21" stroke-width="2.5" fill="none" />
+<path d="M0 -264V97" stroke-width="1" fill="none" stroke-dasharray="16 5 3 5"/>
+<path d="M-216 -207v54M216 -207v54" stroke-width="1" fill="none" />
+<g transform="translate(0 -194)" ><path d="M-216 0H216" stroke-width="1.2" fill="none" />
+<path d="M-216 0l16 -3v6zM216 0l-16 -3v6z" stroke-width="1" fill="currentColor" />
+<text x="0" y="-9" font-size="21" text-anchor="middle" stroke="none" fill="currentColor">Ø 36 mm</text></g><g transform="translate(0 82)" ><path d="M-240 0H240" stroke-width="1.2" fill="none" />
+<path d="M-240 0l16 -3v6zM240 0l-16 -3v6z" stroke-width="1" fill="currentColor" />
+<text x="0" y="-9" font-size="21" text-anchor="middle" stroke="none" fill="currentColor">40 mm</text></g><path d="M-240 25V98M240 25V98" stroke-width="1" fill="none" />
+<path d="M216 -106h24v93h-24Z" stroke-width="2" fill="#e7b9d2" />
+<path d="M228 -54L300 -149H383" stroke-width="1.5" fill="none" />
+<ellipse cx="228" cy="-54" rx="4" ry="4" stroke-width="1" fill="#310f2c" />
+<text x="340" y="-161" font-size="20" text-anchor="middle" stroke="none" fill="currentColor">2 mm</text><path d="M-353 -227h18M-344 -236v18" stroke-width="1.1" fill="none" />
+<path d="M335 90h18M344 81v18" stroke-width="1.1" fill="none" />
+<path d="M-353 90h18M-344 81v18" stroke-width="1.1" fill="none" />
+</svg>

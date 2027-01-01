@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 800 560" fill="none">
+<defs>
+  <linearGradient id="alloy">
+    <stop stop-color="#161715"/><stop offset=".035" stop-color="#61635f"/><stop offset=".07" stop-color="#30312e"/><stop offset=".32" stop-color="#191a18"/><stop offset=".34" stop-color="#080907"/><stop offset=".48" stop-color="#393b39"/><stop offset=".9" stop-color="#171816"/><stop offset=".95" stop-color="#555754"/><stop offset="1" stop-color="#080907"/>
+  </linearGradient>
+  <linearGradient id="chrome">
+    <stop stop-color="#42433f"/><stop offset=".08" stop-color="#949592"/><stop offset=".26" stop-color="#eeefec"/><stop offset=".46" stop-color="#b5b6b0"/><stop offset=".61" stop-color="#5f615f"/><stop offset=".77" stop-color="#353734"/><stop offset="1" stop-color="#c7c7c4"/>
+  </linearGradient>
+  <linearGradient id="nut" x2="0" y2="1">
+    <stop stop-color="#eaeae6"/><stop offset=".32" stop-color="#959691"/><stop offset=".65" stop-color="#444543"/><stop offset="1" stop-color="#151613"/>
+  </linearGradient>
+  <linearGradient id="deck" x1=".13" y1="0" x2=".2" y2="1">
+    <stop stop-color="#42433f"/><stop offset=".1" stop-color="#71736f"/><stop offset=".38" stop-color="#545551"/><stop offset=".78" stop-color="#383a38"/><stop offset="1" stop-color="#252724"/>
+  </linearGradient>
+  <linearGradient id="border"><stop stop-color="#161714"/><stop offset=".2" stop-color="#d7d7d4"/><stop offset=".45" stop-color="#4a4b47"/><stop offset=".7" stop-color="#f1f1eb"/><stop offset="1" stop-color="#81827e"/></linearGradient>
+  <pattern id="thread" width="18" height="5" patternUnits="userSpaceOnUse"><path d="M0 6 18 2M0 1 18 -3" stroke="#161715" stroke-width="2"/><path d="M0 4 18 0" stroke="#fff" opacity=".6"/></pattern>
+  <pattern id="ticks" width="5" height="20" patternUnits="userSpaceOnUse"><path d="M0 0H9 M0 5H4 M0 10H5 M0 15H4 M0 20H9" stroke="#dededa"/></pattern>
+  <pattern id="grid" width="52" height="27.82" patternUnits="userSpaceOnUse" patternTransform="skewX(-13)">
+    <path d="M0 27.82V0H52" stroke="#f7f8f4" opacity=".57" stroke-width="1.1"/>
+    <path d="M26 0V27.82M0 13.91H52" stroke="#fcfcf8" opacity=".13" stroke-width=".55"/>
+  </pattern>
+  <g id="column">
+    <path fill="url(#alloy)" d="M0 -8H81V360H0z"/>
+    <path d="M3 -8V346M28 -8V347M76 -8V355" stroke="#999b98" stroke-width="1.2"/>
+    <path d="M12 -8V346M47 -8V347M68 -8V355" stroke="#0a0b0a" stroke-width="8"/>
+    <path fill="url(#ticks)" d="M16 0H24V320H16z"/>
+    <path fill="url(#chrome)" d="M32 -8H44V331H32z"/>
+    <path fill="url(#chrome)" d="M89 -8H105V330H89z"/>
+    <path fill="url(#thread)" d="M89 -8H105V330H89z"/>
+    <path fill="url(#chrome)" d="M85 275H109V325H85z"/>
+    <path d="M85 280h24m-24 4h24m-24 7h24m-24 7h24m-24 4h24" stroke="#222320" stroke-width="1.8"/>
+    <path fill="#191a17" d="M-8 286H84V345H-8z"/>
+    <path d="M-7 287H83V340H-7Z" stroke="#60615e"/>
+    <path fill="#0e0e0c" d="M-8 286 7 276H80L84 286Z"/>
+  </g>
+  <g id="bolt"><circle r="10" fill="#171815"/><circle r="8" fill="url(#nut)"/><path d="M-4 0-2-3.5H2L4 0 2 3.5H-2Z" fill="#171815" stroke="#aeadab" stroke-width=".5"/></g>
+</defs>
+<use xlink:href="#column" x="66"/>
+<use xlink:href="#column" transform="translate(810) scale(-1 1)"/>
+<path d="M53 324H834V358H47Z" fill="#1a1a18"/>
+<path d="M60 318H858V351H45Z" fill="url(#nut)"/>
+<path d="M53 305H853V590H-2Z" fill="#10110f"/>
+<path d="M53 305H853V585H1Z" fill="url(#border)"/>
+<path d="M53 305H853V585H3Z" fill="url(#deck)" stroke="#1d1e1b" stroke-width="2"/>
+<path d="M72 315H850V584H20Z" fill="url(#grid)" stroke="#c6c7bf" stroke-width=".8"/>
+<path d="M84 321H852M81 320 32 564" stroke="#efefe9" opacity=".84"/>
+<path d="M52 314 1 578" stroke="#e4e4e1" stroke-width="2"/>
+<path d="M79 323 32 558" stroke="#fff" stroke-dasharray="1 4" stroke-width="5"/>
+<path d="M83 324 33 562" stroke="#fff" stroke-dasharray="1.25 23.75" stroke-width="9"/>
+<g transform="matrix(1 0 -.2 .54 0 126)">
+  <use xlink:href="#bolt" x="168" y="386"/><use xlink:href="#bolt" x="98" y="719"/><use xlink:href="#bolt" x="811" y="386"/>
+  <path d="M695 742h110m-55-55v110 M163 710h75m-38-36v72M350 370H650" stroke="#d2d3d0" stroke-width="1.2"/>
+  <g stroke="#e5e5e0" stroke-width="2"><path d="M153 638h15m-7-7v15m504-264h16m-8-8v16M425 755h15m-7-7v15M657 662h15m-7-7v15"/></g>
+</g>
+</svg>

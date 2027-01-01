@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en" id="top">
+<head>
+<meta charset="utf-8"><meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Logic lab — Kilby</title>
+<meta name="description" content="Try six gates, switch their inputs and check each resulting output against a truth table.">
+<meta name="theme-color" content="#f8f3e6">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,72,500;0,72,600;1,72,500&amp;family=Source+Sans+3:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="../assets/kilby.css">
+<script defer src="../assets/kilby.js"></script>
+<link rel="canonical" href="https://markovchainsgroup.com/kilby/logic-lab/">
+</head>
+<body class="lab" data-root="../">
+<a class="skip" href="#content">Skip to content</a>
+<header class="mast">
+<div class="wrap">
+<a class="brand" href="../" aria-label="Kilby home"><img src="../assets/logo.svg" alt="Kilby"></a>
+<button class="menu-switch" hidden aria-expanded="false" aria-controls="navigation">Menu <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M2 7H22M2 16H22"/></svg></button>
+<nav id="navigation" aria-label="Main"><a href="../">Overview</a>
+<a href="../explorer/">Plan explorer</a>
+<a href="../handbook/" aria-current="true">Design views</a>
+<a href="../about/">About Kilby</a>
+</nav>
+</div></header>
+<main id="content">
+<div class="opener wrap"><a class="back" href="../handbook/logic/"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M21 12H3M10 5L3 12L10 19"/></svg> Decision logic</a>
+<h1>Logic lab</h1>
+<p>Choose the rule for a signal. Compare what the same inputs do when you change the gate.</p></div>
+<section class="wrap bench" aria-label="Interactive logic gate example">
+<div class="bench-head"><span class="caption"><b>Fig. 01</b> Example logic circuit</span>
+<div class="gate-options" role="group" aria-label="Gate type" hidden>
+<button aria-pressed="true" type="button">AND</button>
+<button aria-pressed="false" type="button">OR</button>
+<button aria-pressed="false" type="button">NOT</button>
+<button aria-pressed="false" type="button">XOR</button>
+<button aria-pressed="false" type="button">NAND</button>
+<button aria-pressed="false" type="button">NOR</button></div></div>
+<p class="instructions" hidden>Select a gate, then press an input to switch between 0 and 1.</p>
+<div class="bench-body">
+<div class="gate-panel graph">
+<div class="gate-board">
+<div class="input-line input-a on"><span>Input A</span>
+<button type="button" aria-label="Input A" aria-pressed="true" disabled>1</button></div>
+<div class="input-line input-b"><span>Input B</span>
+<button type="button" aria-label="Input B" aria-pressed="false" disabled>0</button></div>
+<div class="gate-drawing"><svg viewBox="0 0 192 150" class="gate-icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M0 43H42M0 107H42M147 75H192"/><path class="gate-face" d="M31 17H89A58 58 0 0 1 89 133H31Z"/></svg><strong>AND</strong></div>
+<div class="out-line"><span>Output</span><output>0</output></div>
+</div></div>
+<table class="truth">
+<caption>Truth table</caption>
+<thead>
+<tr><th scope="col">A</th><th scope="col">B</th><th scope="col">Output</th></tr></thead>
+<tbody>
+<tr><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>0</td><td>1</td><td>0</td></tr>
+<tr class="chosen" aria-current="true"><td>1</td><td>0</td><td>0</td></tr>
+<tr><td>1</td><td>1</td><td>1</td></tr></tbody></table>
+</div>
+<p class="reading" aria-live="polite" aria-atomic="true"><strong>AND</strong> with inputs 1 and 0 gives <strong>0</strong>. Both inputs must be 1 for the output to be 1.</p>
+</section>
+<section class="wrap gate-key">
+<h2>When is the output 1?</h2>
+<dl>
+<div><dt><svg viewBox="0 0 192 150" class="gate-icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M0 43H42M0 107H42M147 75H192"/><path class="gate-face" d="M31 17H89A58 58 0 0 1 89 133H31Z"/></svg>AND</dt><dd>Both inputs must be 1.</dd></div>
+<div><dt><svg viewBox="0 0 192 150" class="gate-icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M0 43H42M0 107H42M147 75H192"/><path class="gate-face" d="M24 17Q107 12 150 75Q107 138 24 133Q66 75 24 17Z"/></svg>OR</dt><dd>At least one input must be 1.</dd></div>
+<div><dt><svg viewBox="0 0 192 150" class="gate-icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M0 75H34M167 75H192"/><path class="gate-face" d="M32 17L148 75L32 133Z"/><circle class="bubble" cx="158" cy="75" r="9"/></svg>NOT</dt><dd>The input must be 0.</dd></div>
+<div><dt><svg viewBox="0 0 192 150" class="gate-icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M0 43H42M0 107H42M147 75H192"/><path class="gate-face" d="M24 17Q107 12 150 75Q107 138 24 133Q66 75 24 17Z"/><path d="M10 17Q52 75 10 133"/></svg>XOR</dt><dd>The two inputs must be different.</dd></div>
+<div><dt><svg viewBox="0 0 192 150" class="gate-icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M0 43H42M0 107H42M167 75H192"/><path class="gate-face" d="M31 17H89A58 58 0 0 1 89 133H31Z"/><circle class="bubble" cx="158" cy="75" r="9"/></svg>NAND</dt><dd>At least one input must be 0.</dd></div>
+<div><dt><svg viewBox="0 0 192 150" class="gate-icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M0 43H42M0 107H42M167 75H192"/><path class="gate-face" d="M24 17Q107 12 150 75Q107 138 24 133Q66 75 24 17Z"/><circle class="bubble" cx="158" cy="75" r="9"/></svg>NOR</dt><dd>Both inputs must be 0.</dd></div></dl>
+<p>Try two gates together in the <a class="line-link" href="../handbook/logic/">doorbell indicator</a>.</p></section>
+</main>
+<footer>
+<div class="wrap">
+<div class="foot"><a class="brand" href="../" aria-label="Kilby home"><img src="../assets/logo.svg" alt="Kilby"></a>
+<nav aria-label="Footer"><a href="../">Overview</a>
+<a href="../explorer/">Plan explorer</a>
+<a href="../handbook/" aria-current="true">Design views</a>
+<a href="../about/">About Kilby</a>
+</nav>
+<nav aria-label="Design details"><a href="../handbook/anatomy/">Chip connections</a>
+<a href="../handbook/logic/">Decision logic</a>
+<a href="../handbook/layout/">Layout on silicon</a>
+<a href="../logic-lab/" aria-current="page">Logic lab</a>
+</nav>
+<a href="#top" class="up">Back to top <svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M12 21V3M5 10L12 3L19 10"/></svg></a></div>
+<div class="foot-base"><a href="https://markovchainsgroup.com/">A Markov Chains company</a><span aria-hidden="true"></span></div>
+</div></footer>
+</body>
+</html>

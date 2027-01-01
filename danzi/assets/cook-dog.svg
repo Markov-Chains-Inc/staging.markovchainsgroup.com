@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="640 240 180 126" fill="#fff1d2" stroke="#191810" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+<style>@media(prefers-reduced-motion:no-preference){.steam{animation:rise 2s ease-out 2 alternate}@keyframes rise{to{opacity:.48;transform:translateY(-6px)}}}</style>
+<path d="M749 291L743 300L703 303L694 289L731 281Z"/>
+<path d="M713 296L728 292M708 291L727 287" stroke-width="2"/>
+<g fill="#e43720"><rect x="693" y="271" width="48" height="14" rx="7" transform="rotate(-12 714 279)"/>
+<rect x="657" y="304" width="99" height="34" rx="4" fill="#ffbd23"/>
+<rect x="669" y="307" width="75" height="12" rx="6"/>
+<rect x="669" y="322" width="75" height="12" rx="6"/></g>
+<path d="M701 280L720 275M678 312H694M678 327H693" stroke="#fff1d2" stroke-width="2.5"/>
+<path d="M665 296Q661 290 667 284M678 295Q674 289 678 286" fill="none"/>
+</svg>

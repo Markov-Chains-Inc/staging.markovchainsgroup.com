@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PROJECT 03 — Hidden roles | Vectorbeam</title>
+  <meta name="description" content="Question three pilots and vote with a friend in this example from a hidden-role party game concept by Vectorbeam.">
+  <meta name="theme-color" content="#06060f">
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&amp;family=Press+Start+2P&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="../../assets/site.css">
+  <script src="../../assets/site.js" defer></script>
+  <script src="../../assets/projects.js" defer></script>
+  <link rel="canonical" href="https://markovchainsgroup.com/vectorbeam/projects/03/">
+</head>
+<body class="projects-page">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="mast">
+    <div class="wrap mast-inner">
+      <a class="brand" href="../../" aria-label="Vectorbeam home"><img src="../../assets/logo.svg" alt="Vectorbeam" width="1460" height="166"></a>
+      <button hidden class="menu" type="button" aria-expanded="false" aria-controls="nav"><svg class="icon menu-icon" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path fill="currentColor" fill-rule="evenodd" d="M1 3h18v3H1zM1 9h18v3H1zM1 15h18v3H1z"/></svg><svg class="icon close-icon" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path fill="currentColor" fill-rule="evenodd" d="M2 2h3v2h2v2h2v2h2V6h2V4h2V2h3v3h-2v2h-2v2h-2v2h2v2h2v2h2v3h-3v-2h-2v-2h-2v-2H9v2H7v2H5v2H2v-3h2v-2h2v-2h2V9H6V7H4V5H2z"/></svg>Menu</button>
+      <nav id="nav" aria-label="Main">
+        <a href="../../"><svg class="icon home-icon" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path fill="currentColor" fill-rule="evenodd" d="M1 10h2V8h2V6h2V4h2V2h2v2h2v2h2v2h2v2h2v2h-3v6h-5v-5H9v5H4v-6H1z"/></svg>Home</a>
+        <a href="../../arcade/"><svg class="icon arcade-icon" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path fill="currentColor" fill-rule="evenodd" d="M3 4h14v2h2v3h1v7h-2v2h-3v-2h-2v-2H7v2H5v2H2v-2H0V9h1V6h2zM5 7v2H3v2h2v2h2v-2h2V9H7V7zM12 10v2h2v-2zM15 7v2h2V7z"/></svg>Arcade</a>
+        <a href="../../projects/" aria-current="location"><svg class="icon projects-icon" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path fill="currentColor" fill-rule="evenodd" d="M2 2h7v7H2zM11 2h7v7h-7zM2 11h7v7H2zM11 11h7v7h-7z"/></svg>Projects</a>
+        <a href="../../studio/"><svg class="icon studio-icon" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path fill="currentColor" fill-rule="evenodd" d="M5 2h10v2h2v2h2v10h-2v2H3v-2H1V6h2V4h2zM5 7v2H3v3h2v2h10v-2h2V9h-2V7zM6 9h2v3H6zM12 9h2v3h-2z"/></svg>Studio</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <div class="wrap project color-03">
+      <div class="trail"><a href="../" class="back"><svg class="icon back-icon" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path fill="currentColor" fill-rule="evenodd" d="M1 9h2V7h2V5h2V3h4v3H9v2h10v4H9v2h2v3H7v-2H5v-2H3v-2H1z"/></svg>All projects</a><span>Concept example</span></div>
+
+      <header class="mystery-head">
+        <div><h1>PROJECT 03</h1><p class="genre">Hidden roles</p></div>
+        <p class="lead">A party game idea for friends who know each other’s tells. We’d give each player a private clue, then open the table for questions.</p>
+      </header>
+      <section class="puzzle">
+        <div>
+          <figure class="art-band"><img src="../../assets/concept-03.svg" width="400" height="200" alt="Pilots A, B and C sit left to right around a table"><span class="example">Example</span></figure>
+          <div class="options vote" role="group" aria-label="Vote for the pilot who took the key" hidden>
+            <button type="button" data-pilot="A">Pilot A</button>
+            <button type="button" data-pilot="B">Pilot B</button>
+            <button type="button" data-pilot="C">Pilot C</button>
+          </div>
+        </div>
+        <div class="witnesses">
+          <h2>Who took the key?</h2>
+          <p>One pilot took it. That pilot lies. The other two tell the truth.</p>
+          <dl>
+            <div><dt>Pilot A</dt><dd>“B took the key.”</dd></div>
+            <div><dt>Pilot B</dt><dd>“A took the key.”</dd></div>
+            <div><dt>Pilot C</dt><dd>“B didn’t take the key.”</dd></div>
+          </dl>
+          <p role="status" id="verdict"></p>
+          <details><summary>Explain the answer</summary><p>A and C contradict each other. One of them must be the only liar. That means B tells the truth, so A took the key.</p></details>
+          <button type="button" class="line-link" id="another" hidden>Another round</button>
+        </div>
+      </section>
+      <section class="discussion">
+        <h2>After the vote</h2>
+        <p>This puzzle has a provable answer. We’d leave a gap in the evidence for a party round. One friend sees the key vanish. Another knows who was near the door. Neither knows enough to win alone.</p>
+        <p>At the reveal, everyone could compare their clues. Who shared the whole story? Who left out just enough?</p>
+      </section>
+    </div>
+  </main>
+  <footer class="foot">
+    <div class="wrap">
+      <a class="brand" href="../../" aria-label="Vectorbeam home"><img src="../../assets/logo.svg" alt="Vectorbeam" width="1460" height="166"></a>
+      <nav aria-label="Footer"><a href="../../">Home</a><a href="../../arcade/">Arcade</a><a href="../../projects/" aria-current="location">Projects</a><a href="../../studio/">Studio</a></nav>
+      <a class="group" href="https://markovchainsgroup.com/">A Markov Chains company</a>
+    </div>
+  </footer>
+</body>
+</html>

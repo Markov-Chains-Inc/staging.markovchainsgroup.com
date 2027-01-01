@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Voxel — 3D printing, from model to part</title>
+  <meta name="description" content="Voxel is a planned 3D printing company. Build an example part layer by layer, then compare print orientation, support and surface finish in the planner.">
+  <link rel="canonical" href="https://markovchainsgroup.com/voxel/">
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+  <link rel="stylesheet" href="./assets/site.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" media="print" onload="this.media='all'">
+  <script defer src="./assets/layers.js"></script>
+  <script defer src="./assets/printer.js"></script>
+  <script defer src="./assets/site.js"></script>
+</head>
+<body class="home">
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast">
+  <div class="wrap">
+  <a class="logo" href="./" aria-label="Voxel home"><img src="./assets/voxel.svg" width="178" height="48" alt="Voxel"></a>
+  <button class="toggle" aria-expanded="false" aria-controls="navigation">Menu <span></span></button>
+  <nav id="navigation" aria-label="Main">
+    <a href="./" aria-current="page">Overview</a>
+    <a href="./planner/" data-planner>Print planner</a>
+    <a href="./process/">Making a part</a>
+    <a href="./materials/">Materials</a>
+    <a href="./about/">About Voxel</a>
+  </nav>
+  </div>
+</header>
+<main id="main">
+
+
+<section class="studio" aria-label="Example 3D printer">
+<div class="chamber">
+  <div class="machine">
+    <img class="frame" src="./assets/frame.svg" alt="">
+    <img class="gantry" src="./assets/gantry.svg" alt="">
+    <div class="object">
+    <div class="shadow"></div>
+    <img class="fallback" src="./assets/helical-gear.webp" width="1000" height="1000" alt="Example of a vermilion helical gear in fine printed layers">
+    <canvas class="print" role="img" aria-label="Helical gear built up in layers"></canvas>
+  </div>
+    <div class="contact"></div>
+    <img class="head" src="./assets/head.svg" alt="Filament print head with a brass nozzle">
+    <span class="rib-key" aria-hidden="true">Support</span>
+    <svg class="axis" viewBox="0 0 92 86" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.4" d="M43 16v34l-30 16m30-16 31 16"/><circle cx="43" cy="50" r="3" fill="currentColor"/><path d="M40 22l3-7 3 7M19 66l-7 1 4-6m55 0 5 6-8-1" stroke="currentColor" fill="none" stroke-width="1.4"/><text x="39" y="11">Z</text><text x="77" y="76">X</text><text x="2" y="76">Y</text></svg>
+  </div>
+  <div class="wrap">
+    <div class="intro">
+      <h1>3D printing</h1>
+      <p>Voxel plans to help designers and engineers turn digital models into parts they can hold and test.</p>
+      <a class="primary" href="./planner/" data-planner>Open print planner <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M2 12h19m-8-8 8 8-8 8"/></svg></a>
+    </div>
+    <div class="parts">
+      <button type="button" class="turn js" aria-pressed="false" aria-label="Flip part">
+        <svg aria-hidden="true" width="19" height="19" viewBox="0 0 20 20" stroke="currentColor" fill="none" stroke-width="1.7">
+          <path d="M2.5 10a7.5 7.5 0 0 1 13.6-4.4L17.5 8m-5.4-.2 5.4.3V2.7M17.5 10A7.5 7.5 0 0 1 4 14.4L2.5 12m5.4.2-5.4-.3v5.4"/>
+        </svg><span>Flip part</span>
+      </button>
+      <p class="micro">Example part <span class="part-name">Helical gear</span></p><div class="switches js" role="group" aria-label="Example parts"><button aria-pressed="true"><svg viewBox="0 0 64 64" aria-hidden="true" fill="var(--paper)" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M53.00 43.08 58.78 44.71 57.33 47.67 50.70 47.78 48.90 49.24 51.66 52.25 47.01 54.22 41.51 52.36 38.34 53.01 37.03 56.26 30.95 56.49 28.69 53.37 25.36 52.96 20.47 55.21 15.29 53.60 17.13 50.42 14.92 49.11 8.32 49.49 6.02 46.67 11.25 44.63 11.00 42.92 5.22 41.29 6.67 38.33 13.30 38.22 15.10 36.76 12.34 33.75 16.99 31.78 22.49 33.64 25.66 32.99 26.97 29.74 33.05 29.51 35.31 32.63 38.64 33.04 43.53 30.79 48.71 32.40 46.87 35.58 49.08 36.89 55.68 36.51 57.98 39.33 52.75 41.37Z"/><path d="M18.37 13.01 17.04 9.76 26.97 29.74 25.66 32.99Z"/><path d="M53.08 12.56 49.84 15.46 52.75 41.37 57.98 39.33Z"/><path d="M11.58 18.55 6.69 16.30 12.34 33.75 15.10 36.76Z"/><path d="M58.97 20.37 52.94 21.76 50.70 47.78 57.33 47.67Z"/><path d="M52.94 21.76 52.42 23.45 48.90 49.24 50.70 47.78Z"/><path d="M6.00 24.64 5.03 21.63 6.67 38.33 5.22 41.29Z"/><path d="M52.42 23.45 57.31 25.70 51.66 52.25 48.90 49.24Z"/><path d="M12.60 25.02 6.00 24.64 5.22 41.29 11.00 42.92Z"/><path d="M14.16 26.54 12.60 25.02 11.00 42.92 11.25 44.63Z"/><path d="M57.31 25.70 54.56 28.41 47.01 54.22 51.66 52.25Z"/><path d="M10.92 29.44 14.16 26.54 11.25 44.63 6.02 46.67Z"/><path d="M54.56 28.41 48.05 27.77 41.51 52.36 47.01 54.22Z"/><path d="M48.05 27.77 45.63 28.99 38.34 53.01 41.51 52.36Z"/><path d="M24.08 30.72 21.02 29.95 14.92 49.11 17.13 50.42Z"/><path d="M15.25 31.59 10.92 29.44 6.02 46.67 8.32 49.49Z"/><path d="M45.63 28.99 46.96 32.24 37.03 56.26 38.34 53.01Z"/><path d="M21.02 29.95 15.25 31.59 8.32 49.49 14.92 49.11Z"/><path d="M37.03 31.19 33.64 31.47 25.36 52.96 28.69 53.37Z"/><path d="M24.87 34.02 24.08 30.72 17.13 50.42 15.29 53.60Z"/><path d="M41.54 33.63 37.03 31.19 28.69 53.37 30.95 56.49Z"/><path d="M46.96 32.24 41.54 33.63 30.95 56.49 37.03 56.26Z"/><path d="M33.64 31.47 30.89 34.49 20.47 55.21 25.36 52.96Z"/><path d="M30.89 34.49 24.87 34.02 15.29 53.60 20.47 55.21Z"/><path d="M51.40 16.98 58.00 17.36 58.97 20.37 52.94 21.76 52.42 23.45 57.31 25.70 54.56 28.41 48.05 27.77 45.63 28.99 46.96 32.24 41.54 33.63 37.03 31.19 33.64 31.47 30.89 34.49 24.87 34.02 24.08 30.72 21.02 29.95 15.25 31.59 10.92 29.44 14.16 26.54 12.60 25.02 6.00 24.64 5.03 21.63 11.06 20.24 11.58 18.55 6.69 16.30 9.44 13.59 15.95 14.23 18.37 13.01 17.04 9.76 22.46 8.37 26.97 10.81 30.36 10.53 33.11 7.51 39.13 7.98 39.92 11.28 42.98 12.05 48.75 10.41 53.08 12.56 49.84 15.46Z"/><ellipse cx="32.00" cy="21.00" rx="8.00" ry="4.00"/><ellipse cx="47.00" cy="21.00" rx="1.90" ry="0.95"/><ellipse cx="36.64" cy="28.13" rx="1.90" ry="0.95"/><ellipse cx="19.86" cy="25.41" rx="1.90" ry="0.95"/><ellipse cx="19.86" cy="16.59" rx="1.90" ry="0.95"/><ellipse cx="36.64" cy="13.87" rx="1.90" ry="0.95"/></svg><span>Gear</span></button><button aria-pressed="false"><svg viewBox="0 0 64 64" aria-hidden="true" fill="var(--paper)" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M20 12C31 29 4 33 16 51Q32 63 48 51C60 33 33 29 44 12Z"/><path fill="none" d="M20 16C34 30 8 34 19 53"/><path fill="none" d="M24 16C36 30 14 34 24 55"/><path fill="none" d="M28 16C38 30 20 34 29 56"/><path fill="none" d="M32 16C40 30 26 34 34 56"/><path fill="none" d="M36 16C42 30 32 34 39 55"/><path fill="none" d="M40 16C44 30 38 34 44 53"/><ellipse cx="32.00" cy="12.00" rx="13.00" ry="6.50"/><ellipse cx="32.00" cy="12.00" rx="9.00" ry="4.50"/></svg><span>Vessel</span></button><button aria-pressed="false"><svg viewBox="0 0 64 64" aria-hidden="true" fill="var(--paper)" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M6 39v7a26 13 0 0 0 52 0v-7"/><ellipse cx="32.00" cy="39.00" rx="26.00" ry="13.00"/><ellipse cx="53.00" cy="39.00" rx="1.50" ry="0.75"/><ellipse cx="42.50" cy="48.09" rx="1.50" ry="0.75"/><ellipse cx="21.50" cy="48.09" rx="1.50" ry="0.75"/><ellipse cx="11.00" cy="39.00" rx="1.50" ry="0.75"/><path d="M17 16v21a15 7.5 0 0 0 30 0V16"/><ellipse cx="32.00" cy="16.00" rx="15.00" ry="7.50"/><ellipse cx="32.00" cy="16.00" rx="10.00" ry="5.00"/></svg><span>Flange</span></button></div></div>
+  </div>
+</div>
+<div class="console wrap"><div class="phases js" role="group" aria-label="View a stage"><button aria-pressed="false"><span>01</span>Model</button><button aria-pressed="false"><span>02</span>Slice</button><button aria-pressed="true"><span>03</span>Print</button><button aria-pressed="false"><span>04</span>Finish</button></div><div class="transport js"><button class="play" aria-label="Play print" title="Play print"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.5 3.5 20 12 6.5 20.5Z"/><path d="M5 4h5v16H5zM14 4h5v16h-5z"/></svg></button>
+<label class="level"><input id="layers" type="range" min="0" max="180" value="144" aria-label="Print layer"></label>
+<div class="meter"><span>Layer</span> <b>144</b> / <span class="total">180</span></div></div></div>
+</section>
+<section class="sectional dark">
+  <div class="wrap paths-grid">
+    <figure>
+      <svg class="paths" viewBox="-273 -273 546 546" fill="none" role="img" aria-label="Example gear slice with outer walls, circular hole walls and a lattice in between">
+<defs>
+<path id="tooth" d="M170.61 -61.2 173.54 -52.31 176.17 -50.1 188.79 -48.24 216.54 -43.06 220.71 -41.32 222.65 -38.79 225.49 -15.24 224.21 -12.33 220.57 -9.65 194.85 1.98 183.03 6.79 181 9.56 180.27 18.89 179.05 28.16 180.46 31.3 191.03 38.45 213.78 55.16 216.78 58.53 217.43 61.65 209.77 84.1 207.35 86.17 202.92 87.01 174.69 86.32 161.96 85.53 158.93 87.15 154.22 95.23 149.1 103.06 149.01 106.5 155.42 117.53 168.68 142.45 169.92 146.79 169.15 149.88 152.5 166.79 149.43 167.61 145.07 166.44 119.94 153.57 108.81 147.33 105.37 147.47 97.63 152.71 89.62 157.55 88.05 160.6 89.04 173.33 90.17 201.53 89.4 205.98 87.36 208.43 65.03 216.44 61.91 215.84 58.49 212.9 41.43 190.4 34.11 179.95 30.95 178.59 21.7 179.95 12.39 180.83 9.64 182.9 5.02 194.79 -6.2 220.7 -8.83 224.37 -11.72 225.7 -35.32 223.22 -37.87 221.33 -39.68 217.19 -45.29 189.52 -47.35 176.93 -49.6 174.33 -58.53 171.54 -67.3 168.29 -70.67 168.97 -80 177.68 -101.35 196.15 -105.3 198.32 -108.49 198.26 -128.67 185.79 -130.15 182.98 -129.98 178.47 -123.03 151.11 -119.42 138.86 -120.33 135.55 -127.16 129.16 -133.65 122.43 -136.98 121.58 -149.17 125.37 -176.42 132.75 -180.92 132.99 -183.76 131.55 -196.54 111.57 -196.65 108.39 -194.54 104.39 -176.41 82.76 -167.85 73.3 -167.22 69.92 -170.61 61.2 -173.54 52.31 -176.17 50.1 -188.79 48.24 -216.54 43.06 -220.71 41.32 -222.65 38.79 -225.49 15.24 -224.21 12.33 -220.57 9.65 -194.85 -1.98 -183.03 -6.79 -181 -9.56 -180.27 -18.89 -179.05 -28.16 -180.46 -31.3 -191.03 -38.45 -213.78 -55.16 -216.78 -58.53 -217.43 -61.65 -209.77 -84.1 -207.35 -86.17 -202.92 -87.01 -174.69 -86.32 -161.96 -85.53 -158.93 -87.15 -154.22 -95.23 -149.1 -103.06 -149.01 -106.5 -155.42 -117.53 -168.68 -142.45 -169.92 -146.79 -169.15 -149.88 -152.5 -166.79 -149.43 -167.61 -145.07 -166.44 -119.94 -153.57 -108.81 -147.33 -105.37 -147.47 -97.63 -152.71 -89.62 -157.55 -88.05 -160.6 -89.04 -173.33 -90.17 -201.53 -89.4 -205.98 -87.36 -208.43 -65.03 -216.44 -61.91 -215.84 -58.49 -212.9 -41.43 -190.4 -34.11 -179.95 -30.95 -178.59 -21.7 -179.95 -12.39 -180.83 -9.64 -182.9 -5.02 -194.79 6.2 -220.7 8.83 -224.37 11.72 -225.7 35.32 -223.22 37.87 -221.33 39.68 -217.19 45.29 -189.52 47.35 -176.93 49.6 -174.33 58.53 -171.54 67.3 -168.29 70.67 -168.97 80 -177.68 101.35 -196.15 105.3 -198.32 108.49 -198.26 128.67 -185.79 130.15 -182.98 129.98 -178.47 123.03 -151.11 119.42 -138.86 120.33 -135.55 127.16 -129.16 133.65 -122.43 136.98 -121.58 149.17 -125.37 176.42 -132.75 180.92 -132.99 183.76 -131.55 196.54 -111.57 196.65 -108.39 194.54 -104.39 176.41 -82.76 167.85 -73.3 167.22 -69.92Z"/>
+<pattern id="weave" patternUnits="userSpaceOnUse" width="27" height="27" patternTransform="rotate(22)">
+<path d="M0 1H27M1 0V27" stroke="currentColor" stroke-width="1.9"/></pattern>
+</defs>
+<g stroke="#5b5c56" stroke-width="1" stroke-dasharray="6 5"><circle r="243"/><path d="M-268 0H268M0 -268V268"/></g>
+<path d="M-265 -249h16m-8 -8v16m506 -8h16m-8 -8v16m-522 490h16m-8 -8v16m506 -8h16m-8 -8v16" stroke="#989994"/>
+<g class="lattice"><path d="M170.61 -61.2 173.54 -52.31 176.17 -50.1 188.79 -48.24 216.54 -43.06 220.71 -41.32 222.65 -38.79 225.49 -15.24 224.21 -12.33 220.57 -9.65 194.85 1.98 183.03 6.79 181 9.56 180.27 18.89 179.05 28.16 180.46 31.3 191.03 38.45 213.78 55.16 216.78 58.53 217.43 61.65 209.77 84.1 207.35 86.17 202.92 87.01 174.69 86.32 161.96 85.53 158.93 87.15 154.22 95.23 149.1 103.06 149.01 106.5 155.42 117.53 168.68 142.45 169.92 146.79 169.15 149.88 152.5 166.79 149.43 167.61 145.07 166.44 119.94 153.57 108.81 147.33 105.37 147.47 97.63 152.71 89.62 157.55 88.05 160.6 89.04 173.33 90.17 201.53 89.4 205.98 87.36 208.43 65.03 216.44 61.91 215.84 58.49 212.9 41.43 190.4 34.11 179.95 30.95 178.59 21.7 179.95 12.39 180.83 9.64 182.9 5.02 194.79 -6.2 220.7 -8.83 224.37 -11.72 225.7 -35.32 223.22 -37.87 221.33 -39.68 217.19 -45.29 189.52 -47.35 176.93 -49.6 174.33 -58.53 171.54 -67.3 168.29 -70.67 168.97 -80 177.68 -101.35 196.15 -105.3 198.32 -108.49 198.26 -128.67 185.79 -130.15 182.98 -129.98 178.47 -123.03 151.11 -119.42 138.86 -120.33 135.55 -127.16 129.16 -133.65 122.43 -136.98 121.58 -149.17 125.37 -176.42 132.75 -180.92 132.99 -183.76 131.55 -196.54 111.57 -196.65 108.39 -194.54 104.39 -176.41 82.76 -167.85 73.3 -167.22 69.92 -170.61 61.2 -173.54 52.31 -176.17 50.1 -188.79 48.24 -216.54 43.06 -220.71 41.32 -222.65 38.79 -225.49 15.24 -224.21 12.33 -220.57 9.65 -194.85 -1.98 -183.03 -6.79 -181 -9.56 -180.27 -18.89 -179.05 -28.16 -180.46 -31.3 -191.03 -38.45 -213.78 -55.16 -216.78 -58.53 -217.43 -61.65 -209.77 -84.1 -207.35 -86.17 -202.92 -87.01 -174.69 -86.32 -161.96 -85.53 -158.93 -87.15 -154.22 -95.23 -149.1 -103.06 -149.01 -106.5 -155.42 -117.53 -168.68 -142.45 -169.92 -146.79 -169.15 -149.88 -152.5 -166.79 -149.43 -167.61 -145.07 -166.44 -119.94 -153.57 -108.81 -147.33 -105.37 -147.47 -97.63 -152.71 -89.62 -157.55 -88.05 -160.6 -89.04 -173.33 -90.17 -201.53 -89.4 -205.98 -87.36 -208.43 -65.03 -216.44 -61.91 -215.84 -58.49 -212.9 -41.43 -190.4 -34.11 -179.95 -30.95 -178.59 -21.7 -179.95 -12.39 -180.83 -9.64 -182.9 -5.02 -194.79 6.2 -220.7 8.83 -224.37 11.72 -225.7 35.32 -223.22 37.87 -221.33 39.68 -217.19 45.29 -189.52 47.35 -176.93 49.6 -174.33 58.53 -171.54 67.3 -168.29 70.67 -168.97 80 -177.68 101.35 -196.15 105.3 -198.32 108.49 -198.26 128.67 -185.79 130.15 -182.98 129.98 -178.47 123.03 -151.11 119.42 -138.86 120.33 -135.55 127.16 -129.16 133.65 -122.43 136.98 -121.58 149.17 -125.37 176.42 -132.75 180.92 -132.99 183.76 -131.55 196.54 -111.57 196.65 -108.39 194.54 -104.39 176.41 -82.76 167.85 -73.3 167.22 -69.92ZM91.9 21.15a31.3 31.3 0 1 0 62.6 0a31.3 31.3 0 1 0 -62.6 0ZM11.98 117.27a31.3 31.3 0 1 0 62.6 0a31.3 31.3 0 1 0 -62.6 0ZM-111.21 96.12a31.3 31.3 0 1 0 62.6 0a31.3 31.3 0 1 0 -62.6 0ZM-154.5 -21.15a31.3 31.3 0 1 0 62.6 0a31.3 31.3 0 1 0 -62.6 0ZM-74.58 -117.27a31.3 31.3 0 1 0 62.6 0a31.3 31.3 0 1 0 -62.6 0ZM48.61 -96.12a31.3 31.3 0 1 0 62.6 0a31.3 31.3 0 1 0 -62.6 0ZM-72.67 0a72.67 72.67 0 1 0 145.34 0a72.67 72.67 0 1 0 -145.34 0Z" fill-rule="evenodd" fill="url(#weave)"/></g>
+<g class="outer" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"><use href="#tooth"/><use href="#tooth" transform="scale(.98)"/><use href="#tooth" transform="scale(.96)"/></g>
+<g class="bores" stroke="currentColor" stroke-width="2.5"><path d="M97.9 21.15a25.3 25.3 0 1 0 50.6 0a25.3 25.3 0 1 0 -50.6 0ZM17.98 117.27a25.3 25.3 0 1 0 50.6 0a25.3 25.3 0 1 0 -50.6 0ZM-105.21 96.12a25.3 25.3 0 1 0 50.6 0a25.3 25.3 0 1 0 -50.6 0ZM-148.5 -21.15a25.3 25.3 0 1 0 50.6 0a25.3 25.3 0 1 0 -50.6 0ZM-68.58 -117.27a25.3 25.3 0 1 0 50.6 0a25.3 25.3 0 1 0 -50.6 0ZM54.61 -96.12a25.3 25.3 0 1 0 50.6 0a25.3 25.3 0 1 0 -50.6 0ZM-66.67 0a66.67 66.67 0 1 0 133.34 0a66.67 66.67 0 1 0 -133.34 0Z" /><path d="M93.9 21.15a29.3 29.3 0 1 0 58.6 0a29.3 29.3 0 1 0 -58.6 0ZM13.98 117.27a29.3 29.3 0 1 0 58.6 0a29.3 29.3 0 1 0 -58.6 0ZM-109.21 96.12a29.3 29.3 0 1 0 58.6 0a29.3 29.3 0 1 0 -58.6 0ZM-152.5 -21.15a29.3 29.3 0 1 0 58.6 0a29.3 29.3 0 1 0 -58.6 0ZM-72.58 -117.27a29.3 29.3 0 1 0 58.6 0a29.3 29.3 0 1 0 -58.6 0ZM50.61 -96.12a29.3 29.3 0 1 0 58.6 0a29.3 29.3 0 1 0 -58.6 0ZM-70.67 0a70.67 70.67 0 1 0 141.34 0a70.67 70.67 0 1 0 -141.34 0Z" /><path d="M89.9 21.15a33.3 33.3 0 1 0 66.6 0a33.3 33.3 0 1 0 -66.6 0ZM9.98 117.27a33.3 33.3 0 1 0 66.6 0a33.3 33.3 0 1 0 -66.6 0ZM-113.21 96.12a33.3 33.3 0 1 0 66.6 0a33.3 33.3 0 1 0 -66.6 0ZM-156.5 -21.15a33.3 33.3 0 1 0 66.6 0a33.3 33.3 0 1 0 -66.6 0ZM-76.58 -117.27a33.3 33.3 0 1 0 66.6 0a33.3 33.3 0 1 0 -66.6 0ZM46.61 -96.12a33.3 33.3 0 1 0 66.6 0a33.3 33.3 0 1 0 -66.6 0ZM-74.67 0a74.67 74.67 0 1 0 149.34 0a74.67 74.67 0 1 0 -149.34 0Z" /></g>
+<g stroke="#b7b8b2"><path d="M-15 0h30M0 -15v30"/><circle r="4"/></g></svg>
+      <figcaption class="micro">Example &nbsp;/&nbsp; <span class="part-name">Helical gear</span>, top view</figcaption>
+    </figure>
+    <div class="key">
+      <h2>Inside a layer</h2>
+      <p class="lead">The model sets the shape. A slicer turns each cross-section into paths for the nozzle.</p>
+      <dl>
+        <div><dt>Outer walls</dt><dd>Each pass follows the teeth. The outline turns a little with each layer to form the helix.</dd></div>
+        <div><dt>Hole walls</dt><dd>Loops around the centre keep the shaft opening clear.</dd></div>
+        <div><dt>Infill</dt><dd>A lattice carries the top layers without filling the whole gear with plastic.</dd></div>
+      </dl>
+      <a class="text-link" href="./process/slicing/">See how layer height affects a curve</a>
+    </div>
+  </div>
+</section>
+<section class="cleanup wrap">
+  <div>
+    <h2>Off the bed</h2>
+    <p class="lead" id="cleanup-text">Turn the gear hub down and the teeth start in mid-air. Temporary ribs hold them up during printing.</p>
+    <p class="check-text">Clear the ribs, then try the gear on its shaft. It should slide on without catching.</p>
+    <button class="primary js" id="clear" aria-pressed="false">Remove support</button>
+    <a class="text-link" href="./process/">Follow a bracket from model to fit</a>
+  </div>
+  <figure>
+    <div class="cut"><img src="./assets/helical-gear.webp" alt="Helical gear after cleanup"></div>
+    <figcaption class="micro">Example &nbsp;/&nbsp; <span class="part-name">Helical gear</span> <span class="view-name"></span></figcaption>
+  </figure>
+</section>
+<aside class="status wrap"><strong>Planned</strong><p>Voxel is a planned 3D printing company. Work on a product has not started.</p><a href="./about/">About Voxel</a></aside>
+
+</main>
+<footer class="wrap">
+  <div class="footmark"><a class="logo" href="./" aria-label="Voxel home"><img src="./assets/voxel.svg" width="178" height="48" alt="Voxel"></a>
+    <a class="markov" href="https://markovchainsgroup.com/">A Markov Chains company</a></div>
+  <nav aria-label="Footer">
+    <a href="./" aria-current="page">Overview</a>
+    <a href="./planner/" data-planner>Print planner</a>
+    <a href="./process/">Making a part</a>
+    <a href="./materials/">Materials</a>
+    <a href="./about/">About Voxel</a>
+  </nav>
+</footer>
+</body>
+</html>

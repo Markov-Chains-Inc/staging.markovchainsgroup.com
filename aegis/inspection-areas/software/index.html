@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en" id="top">
+<head>
+  <meta charset="utf-8"><meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Software permissions — Aegis</title>
+  <meta name="description" content="Compare reader and editor permissions in an example project log and see what changes when the application checks edits.">
+  <link rel="canonical" href="https://markovchainsgroup.com/aegis/inspection-areas/software/">
+  <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg">
+  <link rel="stylesheet" href="../../assets/site.css">
+  <script src="../../assets/site.js" defer></script>
+</head>
+<body class="software">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head"><div class="wrap mast">
+  <a href="../../" class="brand" aria-label="Aegis home"><img width="42" height="39" src="../../assets/mark.svg" alt="">Aegis</a>
+  <button class="menu-toggle" type="button" hidden aria-expanded="false" aria-controls="nav">Menu <i></i></button>
+  <nav aria-label="Main" id="nav">
+    <a href="../../">Overview</a>
+    <div class="subnav"><a href="../../inspection-areas/" aria-current="true">Inspection areas</a><button type="button" hidden class="sub-toggle" aria-expanded="false" aria-controls="area-menu" aria-label="Inspection area links"><svg width="14" height="8" viewBox="0 0 14 8" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M1 1l6 6 6-6"/></svg></button>
+      <div class="area-menu" id="area-menu" hidden><a href="../../inspection-areas/software/" aria-current="page">Software</a><a href="../../inspection-areas/networks/">Networks</a><a href="../../inspection-areas/data-access/">Data access</a></div>
+    </div>
+    <a href="../../method/">Method</a><a href="../../example-report/">Example report</a><a href="../../about/">About</a>
+    <a href="../../inspection-walk/" class="btn walk-btn"><svg class="icon focus" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 8V3h5m8 0h5v5m0 8v5h-5m-8 0H3v-5M6 12h12m-6 6V6"/></svg> Inspection walk</a>
+  </nav>
+</div></header>
+<main id="main">
+<div class="wrap"><div class="crumb"><a href="../../">Overview</a><i>/</i><a href="../../inspection-areas/">Inspection areas</a><i>/</i>Software</div><div class="heading"><h1>Software</h1><p>Only editors should be able to approve an entry. Compare what each role is allowed to do with what the application actually saves.</p></div></div>
+ <section class="wrap software-test">
+  <div class="grid edit-scene">
+   <div class="figline"><span>Example log</span><span>01 / Software</span></div>
+   <svg class="ink " viewBox="0 0 620 456" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Project log open on a laptop, with one entry marked." stroke-linecap="round" stroke-linejoin="round"><g stroke="#849198" stroke-width=".9" fill="none" transform="translate(310 237)">
+ <path d="M-258 0H258M0 -195V195M-258 129.0L258 -129.0M-258 -129.0L258 129.0" stroke-dasharray="6 6"/>
+ <path d="M-258 -160H258M-258 160H258M-264 -166l12 12m-12 308l12 12M252 -166l12 12m-12 308l12 12M-258 -174V174M258 -174V174"/>
+ </g><use href="../../assets/parts.svg#laptop" transform="translate(68 308) scale(1.48)"/><path d="M372 193 496 131H591" fill="none" stroke="#111516" stroke-width="1.7"/><circle cx="591" cy="131" r="4" fill="#111516"/><g transform="translate(372 193)"><g class="pin"><circle r="16" fill="white" stroke="#101618" stroke-width="1.4"/><circle r="11" fill="#34ed88" stroke="#111516" stroke-width="1.6"/><circle r="4" fill="#111516"/></g></g></svg>
+   <div class="edit-strip"><span>Entry status</span><strong>Draft <svg class="icon arrow" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h18m-8-8 8 8-8 8"/></svg> <mark id="entry">Approved</mark></strong></div>
+  </div>
+  <div class="permissions">
+   <h2>Who can save an edit?</h2>
+   <div hidden class="choice roles" role="group" aria-label="Select role"><button type="button" aria-pressed="true">Reader</button><button type="button" aria-pressed="false">Editor</button></div>
+   <table><caption class="sr">Example project log permissions</caption><thead><tr><th scope="col">Action</th><th scope="col">Expected</th><th scope="col">Observed</th></tr></thead><tbody><tr><th scope="row">View</th><td>Yes</td><td>Yes</td></tr><tr><th scope="row">Edit</th><td><span id="expect">No</span></td><td><mark id="edit">Yes</mark></td></tr><tr><th scope="row">Delete</th><td>No</td><td>No</td></tr></tbody></table>
+   <p id="note" aria-live="polite">The log saved a reader’s change. Another team could act on an approval the editor never gave.</p>
+   <div hidden class="choice repair-switch" role="group" aria-label="Show system state"><button type="button" aria-pressed="true">Before</button><button type="button" aria-pressed="false">After repair</button></div>
+  </div>
+ </section>
+ <noscript><p class="wrap fallback">The table shows a reader before repair. Editors can view and edit, but cannot delete. After repair the reader can still view the draft and only an editor can approve it.</p></noscript>
+ <section class="wrap context"><div><h2>Keep the right edits.</h2><a href="../../example-report/#software" class="link">See the software finding <svg class="icon arrow" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a></div><div><p>We’d recommend checking the person’s edit permission when the application saves the entry. We’d then ask the owner to confirm both outcomes on a test record. A reader’s change should leave the draft intact. An editor’s change should still save.</p><a href="../../inspection-walk/#software" class="btn">Inspect this point <svg class="icon arrow" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a></div></section>
+ <nav class="wrap turn" aria-label="More inspection areas"><a href="../../inspection-areas/"><svg class="icon arrow" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h18m-8-8 8 8-8 8"/></svg> All areas</a><a href="../../inspection-areas/networks/">Next &nbsp; / &nbsp; Networks <svg class="icon arrow" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a></nav>
+</main>
+<footer><div class="wrap">
+  <div class="foot-grid"><div><a href="../../" class="brand" aria-label="Aegis home"><img width="42" height="39" src="../../assets/mark.svg" alt="">Aegis</a><p>Defensive cybersecurity</p></div>
+    <nav aria-label="Aegis"><a href="../../">Overview</a><a href="../../inspection-walk/">Inspection walk</a><a href="../../example-report/">Example report</a><a href="../../method/">Method</a><a href="../../about/">About</a></nav>
+    <nav aria-label="Inspection areas"><a href="../../inspection-areas/" aria-current="true">Inspection areas</a><a href="../../inspection-areas/software/" aria-current="page">Software</a><a href="../../inspection-areas/networks/">Networks</a><a href="../../inspection-areas/data-access/">Data access</a></nav>
+    <a class="back" href="#top">Back to top <svg class="icon arrow" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a>
+  </div>
+  <div class="foot-end"><a href="https://markovchainsgroup.com/">A Markov Chains company <svg class="icon arrow" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a></div>
+</div></footer>
+</body>
+</html>

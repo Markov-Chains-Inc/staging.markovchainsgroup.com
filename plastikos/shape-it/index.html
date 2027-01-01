@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shape it — Plastikos</title>
+  <meta name="description" content="Try an example drawer knob, strap loop or cord spool. Compare a mould with a die and see how material, attachment and collection affect the result.">
+  <link rel="canonical" href="https://markovchainsgroup.com/plastikos/shape-it/">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="stylesheet" href="../assets/site.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@500..1000&amp;display=swap">
+  <script src="../assets/site.js" defer></script>
+</head>
+<body class="shape-it">
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap mast">
+      <a class="brand" href="../" aria-label="Plastikos home"><img src="../assets/plastikos.svg" width="597" height="110" alt="Plastikos"></a>
+      <button class="menu" aria-controls="navigation" aria-expanded="false" hidden>Menu <span></span></button>
+      <nav id="navigation" aria-label="Main">
+        <a href="../">Home</a>
+        <a href="../shape-it/" aria-current="page" data-carry>Shape it</a>
+        <a href="../processes/" data-carry>Forming</a>
+        <a href="../materials/" data-carry>Materials</a>
+        <a href="../waste/" data-carry>After use</a>
+        <a href="../plan/">Our plan</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <div class="intro wrap">
+      <div>
+        <h1>Shape it</h1>
+        <p>Choose an example part. Change how it’s made, how it fits and where it ends up.</p>
+      </div>
+      <button class="reset" hidden>Reset example</button>
+    </div>
+    <section class="builder wrap" aria-label="Example part designer">
+      <div class="controls">
+        <div>
+          <h2>Product</h2>
+          <div class="choices products" role="group" aria-label="Example product" hidden>
+            <button type="button" data-part="wheel" aria-pressed="true"><img src="../assets/wheel.webp" alt="" width="1080" height="1080">Knob</button>
+            <button type="button" data-part="frame" aria-pressed="false"><img src="../assets/frame.webp" alt="" width="1080" height="1080">Loop</button>
+            <button type="button" data-part="spool" aria-pressed="false"><img src="../assets/spool.webp" alt="" width="1080" height="1080">Spool</button>
+          </div>
+          <noscript>Drawer knob</noscript>
+        </div>
+        <div>
+          <h2>Process</h2>
+          <div class="choices" role="group" aria-label="Forming process" hidden>
+            <button type="button" data-process="injection" aria-pressed="true">Injection moulding</button>
+            <button type="button" data-process="extrusion" aria-pressed="false">Extrusion</button>
+          </div>
+          <noscript>Injection moulding</noscript>
+        </div>
+        <div>
+          <h2>Material</h2>
+          <div class="choices" role="group" aria-label="Plastic family" hidden>
+            <button type="button" aria-label="PP, polypropylene" data-material="pp" aria-pressed="true">PP</button>
+            <button type="button" aria-label="HDPE, high-density polyethylene" data-material="hdpe" aria-pressed="false">HDPE</button>
+            <button type="button" aria-label="ABS, acrylonitrile butadiene styrene" data-material="abs" aria-pressed="false">ABS</button>
+          </div>
+          <noscript>Polypropylene (PP)</noscript>
+        </div>
+        <div>
+          <h2>Fitting</h2>
+          <div class="choices" role="group" aria-label="Attachment" hidden>
+            <button type="button" data-joint="loose" aria-pressed="true">Removable</button>
+            <button type="button" data-joint="fixed" aria-pressed="false">Bonded</button>
+          </div>
+          <noscript>Removable</noscript>
+        </div>
+      </div>
+      <div class="bench">
+        <div class="bench-top">
+          <span data-text="caption">Example · Drawer knob in PP</span>
+          <button class="fill" hidden>Fill mould</button>
+        </div>
+        <div class="pair" aria-hidden="true">
+          <div class="press">
+            <img src="../assets/press-wheel.webp" alt="" data-art="press-*" width="880" height="880">
+            <img class="charge" src="../assets/fill-wheel.webp" alt="" data-art="fill-*" width="880" height="880">
+          </div>
+          <img class="die" src="../assets/die-wheel.webp" alt="" data-art="die-*" width="940" height="733">
+          <img class="finished" src="../assets/wheel.webp" alt="" data-art="*" width="1080" height="1080">
+          <img class="stock" src="../assets/blank-wheel.webp" alt="" data-art="blank-*" width="510" height="510">
+        </div>
+        <div class="bench-info" aria-live="polite" aria-atomic="true">
+          <h2 data-text="fit">A hole for a screw</h2>
+          <p data-text="fitNote">A pin in the mould keeps the centre clear. The rounded lobes give fingers a grip.</p>
+          <p data-text="test">Polypropylene can flex. Check whether the screw stays tight after repeated pulls.</p>
+          <a class="quick-result" href="#after"><span data-text="scenario">If refused</span><strong data-text="outcome">Likely waste</strong><svg class="arrow" viewBox="0 0 26 26" aria-hidden="true"><path d="M4 13h17m-7-7 7 7-7 7"/></svg></a>
+        </div>
+      </div>
+    </section>
+    <div class="wrap assembly-note">
+      <img src="../assets/bolt.webp" alt="" data-art="fastening" width="610" height="610">
+      <p data-text="joinNote" aria-live="polite">Unscrew the metal fastener to separate it from the plastic. A worn knob can come off without damaging the drawer.</p>
+      <a data-carry href="../materials/">Compare materials</a>
+    </div>
+    <section class="after-tool wrap" id="after" tabindex="-1">
+      <div>
+        <h2>After use</h2>
+        <p>Could the part be reused? If it’s worn out, try a service that accepts the part and one that refuses it.</p>
+        <div class="choices route" role="group" aria-label="Condition and collection" hidden>
+          <button type="button" data-route="use" aria-pressed="false">Still usable</button>
+          <button type="button" data-route="collect" aria-pressed="false">Worn · accepted</button>
+          <button type="button" data-route="bin" aria-pressed="true">Worn · refused</button>
+        </div>
+        <a class="text-link" href="../waste/" data-carry>Where recovery can fail</a>
+      </div>
+      <div class="outcome-panel">
+        <div class="recovery" aria-hidden="true">
+          <img class="bin-art" src="../assets/crate-wheel.webp" alt="" data-art="crate-*" width="780" height="764">
+          <div class="trail"></div>
+          <img class="result-part" src="../assets/wheel.webp" alt="" data-art="*" width="1080" height="1080">
+          <div class="chips yield" aria-hidden="true">
+            <img src="../assets/wheel-0.webp" alt="" data-art="*-0" width="110" height="110">
+            <img src="../assets/wheel-1.webp" alt="" data-art="*-1" width="110" height="110">
+            <img src="../assets/wheel-2.webp" alt="" data-art="*-2" width="110" height="110">
+            <img src="../assets/wheel-0.webp" alt="" data-art="*-0" width="110" height="110">
+            <img src="../assets/wheel-1.webp" alt="" data-art="*-1" width="110" height="110">
+            <img src="../assets/wheel-2.webp" alt="" data-art="*-2" width="110" height="110">
+            <img src="../assets/wheel-0.webp" alt="" data-art="*-0" width="110" height="110">
+            <img src="../assets/wheel-1.webp" alt="" data-art="*-1" width="110" height="110">
+            <img src="../assets/wheel-2.webp" alt="" data-art="*-2" width="110" height="110">
+            <img src="../assets/wheel-0.webp" alt="" data-art="*-0" width="110" height="110">
+            <img src="../assets/wheel-1.webp" alt="" data-art="*-1" width="110" height="110">
+            <img src="../assets/wheel-2.webp" alt="" data-art="*-2" width="110" height="110">
+          </div>
+          <img class="discard" src="../assets/disposal.webp" alt="" width="620" height="620">
+          <img class="again" src="../assets/chest.webp" alt="" data-art="use-object" width="960" height="960">
+        </div>
+        <div class="outcome" aria-live="polite" aria-atomic="true">
+          <h3 data-text="outcome">Likely waste</h3>
+          <p data-text="fate">If no service accepts this worn part, it will probably go to landfill or incineration with mixed waste.</p>
+        </div>
+      </div>
+    </section>
+    <noscript><p class="wrap">A cut length of a hollow profile would need its edges finished. High-density polyethylene and ABS are other possible materials. The right grade depends on wear and fit. A sound knob could be reused. A worn one needs a service willing to sort and process it.</p></noscript>
+  </main>
+  <footer>
+    <div class="wrap foot">
+      <div>
+        <a class="brand" href="../" aria-label="Plastikos home"><img src="../assets/plastikos.svg" width="597" height="110" alt="Plastikos"></a>
+        <a class="parent" href="https://markovchainsgroup.com/">A Markov Chains company</a>
+      </div>
+      <nav aria-label="Making a part">
+        <a href="../processes/" data-carry>Forming</a>
+        <a href="../processes/injection-moulding/" data-carry>Injection moulding</a>
+        <a href="../processes/extrusion/" data-carry>Extrusion</a>
+      </nav>
+      <nav aria-label="Design decisions">
+        <a href="../shape-it/" aria-current="page" data-carry>Shape it</a>
+        <a href="../materials/" data-carry>Materials</a>
+        <a href="../waste/" data-carry>After use</a>
+      </nav>
+      <nav aria-label="Plastikos">
+        <a href="../plan/">Our plan</a>
+        <a href="#main">Back to top</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

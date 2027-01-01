@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Real estate fund research | Gonggi</title>
+  <meta name="description" content="Look inside an illustrative property fund. Trace rent, vacancy and debt to each building and compare income across funds.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;450;500;550;600;650;700&amp;family=Newsreader:ital,opsz,wght@0,60,400;0,60,450;0,60,500;1,60,400;1,60,450&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/style.css">
+  <script defer src="./assets/site.js"></script>
+  <script defer src="assets/portfolio.js"></script>
+  <link rel="canonical" href="https://markovchainsgroup.com/gonggi/">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast">
+  <div class="wrap mast-inner">
+    <a class="brand" href="./" aria-label="Gonggi home">
+      <svg viewBox="0 0 194 52" width="155" height="42" fill="currentColor" aria-hidden="true">
+        <g transform="translate(1 4)">
+  <path d="M20 8C19 3 23 0 28 0C34 0 36 4 35 8C34 12 30 14 26 13C23 13 21 11 20 8Z" fill="#ff8748"/>
+  <path d="M4 19C4 15 9 10 14 11C19 11 21 16 20 20C19 24 15 26 10 25C6 24 4 22 4 19Z"/>
+  <path d="M25 23C25 19 29 16 34 16C40 16 43 21 42 25C41 29 37 31 32 30C27 30 25 27 25 23Z" transform="translate(1 -1)"/>
+  <path d="M0 34C1 30 5 27 10 28C15 28 18 33 16 38C14 42 9 43 5 41C1 40 0 37 0 34Z"/>
+  <path d="M19 36C20 31 24 29 29 31C34 33 36 37 33 41C31 45 25 44 22 42C20 41 19 39 19 36Z"/>
+</g>
+        <g transform="translate(61 15)"><g fill="none" stroke="currentColor" stroke-width="5.6">
+<path id="letter-head" d="M17 1v18.7c0 7.2-4.2 10-9 10-3.3 0-6-1.2-8-3.2M17 10A8.5 8.5 0 1 1 0 10a8.5 8.5 0 1 1 17 0Z"/>
+<circle cx="35" cy="10" r="8.7"/>
+<path d="M52 21V.2M52 11C52-1 67-2 67 8V21M127 0V21"/>
+<use href="#letter-head" x="75"/><use href="#letter-head" x="101"/>
+</g><circle cx="127" cy="-6.6" r="3.3"/></g>
+      </svg></a>
+    <span class="stage">In development</span>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="primary"><span>Menu</span><i></i></button>
+    <nav id="primary" aria-label="Main">
+      <a href="./" aria-current="page">Overview</a>
+      <a href="./explorer/">Fund explorer</a>
+      <a href="./guides/">Fund checks</a>
+      <a href="./about/">About Gonggi</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="panorama" aria-label="Harbour Fund properties" data-street>
+  <div class="canvas">
+    <div class="wrap home-intro">
+      <h1>Look <em>inside</em> a fund</h1>
+      <p>Gonggi is building tools to help real estate fund investors compare buildings, tenants and income after interest.</p>
+      <div class="scene-caption"><b>Harbour Fund</b><span class="example">Illustrative data</span><button type="button" id="departure" hidden><span>Tenant moved out · </span>Reset</button><span class="hint">Select a building</span></div>
+    </div>
+    <div class="frontage" role="group" aria-label="Choose a property by annual rent">
+      <picture>
+        <source media="(max-width: 700px)" srcset="assets/street.svg" width="680" height="510">
+        <img src="assets/skyline.svg" width="1600" height="598" fetchpriority="high" alt="Harbour Fund owns a shopping arcade, a warehouse and an office tower.">
+      </picture>
+      <button class="pin pin-arcade" data-building="arcade" type="button" aria-pressed="false" disabled>
+          <span class="ticket"><span>Market Arcade</span><strong>$1.23m<small> rent</small></strong><i aria-hidden="true"></i></span><span class="leader" aria-hidden="true"></span>
+        </button>
+      <button class="pin pin-depot" data-building="depot" type="button" aria-pressed="false" disabled>
+          <span class="ticket"><span>East Depot</span><strong>$1.88m<small> rent</small></strong><i aria-hidden="true"></i></span><span class="leader" aria-hidden="true"></span>
+        </button>
+      <button class="pin pin-tower" data-building="tower" type="button" aria-pressed="true" disabled>
+          <span class="ticket"><span>Union Tower</span><strong>$2.70m<small> rent</small></strong><i aria-hidden="true"></i></span><span class="leader" aria-hidden="true"></span>
+        </button>
+    </div>
+  </div>
+  <div class="strip">
+    <div class="wrap">
+      <div class="selected-asset" aria-live="polite" aria-atomic="true">
+        <div><span data-field="type">Office</span><h2 data-field="name">Union Tower</h2></div>
+        <dl><div><dt>Tenants</dt><dd data-field="tenants">8</dd></div><div><dt>Vacancy</dt><dd data-field="vacancy">10%</dd></div><div><dt>Debt</dt><dd data-field="debt">$12m</dd></div><div><dt>Annual income</dt><dd data-field="net">$1.50m</dd></div></dl>
+      </div>
+      <a href="explorer/" class="primary">Compare funds <svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
+    </div>
+  </div>
+  <noscript><div class="wrap basics">The example below follows Union Tower. The <a href="explorer/">fund explorer</a> shows the rental income from the other buildings.</div></noscript>
+</section>
+<section class="wrap tenancy">
+  <figure>
+    <img id="plan" src="assets/office-plan.svg" width="650" height="450" alt="Cutaway of the office floor with one tenant’s workstations highlighted.">
+    <figcaption><i></i><span data-field="tenant">Design studio</span> · <span data-field="name">Union Tower</span></figcaption>
+  </figure>
+  <div>
+    <span class="example">Illustrative data</span>
+    <h2>What if the largest tenant leaves?</h2>
+    <p id="lease-note">A design studio leases 30% of Union Tower. If the space stays empty for a year, the building loses $900,000 in rent.</p>
+    <button type="button" id="leaves" class="toggle" aria-pressed="false" hidden>Largest tenant moves out</button>
+    <dl class="lease-data" aria-live="polite"><div><dt>Vacant area</dt><dd data-field="vacancy">10%</dd></div><div><dt>Annual rent</dt><dd data-field="rent">$2.70m</dd></div></dl>
+  </div>
+</section>
+<section class="bridge">
+  <div class="wrap">
+    <div class="bridge-label"><h2>From rent to income</h2><span class="example">Illustrative data</span></div>
+    <div class="bridge-grid">
+      <div class="waterfall" role="group" aria-label="Annual income calculation in US dollars">
+        <div class="column" data-bar="potential" style="--size:100%;--base:0%"><span>Full rent</span><strong data-field="potential">$3.00m</strong><div><i></i></div></div>
+<div class="column" data-bar="loss" style="--size:10%;--base:90%"><span>Vacancy</span><strong data-field="loss">−$300k</strong><div><i></i></div></div>
+<div class="column" data-bar="expenses" style="--size:20%;--base:70%"><span>Costs</span><strong data-field="expenses">−$600k</strong><div><i></i></div></div>
+<div class="column" data-bar="interest" style="--size:20%;--base:50%"><span>Interest</span><strong data-field="interest">−$600k</strong><div><i></i></div></div>
+<div class="column" data-bar="net" style="--size:50%;--base:0%"><span>Income</span><strong data-field="net">$1.50m</strong><div><i></i></div></div>
+      </div>
+      <div class="outcome">
+        <h3><span data-field="name">Union Tower</span> · Annual income</h3>
+        <strong data-field="net">$1.50m</strong>
+        <p id="fund-note">After building costs and interest, Union Tower contributes $1.50m of Harbour Fund’s $3.18m in annual income.</p>
+        <a class="primary" href="explorer/">Test this in the explorer <svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
+      </div>
+    </div>
+    <p class="fine">Annual figures in USD. The model assumes equal rent per square metre within each building. Income here is rent less operating costs and interest, before fund fees and taxes.</p>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="foot-layout">
+      <div><a class="brand" href="./" aria-label="Gonggi home">
+      <svg viewBox="0 0 194 52" width="155" height="42" fill="currentColor" aria-hidden="true">
+        <g transform="translate(1 4)">
+  <path d="M20 8C19 3 23 0 28 0C34 0 36 4 35 8C34 12 30 14 26 13C23 13 21 11 20 8Z" fill="#ff8748"/>
+  <path d="M4 19C4 15 9 10 14 11C19 11 21 16 20 20C19 24 15 26 10 25C6 24 4 22 4 19Z"/>
+  <path d="M25 23C25 19 29 16 34 16C40 16 43 21 42 25C41 29 37 31 32 30C27 30 25 27 25 23Z" transform="translate(1 -1)"/>
+  <path d="M0 34C1 30 5 27 10 28C15 28 18 33 16 38C14 42 9 43 5 41C1 40 0 37 0 34Z"/>
+  <path d="M19 36C20 31 24 29 29 31C34 33 36 37 33 41C31 45 25 44 22 42C20 41 19 39 19 36Z"/>
+</g>
+        <g transform="translate(61 15)"><g fill="none" stroke="currentColor" stroke-width="5.6">
+<path id="letter-foot" d="M17 1v18.7c0 7.2-4.2 10-9 10-3.3 0-6-1.2-8-3.2M17 10A8.5 8.5 0 1 1 0 10a8.5 8.5 0 1 1 17 0Z"/>
+<circle cx="35" cy="10" r="8.7"/>
+<path d="M52 21V.2M52 11C52-1 67-2 67 8V21M127 0V21"/>
+<use href="#letter-foot" x="75"/><use href="#letter-foot" x="101"/>
+</g><circle cx="127" cy="-6.6" r="3.3"/></g>
+      </svg></a>
+        <p>Research tools for real estate fund investors.</p>
+      </div>
+      <nav aria-label="Footer"><a href="./">Overview</a><a href="./explorer/">Fund explorer</a><a href="./guides/">Fund checks</a><a href="./about/">About Gonggi</a></nav>
+      <nav aria-label="Individual fund checks"><strong>Fund checks</strong><a href="./guides/distribution-yield/">Distribution yield</a><a href="./guides/price-to-nav/">Price to NAV</a><a href="./guides/physical-vacancy/">Physical vacancy</a></nav>
+    </div>
+    <div class="foot-base">
+      <p>For research and education only. No investment advice or promised returns.</p>
+      <a href="https://markovchainsgroup.com/">A Markov Chains company</a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

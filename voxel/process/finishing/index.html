@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Test the fit — Voxel</title>
+  <meta name="description" content="Remove support, check the base and try the pin. Locate likely causes of binding in a 3D printed bracket.">
+  <link rel="canonical" href="https://markovchainsgroup.com/voxel/process/finishing/">
+  <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg">
+  <link rel="stylesheet" href="../../assets/site.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" media="print" onload="this.media='all'">
+  <script defer src="../../assets/site.js"></script>
+</head>
+<body class="finishing">
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast">
+  <div class="wrap">
+  <a class="logo" href="../../" aria-label="Voxel home"><img src="../../assets/voxel.svg" width="178" height="48" alt="Voxel"></a>
+  <button class="toggle" aria-expanded="false" aria-controls="navigation">Menu <span></span></button>
+  <nav id="navigation" aria-label="Main">
+    <a href="../../">Overview</a>
+    <a href="../../planner/">Print planner</a>
+    <a href="../../process/" aria-current="true">Making a part</a>
+    <a href="../../materials/">Materials</a>
+    <a href="../../about/">About Voxel</a>
+  </nav>
+  </div>
+</header>
+<main id="main">
+<nav class="stages wrap" aria-label="Making a part"><a href="../" class="up"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M2 12h19m-8-8 8 8-8 8"/></svg> Making a part</a><div><a href="../../process/model/"><span>01</span> Model</a><a href="../../process/slicing/"><span>02</span> Slicing</a><a href="../../process/printing/"><span>03</span> Printing</a><a href="../../process/finishing/" aria-current="page"><span>04</span> Finishing</a></div></nav>
+
+<section class="wrap finish-plate">
+  <h1>Test the fit</h1>
+  <p class="lead">Once the bracket has cooled, the pin and its mounting surface become the most useful gauges.</p>
+  <div class="fit">
+    <figure>
+      <div class="assembly"><img src="../../assets/lug-assembly.svg" alt="A pin aligned with the hole in a printed bracket."><img src="../../assets/lug-done.svg" alt="The pin seated in the bracket."></div>
+      <figcaption class="micro">Example &nbsp;/&nbsp; <span id="alignment">Pin alignment</span></figcaption>
+      <button id="insert" class="primary js" aria-pressed="false">Insert pin</button>
+    </figure>
+    <div class="checklist">
+      <h2>Before assembly</h2>
+      <div><h3>Clear the opening</h3><p>Remove temporary supports and loose strands. Look for ridges where the support met the arch. Keep the original edge of the hole intact.</p></div>
+      <div><h3>Seat the bracket</h3><p>Rest the base on a flat reference surface. Check for rocking before tightening anything. Compare the screw positions with the mounting points.</p></div>
+      <div><h3>Try the pin</h3><p>Align the pin with the opening. For a sliding fit, it should move without force. Check both ends for binding or unwanted play.</p></div>
+    </div>
+  </div>
+</section>
+<section class="wrap diagnose">
+  <h2>If the pin sticks</h2>
+  <p>Look for the pattern before removing more material. A test piece with just the hole can help isolate the cause.</p>
+  <table>
+    <thead><tr><th scope="col">What you see</th><th scope="col">What to check</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">A lip at one end</th><td>Look for remaining support or a rough seam near the entrance.</td></tr>
+      <tr><th scope="row">A flat spot at the top</th><td>Check the <a href="../slicing/">layer preview</a> for a long unsupported span over the hole.</td></tr>
+      <tr><th scope="row">A tight fit throughout</th><td>Compare the measured hole and pin with the clearance in the <a href="../model/">original model</a>.</td></tr>
+    </tbody>
+  </table>
+  <p class="note">To find out how much load the bracket can carry, test it separately under the conditions it will face.</p>
+</section>
+
+</main>
+<footer class="wrap">
+  <div class="footmark"><a class="logo" href="../../" aria-label="Voxel home"><img src="../../assets/voxel.svg" width="178" height="48" alt="Voxel"></a>
+    <a class="markov" href="https://markovchainsgroup.com/">A Markov Chains company</a></div>
+  <nav aria-label="Footer">
+    <a href="../../">Overview</a>
+    <a href="../../planner/">Print planner</a>
+    <a href="../../process/" aria-current="true">Making a part</a>
+    <a href="../../materials/">Materials</a>
+    <a href="../../about/">About Voxel</a>
+  </nav>
+</footer>
+</body>
+</html>

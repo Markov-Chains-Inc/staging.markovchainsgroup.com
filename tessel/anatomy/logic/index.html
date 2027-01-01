@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Accidental taps — Tessel</title>
+  <meta name="description" content="Try a focus timer that lets you recover an interrupted session. Start, pause, end and undo a session.">
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400..700&amp;family=Geist+Mono:wght@400..600&amp;display=swap">
+  <link rel="stylesheet" href="../../assets/site.css">
+  <script src="../../assets/apps.js" defer></script>
+  <script src="../../assets/site.js" defer></script>
+  <script src="../../assets/studies.js" defer></script>
+
+  <link rel="canonical" href="https://markovchainsgroup.com/tessel/anatomy/logic/">
+</head>
+<body data-page="undo" data-root="../../">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead frame">
+    <a class="brand" href="../../" aria-label="Tessel home"><svg aria-hidden="true" width="36" height="36" viewBox="0 0 40 40" fill="currentColor"><path d="M20 0 40 10 20 20 0 10ZM0 14 18 23V39L10 35V24L0 19ZM40 14 22 23V39L30 35V24L40 19Z"/></svg>Tessel</a>
+    <button type="button" class="menu" aria-expanded="false" aria-controls="navigation" hidden>Menu <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8h20"/><path d="M2 16h20"/></svg></button>
+    <nav aria-label="Main" id="navigation"><a href="../../">Overview</a><a href="../../anatomy/" aria-current="location">Make an app</a><a href="../../approach/">Approach</a><a href="../../studio/">Studio</a></nav>
+  </header>
+  <main id="main">
+    <noscript><p class="frame notice">This is a static example. Enable JavaScript to try the controls.</p></noscript>
+    
+  <header class="frame chapter"><a class="back" href="../"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12H4m7-7-7 7 7 7"/></svg> Make an app</a><h1>Accidental taps</h1><p>You meant to pause the timer and tapped End instead. Try getting your time back.</p></header>
+  <section class="frame study">
+    <div class="studybar"><span class="mono">Example / Focus timer</span><button disabled id="reset" class="restart"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10a8 8 0 1 1 1 7M4 4v6h6"/></svg> Reset example</button></div>
+    <div class="time-lab gridfield"><span class="corners" aria-hidden="true"></span>
+      <div class="clock-test">
+        <div class="dial "><svg aria-hidden="true" viewBox="0 0 240 240" fill="none">
+     <path transform="rotate(0 120 120)" d="M120 26v11" stroke="#111" stroke-width="2"/><path transform="rotate(6 120 120)" d="M120 26v5" stroke="#ccc" stroke-width="1.4"/><path transform="rotate(12 120 120)" d="M120 26v5" stroke="#ccc" stroke-width="1.4"/><path transform="rotate(18 120 120)" d="M120 26v5" stroke="#ccc" stroke-width="1.4"/><path transform="rotate(24 120 120)" d="M120 26v5" stroke="#ccc" stroke-width="1.4"/><path transform="rotate(30 120 120)" d="M120 26v11" stroke="#111" stroke-width="2"/><path transform="rotate(36 120 120)" d="M120 26v5" stroke="#ccc" stroke-width="1.4"/><path transform="rotate(42 120 120)" d="M120 26v5" stroke="#ccc" stroke-width="1.4"/><path transform="rotate(48 120 120)" d="M120 26v5" stroke="#ccc" stroke-width="1.4"/><path transform="rotate(54 120 120)" d="M120 26v5" stroke="#ccc" stroke-width="1.4"/><path transform="rotate(60 120 120)" d="M120 26v11" stroke="#111" stroke-width="2"/><path transform="rotate(66 120 120)" d="M120 26v5" stroke="#ccc" stroke-width="1.4"/><path transform="rotate(72 120 120)" d="M120 26v5" stroke="#ccc" stroke-width="1.4"/><path transform="rotate(78 120 120)" d="M120 26v5" stroke="#ccc" stroke-width="1.4"/><path transform="rotate(84 120 120)" d="M120 26v5" stroke="#ccc" stroke-width="1.4"/><path transform="rotate(90 120 120)" d="M120 26v11" stroke="#111" stroke-width="2"/><path transform="rotate(96 120 120)" d="M120 26v5" stroke="#ccc" stroke-width="1.4"/><path transform="rotate(102 120 120)" d="M120 26v5" stroke="#ccc" stroke-width="1.4"/><path transform="rotate(108 120 120)" d="M120 26v5" stroke="#ccc" stroke-width="1.4"/><path transform="rotate(114 120 120)" d="M120 26v5" stroke="#ccc" stroke-width="1.4"/><path transform="rotate(120 120 120)" d="M120 26v11" stroke="#111" stroke-width="2"/><path transform="rotate(126 120 120)" d="M120 26v5" stroke="#ccc" stroke-width="1.4"/><path transform="rotate(132 120 120)" d="M120 26v5" stroke="#ccc" stroke-width="1.4"/><path transform="rotate(138 120 120)" d="M120 26v5" stroke="#ccc" stroke-width="1.4"/><path transform="rotate(144 120 120)" d="M120 26v5" stroke="#ccc" stroke-width="1.4"/><path transform="rotate(150 120 120)" d="M120 26v11" stroke="#111" stroke-width="2"/><path transform="rotate(156 120 120)" d="M120 26v5" stroke="#ccc" stroke-width="1.4"/><path transform="rotate(162 120 120)" d="M120 26v5" stroke="#ccc" stroke-width="1.4"/><path transform="rotate(168 120 120)" d="M120 26v5" stroke="#ccc" stroke-width="1.4"/><path transform="rotate(174 120 120)" d="M120 26v5" stroke="#ccc" stroke-width="1.4"/><path transform="rotate(180 120 120)" d="M120 26v11" stroke="#111" stroke-width="2"/><path transform="rotate(186 120 120)" d="M120 26v5" stroke="#ccc" stroke-width="1.4"/><path transform="rotate(192 120 120)" d="M120 26v5" stroke="#ccc" stroke-width="1.4"/><path transform="rotate(198 120 120)" d="M120 26v5" stroke="#ccc" stroke-width="1.4"/><path transform="rotate(204 120 120)" d="M120 26v5" stroke="#ccc" stroke-width="1.4"/><path transform="rotate(210 120 120)" d="M120 26v11" stroke="#111" stroke-width="2"/><path transform="rotate(216 120 120)" d="M120 26v5" stroke="#ccc" stroke-width="1.4"/><path transform="rotate(222 120 120)" d="M120 26v5" stroke="#ccc" stroke-width="1.4"/><path transform="rotate(228 120 120)" d="M120 26v5" stroke="#ccc" stroke-width="1.4"/><path transform="rotate(234 120 120)" d="M120 26v5" stroke="#ccc" stroke-width="1.4"/><path transform="rotate(240 120 120)" d="M120 26v11" stroke="#111" stroke-width="2"/><path transform="rotate(246 120 120)" d="M120 26v5" stroke="#ccc" stroke-width="1.4"/><path transform="rotate(252 120 120)" d="M120 26v5" stroke="#ccc" stroke-width="1.4"/><path transform="rotate(258 120 120)" d="M120 26v5" stroke="#ccc" stroke-width="1.4"/><path transform="rotate(264 120 120)" d="M120 26v5" stroke="#ccc" stroke-width="1.4"/><path transform="rotate(270 120 120)" d="M120 26v11" stroke="#111" stroke-width="2"/><path transform="rotate(276 120 120)" d="M120 26v5" stroke="#ccc" stroke-width="1.4"/><path transform="rotate(282 120 120)" d="M120 26v5" stroke="#ccc" stroke-width="1.4"/><path transform="rotate(288 120 120)" d="M120 26v5" stroke="#ccc" stroke-width="1.4"/><path transform="rotate(294 120 120)" d="M120 26v5" stroke="#ccc" stroke-width="1.4"/><path transform="rotate(300 120 120)" d="M120 26v11" stroke="#111" stroke-width="2"/><path transform="rotate(306 120 120)" d="M120 26v5" stroke="#ccc" stroke-width="1.4"/><path transform="rotate(312 120 120)" d="M120 26v5" stroke="#ccc" stroke-width="1.4"/><path transform="rotate(318 120 120)" d="M120 26v5" stroke="#ccc" stroke-width="1.4"/><path transform="rotate(324 120 120)" d="M120 26v5" stroke="#ccc" stroke-width="1.4"/><path transform="rotate(330 120 120)" d="M120 26v11" stroke="#111" stroke-width="2"/><path transform="rotate(336 120 120)" d="M120 26v5" stroke="#ccc" stroke-width="1.4"/><path transform="rotate(342 120 120)" d="M120 26v5" stroke="#ccc" stroke-width="1.4"/><path transform="rotate(348 120 120)" d="M120 26v5" stroke="#ccc" stroke-width="1.4"/><path transform="rotate(354 120 120)" d="M120 26v5" stroke="#ccc" stroke-width="1.4"/><circle cx="120" cy="120" r="109" stroke="#ededed" stroke-width="9"/>
+     <circle class="remaining" cx="120" cy="120" r="109" pathLength="1" stroke-dasharray="1 1" stroke="#0070f3" stroke-width="9" transform="rotate(-90 120 120)"/>
+     </svg><span class="time" role="timer">01:00</span></div>
+        <div class="clock-buttons"><button disabled data-timer="start" class="primary"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" d="M6 4v16l13-8Z"/></svg> Start timer</button></div>
+      </div>
+      <div class="timeline">
+        <ol>
+          <li class="on"><h2>Start a minute</h2><p>The timer counts down from one minute.</p></li>
+          <li><h2>End early</h2><p>We’d keep the time left when you tap End.</p></li>
+          <li><h2>Undo</h2><p>Bring back the remaining time. Resume when you’re ready.</p></li>
+        </ol>
+        <p class="now mono">Ready to start</p>
+      </div>
+    </div>
+  </section>
+  <section class="frame reason"><h2>A way back</h2><p>An extra question every time you stop can get in the way. We’d make End reversible until you start a new session or leave this page.</p><a class="text-link" href="../?idea=focus&amp;step=3">Try the focus timer</a></section>
+    <div class="sr" role="status" id="reading"></div>
+  </main>
+  <footer class="frame">
+    <div><a class="brand" href="../../" aria-label="Tessel home"><svg aria-hidden="true" width="36" height="36" viewBox="0 0 40 40" fill="currentColor"><path d="M20 0 40 10 20 20 0 10ZM0 14 18 23V39L10 35V24L0 19ZM40 14 22 23V39L30 35V24L40 19Z"/></svg>Tessel</a><a class="group-link" href="https://markovchainsgroup.com/">A Markov Chains company</a></div>
+    <nav aria-label="Footer"><div><a href="../../">Overview</a><a href="../../approach/">Approach</a><a href="../../studio/">Studio</a></div><div><a href="../../anatomy/" aria-current="location">Make an app</a><a href="../../anatomy/interface/">Larger text</a><a href="../../anatomy/logic/" aria-current="page">Accidental taps</a><a href="../../anatomy/data/">Lost connections</a></div></nav>
+  </footer>
+</body>
+</html>
